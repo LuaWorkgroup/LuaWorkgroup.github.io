@@ -1,31 +1,45 @@
 # Lua Package Manager Comparison
 
+<style>
+.tip { position: relative; cursor: help; outline: none; }
+.tip::after {
+  content: attr(data-tip);
+  position: absolute; bottom: 130%; right: 0; z-index: 10;
+  width: max-content; max-width: 18em; white-space: normal; text-align: left;
+  padding: 0.4em 0.7em; border: 1px solid #555; border-radius: 4px;
+  background: #1a1a1a; color: #eee; font-size: 0.8em; line-height: 1.4;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 0.15s;
+}
+.tip:hover::after, .tip:focus::after { opacity: 1; visibility: visible; }
+</style>
+
 ## Feature Overview
 
 Feature                                                          | [LuaRocks](https://luarocks.org) | [LuaDist](http://luadist.org) | [uLua](http://ulua.io) | [Lux](https://lux.lumen-labs.org)
 -----------------------------------------------------------------|:--------------------------------:|:-----------------------------:|:---------------------:|:--------------------------------:
-Search packages                                                  |                 ✅               |               ✅              |            ✅          |                 ✅
-Print list of available packages                                 |                 ✅               |               ✅              |            ✅          |                 ❌
-Print list of installed/selected packages                        |                 ✅               |               ✅              |            ✅          |                 ✅
-Print list of all installed packages including dependencies      |                 ✅               |               ✅              |            ✅          |                 ✅
-Print list of outdated packages                                  |                 ✅               |               ❌              |            ❌          |                 ✅
-Print package info (author, homepage, description, date, version)|                 ✅               |               ✅              |            ✅          |                 ✅
-Print package dependencies                                       |                 ✅               |               ✅              |            ✅          |                 ❌
-Install packages system wide                                     |                 ✅               |               ❌              |            ❌          |                 ✅
-Install packages in user space                                   |                 ✅               |               ❌              |            ❌          |                 ✅
-Install packages in project directory / specified folder         |                 ✅               |               ✅              |            ❌          |                 ✅
-Install specific package version                                 |                 ✅               |               ✅              |            ✅          |                 ✅
-Install multiple package versions                                |                 ✅               |               ❌              |            ❌          |                 ✅
-Install packages from Git URL or local folder                    |                 ✅               |               ✅              |            ❌          |                 ✅
-Install all dependencies from project file                       |                 ✅               |               ❌              |            ❌          |                 ✅
-Lock file for reproducible installs                              |                 ✅               |               ❌              |            ❌          |                 ✅
-Build C modules from source                                      |                 ✅               |               ✅              |            ❌          |                 ✅
-Support multiple Lua versions (5.1 - 5.4, LuaJIT)                |                 ✅               |               ✅              |            ❌          |                 ✅
+Search packages                                                  |                 <span class="tip" tabindex="0" data-tip="luarocks search &lt;rock&gt;">✅</span>               |               ✅              |            ✅          |                 <span class="tip" tabindex="0" data-tip="lx search &lt;pkg&gt;">✅</span>
+Print list of available packages                                 |                 <span class="tip" tabindex="0" data-tip="luarocks search --all">✅</span>               |               ✅              |            ✅          |                 <span class="tip" tabindex="0" data-tip="No command to list the whole registry">❌</span>
+Print list of installed/selected packages                        |                 <span class="tip" tabindex="0" data-tip="luarocks list">✅</span>               |               ✅              |            ✅          |                 <span class="tip" tabindex="0" data-tip="lx list">✅</span>
+Print list of all installed packages including dependencies      |                 <span class="tip" tabindex="0" data-tip="luarocks list (dependencies included)">✅</span>               |               ✅              |            ✅          |                 <span class="tip" tabindex="0" data-tip="lx list (dependencies included)">✅</span>
+Print list of outdated packages                                  |                 <span class="tip" tabindex="0" data-tip="luarocks list --outdated">✅</span>               |               ❌              |            ❌          |                 <span class="tip" tabindex="0" data-tip="lx outdated">✅</span>
+Print package info (author, homepage, description, date, version)|                 <span class="tip" tabindex="0" data-tip="luarocks show &lt;rock&gt;">✅</span>               |               ✅              |            ✅          |                 <span class="tip" tabindex="0" data-tip="lx info &lt;pkg&gt;">✅</span>
+Print package dependencies                                       |                 <span class="tip" tabindex="0" data-tip="luarocks show &lt;rock&gt; (lists dependencies)">✅</span>               |               ✅              |            ✅          |                 ❌
+Install packages system wide                                     |                 <span class="tip" tabindex="0" data-tip="luarocks install &lt;rock&gt; (default system tree, usually needs root)">✅</span>               |               ❌              |            ❌          |                 ✅
+Install packages in user space                                   |                 <span class="tip" tabindex="0" data-tip="luarocks install --local &lt;rock&gt;">✅</span>               |               ❌              |            ❌          |                 <span class="tip" tabindex="0" data-tip="lx install &lt;pkg&gt; (user install tree)">✅</span>
+Install packages in project directory / specified folder         |                 <span class="tip" tabindex="0" data-tip="luarocks init, or luarocks install --tree DIR &lt;rock&gt;">✅</span>               |               ✅              |            ❌          |                 <span class="tip" tabindex="0" data-tip="lx sync installs project dependencies into the project tree">✅</span>
+Install specific package version                                 |                 <span class="tip" tabindex="0" data-tip="luarocks install &lt;rock&gt; VERSION">✅</span>               |               ✅              |            ✅          |                 <span class="tip" tabindex="0" data-tip="lx install &lt;pkg&gt; with a version or version constraint">✅</span>
+Install multiple package versions                                |                 <span class="tip" tabindex="0" data-tip="luarocks install --keep &lt;rock&gt; VERSION">✅</span>               |               ❌              |            ❌          |                 <span class="tip" tabindex="0" data-tip="Versioned install tree; lux.loader picks the right version at runtime">✅</span>
+Install packages from Git URL or local folder                    |                 <span class="tip" tabindex="0" data-tip="luarocks make in a local folder, or a rockspec with a git+https source">✅</span>               |               ✅              |            ❌          |                 <span class="tip" tabindex="0" data-tip="Git and local dependencies in lux.toml">✅</span>
+Install all dependencies from project file                       |                 <span class="tip" tabindex="0" data-tip="luarocks install --only-deps ROCKSPEC">✅</span>               |               ❌              |            ❌          |                 <span class="tip" tabindex="0" data-tip="lx sync (reads lux.toml)">✅</span>
+Lock file for reproducible installs                              |                 <span class="tip" tabindex="0" data-tip="luarocks build --pin writes luarocks.lock (versions only, no integrity checks)">✅</span>               |               ❌              |            ❌          |                 <span class="tip" tabindex="0" data-tip="lux.lock with integrity checks">✅</span>
+Build C modules from source                                      |                 <span class="tip" tabindex="0" data-tip="Rockspec build types: builtin, make, cmake, command">✅</span>               |               ✅              |            ❌          |                 <span class="tip" tabindex="0" data-tip="lx build; builtin, make, cmake, rust-mlua, treesitter-parser and more">✅</span>
+Support multiple Lua versions (5.1 - 5.4, LuaJIT)                |                 <span class="tip" tabindex="0" data-tip="luarocks --lua-version 5.x ...">✅</span>               |               ✅              |            ❌          |                 <span class="tip" tabindex="0" data-tip="Installs the matching Lua headers automatically">✅</span>
 Support Lua 5.5                                                  |                 ✅               |               ❌              |            ❌          |                 ✅
-Update outdated packages                                         |                 ❌               |               ✅              |            ✅          |                 ✅
-Uninstall packages                                               |                 ✅               |               ✅              |            ✅          |                 ✅
-Uninstall packages and unused dependencies                       |                 ❌               |               ❌              |            ❌          |                 ✅
-Publish/upload packages                                          |                 ✅               |               ✅              |            ❌          |                 ✅
+Update outdated packages                                         |                 <span class="tip" tabindex="0" data-tip="No update command: reinstall with luarocks install">❌</span>               |               ✅              |            ✅          |                 <span class="tip" tabindex="0" data-tip="lx update">✅</span>
+Uninstall packages                                               |                 <span class="tip" tabindex="0" data-tip="luarocks remove &lt;rock&gt;">✅</span>               |               ✅              |            ✅          |                 <span class="tip" tabindex="0" data-tip="lx uninstall &lt;pkg&gt;">✅</span>
+Uninstall packages and unused dependencies                       |                 <span class="tip" tabindex="0" data-tip="luarocks remove keeps the dependencies">❌</span>               |               ❌              |            ❌          |                 <span class="tip" tabindex="0" data-tip="lx uninstall also removes dependencies nothing else needs">✅</span>
+Publish/upload packages                                          |                 <span class="tip" tabindex="0" data-tip="luarocks upload ROCKSPEC">✅</span>               |               ✅              |            ❌          |                 <span class="tip" tabindex="0" data-tip="lx upload (generates the rockspec for you)">✅</span>
 
 ❔ unknown  ✅ supported  ❌ not supported
 
