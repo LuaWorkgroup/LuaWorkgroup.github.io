@@ -15,12 +15,13 @@ Install packages system wide                                     |              
 Install packages in user space                                   |                 ✅               |               ❌              |            ❌          |                 ✅
 Install packages in project directory / specified folder         |                 ✅               |               ✅              |            ❌          |                 ✅
 Install specific package version                                 |                 ✅               |               ✅              |            ✅          |                 ✅
-Install multiple package versions                                |                 ✅               |               ❌              |            ❌          |                 ❌
+Install multiple package versions                                |                 ✅               |               ❌              |            ❌          |                 ✅
 Install packages from Git URL or local folder                    |                 ✅               |               ✅              |            ❌          |                 ✅
 Install all dependencies from project file                       |                 ✅               |               ❌              |            ❌          |                 ✅
 Lock file for reproducible installs                              |                 ✅               |               ❌              |            ❌          |                 ✅
 Build C modules from source                                      |                 ✅               |               ✅              |            ❌          |                 ✅
 Support multiple Lua versions (5.1 - 5.4, LuaJIT)                |                 ✅               |               ✅              |            ❌          |                 ✅
+Support Lua 5.5                                                  |                 ✅               |               ❌              |            ❌          |                 ✅
 Update outdated packages                                         |                 ❌               |               ✅              |            ✅          |                 ✅
 Uninstall packages                                               |                 ✅               |               ✅              |            ✅          |                 ✅
 Uninstall packages and unused dependencies                       |                 ❌               |               ❌              |            ❌          |                 ✅
