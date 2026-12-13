@@ -2,7 +2,7 @@
    "name"          : "LPeg",
    "description"   : "A pattern-matching library for Lua, based on Parsing Expression Grammars.",
    "link"          : "http://www.inf.puc-rio.br/~roberto/lpeg/",
-   "tags"          : ["parsing and serialization"],
+   "tags"          : ["parsing", "serialization"],
    "luarocks_name" : "lpeg",
    "lux_name"      : "lpeg",
    "last_review"   : null,

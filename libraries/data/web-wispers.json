@@ -2,7 +2,7 @@
    "name"          : "Web Wispers",
    "description"   : "distributed service-oriented web development framework.",
    "link"          : "http://www.savarese.com/software/wispers/",
-   "tags"          : ["networking", "web frameworks"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

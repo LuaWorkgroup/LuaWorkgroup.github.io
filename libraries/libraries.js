@@ -58,9 +58,14 @@ function fillTable() // <<<
          modluaver += `<td data-luaver="${ver[0]}.${ver.slice(1)}">${support}</td>`
       }
 
+      // Tags, shown under the description. Clicking a tag searches for it.
+      var tags = Data[i].tags || []
+      var modtags = tags.map(function(Tag) { return `<span class="tag" title="Search for ${Tag}">${Tag}</span>` }).join('')
+
       var tr = tbody.insertRow(-1)
+      tr.dataset.tags = tags.join("|")
       tr.innerHTML = `<td><a href="${Data[i].link}" target="_blank">${Data[i].name}</a></td>`
-                   + `<td>${Data[i].description}</td>`
+                   + `<td><span class="description">${Data[i].description}</span><div class="tags">${modtags}</div></td>`
                    + `<td class="status">${modstatus}</td>${modluaver}`
    }
 
@@ -107,28 +112,20 @@ function loadData() // <<<
 
 function filterTable() // <<<
 {
-   var input, filter, table, tr, tdproj, tddesc, i, project, description;
-   input = document.getElementById("searchbox");
-   filter = input.value.toUpperCase();
-   table = document.getElementsByClassName("data")[0];
-   tr = table.getElementsByTagName("tr");
-   for(i = 0; i < tr.length; i++)
+   // a row is shown if the search text is part of its name, its description or one of its tags
+   var filter = document.getElementById("searchbox").value.toUpperCase()
+   var rows   = document.getElementById("databody").rows
+
+   for(var i = 0; i < rows.length; i++)
    {
-      tdproj = tr[i].getElementsByTagName("td")[0];
-      tddesc = tr[i].getElementsByTagName("td")[1];
-      if(tdproj)
-      {
-         project     = tdproj.textContent // || tdproj.innerText;
-         description = tddesc.textContent // || tddesc.innerText;
-         if((project.toUpperCase().indexOf(filter) > -1) || (description.toUpperCase().indexOf(filter) > -1))
-         {
-            tr[i].style.display = "";
-         }
-         else
-         {
-            tr[i].style.display = "none";
-         }
-      }       
+      var name        = rows[i].cells[0].textContent.toUpperCase()
+      var description = rows[i].querySelector(".description").textContent.toUpperCase()
+      var tags        = rows[i].dataset.tags ? rows[i].dataset.tags.toUpperCase().split("|") : []
+      var match       = name.indexOf(filter) > -1
+                     || description.indexOf(filter) > -1
+                     || tags.some(function(Tag) { return Tag.indexOf(filter) > -1 })
+
+      rows[i].style.display = match ? "" : "none"
    }
 } // >>>
  
@@ -136,6 +133,13 @@ $(document).ready(function() // <<<
 { 
    fillLegend()
    loadData()
+
+   // clicking a tag puts it into the search box
+   $('#databody').on('click', '.tag', function()
+   {
+      document.getElementById("searchbox").value = $(this).text()
+      filterTable()
+   });
 
    $('.dropdown').click(function()
    {

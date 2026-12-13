@@ -2,7 +2,7 @@
    "name"          : "middleclass",
    "description"   : "Simple but robust OOP library with inheritance, methods, metamethods, class variables and mixins.",
    "link"          : "https://github.com/kikito/middleclass",
-   "tags"          : ["object-oriented programming", "general purpose libraries"],
+   "tags"          : ["oop", "utilities"],
    "luarocks_name" : "middleclass",
    "lux_name"      : "middleclass",
    "last_review"   : null,

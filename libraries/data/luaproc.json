@@ -2,7 +2,7 @@
    "name"          : "luaproc",
    "description"   : "Message-passing model which allows multiple threads per OS thread and easily generalizes across a network. See also the paper where it originated.",
    "link"          : "https://github.com/askyrme/luaproc",
-   "tags"          : ["concurrency and multithreading"],
+   "tags"          : ["concurrency"],
    "luarocks_name" : "luaproc",
    "lux_name"      : "luaproc",
    "last_review"   : null,

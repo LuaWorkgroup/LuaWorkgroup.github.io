@@ -2,7 +2,7 @@
    "name"          : "Tir",
    "description"   : "simple Lua web framework built specially for Mongrel2. No longer under active development.",
    "link"          : "http://tir.mongrel2.org/",
-   "tags"          : ["networking", "web frameworks"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

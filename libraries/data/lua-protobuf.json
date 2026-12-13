@@ -2,7 +2,7 @@
    "name"          : "lua-protobuf",
    "description"   : "A Lua module to work with Google protobuf",
    "link"          : "https://github.com/starwing/lua-protobuf",
-   "tags"          : ["serialization and formats"],
+   "tags"          : ["serialization"],
    "luarocks_name" : "lua-protobuf",
    "lux_name"      : "lua-protobuf",
    "last_review"   : null,

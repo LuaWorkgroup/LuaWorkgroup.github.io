@@ -2,7 +2,7 @@
    "name"          : "linotify",
    "description"   : "another Lua interface to inotify.",
    "link"          : "https://github.com/hoelzro/linotify",
-   "tags"          : ["posix / filesystem / linux"],
+   "tags"          : ["os", "filesystem"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

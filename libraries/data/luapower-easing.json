@@ -2,7 +2,7 @@
    "name"          : "luapower/easing",
    "description"   : "Easing functions.",
    "link"          : "http://luapower.com/easing",
-   "tags"          : ["gui toolkits and graphics", "other"],
+   "tags"          : ["math", "graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

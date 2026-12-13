@@ -2,7 +2,7 @@
    "name"          : "mpv-playlistmanager",
    "description"   : "Mpv lua script to create and manage playlists",
    "link"          : "https://github.com/jonniek/mpv-playlistmanager",
-   "tags"          : ["image and video"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

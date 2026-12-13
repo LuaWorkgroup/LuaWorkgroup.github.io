@@ -2,7 +2,7 @@
    "name"          : "memoize.lua",
    "description"   : "memoized functions in lua",
    "link"          : "https://github.com/kikito/memoize.lua",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : "memoize",
    "lux_name"      : "memoize",
    "last_review"   : null,

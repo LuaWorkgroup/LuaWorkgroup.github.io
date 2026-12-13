@@ -2,7 +2,7 @@
    "name"          : "lua-state-machine",
    "description"   : "A finite state machine lua micro framework",
    "link"          : "https://github.com/kyleconroy/lua-state-machine",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

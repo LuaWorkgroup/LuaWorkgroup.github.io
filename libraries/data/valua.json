@@ -2,7 +2,7 @@
    "name"          : "valua",
    "description"   : "Validation for lua! A module for making chained validations. Create your objects, append your tests, use and reuse it!",
    "link"          : "https://github.com/sailorproject/valua",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : "valua",
    "lux_name"      : "valua",
    "last_review"   : null,

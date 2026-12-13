@@ -2,7 +2,7 @@
    "name"          : "lgob",
    "description"   : "Use Cairo (and many GObject-based libraries, e.g. GTK+) directly from Lua.",
    "link"          : "https://bitbucket.org/lucashnegri/lgob",
-   "tags"          : ["gui toolkits and graphics", "image manipulation"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

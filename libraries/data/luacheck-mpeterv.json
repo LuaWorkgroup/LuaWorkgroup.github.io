@@ -2,7 +2,7 @@
    "name"          : "luacheck",
    "description"   : "Simple static analyzer which detects accidental globals and undefined or shadowed locals.",
    "link"          : "https://github.com/mpeterv/luacheck",
-   "tags"          : ["analysis tools and asts", "linters and formatters"],
+   "tags"          : ["static analysis", "parsing"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "lua-bit-numberlua",
    "description"   : "Bitwise operators in pure Lua using Lua numbers",
    "link"          : "https://github.com/davidm/lua-bit-numberlua",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

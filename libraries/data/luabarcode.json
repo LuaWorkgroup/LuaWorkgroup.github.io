@@ -2,7 +2,7 @@
    "name"          : "LuaBarcode",
    "description"   : "a barcode library for Lua (I2of5 barcodes).",
    "link"          : "http://www.tcs.eng.br/freesoftware/luabarcode/",
-   "tags"          : ["gui toolkits and graphics", "other"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

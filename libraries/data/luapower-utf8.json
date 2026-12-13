@@ -2,7 +2,7 @@
    "name"          : "luapower/utf8",
    "description"   : "Low-level pure-Lua module for working with UTF-8 encoded strings.",
    "link"          : "https://luapower.com/utf8",
-   "tags"          : ["text processing", "unicode"],
+   "tags"          : ["text"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

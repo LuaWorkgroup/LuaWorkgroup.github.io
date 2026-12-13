@@ -2,7 +2,7 @@
    "name"          : "Emilua sandboxed actors",
    "description"   : "",
    "link"          : "https://docs.emilua.org/api/0.6/tutorial/sandboxes.html",
-   "tags"          : ["sandboxing"],
+   "tags"          : ["security"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

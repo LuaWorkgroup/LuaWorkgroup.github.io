@@ -2,7 +2,7 @@
    "name"          : "ngx-oauth",
    "description"   : "OAuth 2.0 proxy for nginx written in Lua. | DEPRECATED in favour of https://github.com/jirutka/nginx-oidc-njs",
    "link"          : "https://github.com/jirutka/ngx-oauth",
-   "tags"          : ["authentication and authorization"],
+   "tags"          : ["security", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

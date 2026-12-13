@@ -2,7 +2,7 @@
    "name"          : "Gel",
    "description"   : "Gel: [Gema] and Lua in a colloidal solution. Pattern matching over multiple lines, context sensitive matching and many other powerful mechanisms to transform text files.",
    "link"          : "http://gema.sourceforge.net/new/gel.shtml",
-   "tags"          : ["text processing", "pattern matching / templates / preprocessing"],
+   "tags"          : ["text", "templating"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

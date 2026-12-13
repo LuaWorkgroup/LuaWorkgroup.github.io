@@ -2,7 +2,7 @@
    "name"          : "ludis86",
    "description"   : "binary code disassembler [udis86] bindings.",
    "link"          : "http://ludis86.schmoock.net",
-   "tags"          : ["binary structure / bitwise op"],
+   "tags"          : ["serialization"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

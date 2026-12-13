@@ -2,7 +2,7 @@
    "name"          : "Worp",
    "description"   : "Sound/music/DSP engine written for LuaJIT.",
    "link"          : "http://worp.zevv.nl/about.html",
-   "tags"          : ["digital signal processing"],
+   "tags"          : ["math", "audio"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

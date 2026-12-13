@@ -2,7 +2,7 @@
    "name"          : "luvit",
    "description"   : "Node.js's underlying architecture (libUV) with Lua on top instead of JavaScript.",
    "link"          : "https://github.com/luvit/luvit",
-   "tags"          : ["experimental, etc"],
+   "tags"          : ["concurrency", "networking"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

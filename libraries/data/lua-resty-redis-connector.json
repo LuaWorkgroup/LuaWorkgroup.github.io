@@ -2,7 +2,7 @@
    "name"          : "lua-resty-redis-connector",
    "description"   : "Connection utilities for lua-resty-redis",
    "link"          : "https://github.com/ledgetech/lua-resty-redis-connector",
-   "tags"          : ["database clients and orms"],
+   "tags"          : ["database"],
    "luarocks_name" : "lua-resty-redis-connector",
    "lux_name"      : "lua-resty-redis-connector",
    "last_review"   : null,

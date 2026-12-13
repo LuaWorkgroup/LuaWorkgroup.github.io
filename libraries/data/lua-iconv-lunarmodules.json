@@ -2,7 +2,7 @@
    "name"          : "lua-iconv",
    "description"   : "Lua bindings for POSIX iconv",
    "link"          : "https://github.com/lunarmodules/lua-iconv",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "Iris",
    "description"   : "Iris is an Immediate-Mode GUI Library for Roblox for creating debug and visualisation UI and tools and based on Dear ImGui.",
    "link"          : "https://github.com/Michael-48/Iris",
-   "tags"          : ["gui toolkits"],
+   "tags"          : ["gui"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

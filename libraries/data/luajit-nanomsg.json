@@ -2,7 +2,7 @@
    "name"          : "luajit-nanomsg",
    "description"   : "LuaJIT FFI binding to the nanomsg library",
    "link"          : "https://github.com/nanomsg/luajit-nanomsg",
-   "tags"          : ["rpc and messaging"],
+   "tags"          : ["messaging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

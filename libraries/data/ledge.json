@@ -2,7 +2,7 @@
    "name"          : "ledge",
    "description"   : "Lua module providing scriptable, RFC-compliant HTTP cache functionality.",
    "link"          : "https://github.com/ledgetech/ledge",
-   "tags"          : ["openresty", "caching and queues"],
+   "tags"          : ["openresty", "web", "messaging", "database"],
    "luarocks_name" : "ledge",
    "lux_name"      : "ledge",
    "last_review"   : null,

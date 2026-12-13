@@ -2,7 +2,7 @@
    "name"          : "luadec51",
    "description"   : "Lua Decompiler for Lua version 5.1.",
    "link"          : "https://github.com/sztupy/luadec51",
-   "tags"          : ["analysis tools and asts"],
+   "tags"          : ["static analysis", "parsing"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

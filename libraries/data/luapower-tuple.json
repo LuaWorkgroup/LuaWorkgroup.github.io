@@ -2,7 +2,7 @@
    "name"          : "luapower/tuple",
    "description"   : "Tuples that can be used as table keys",
    "link"          : "http://luapower.com/tuple",
-   "tags"          : ["miscellaneous"],
+   "tags"          : ["data structures"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

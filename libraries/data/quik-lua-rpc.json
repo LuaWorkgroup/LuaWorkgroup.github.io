@@ -2,7 +2,7 @@
    "name"          : "quik-lua-rpc",
    "description"   : "RPC-сервис для вызова API Lua-библиотеки торгового терминала QUIK (ARQA Technologies)",
    "link"          : "https://github.com/Enfernuz/quik-lua-rpc",
-   "tags"          : ["rpc and messaging"],
+   "tags"          : ["messaging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

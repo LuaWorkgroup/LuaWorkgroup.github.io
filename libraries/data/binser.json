@@ -2,7 +2,7 @@
    "name"          : "binser",
    "description"   : "Customizable Lua Serializer",
    "link"          : "https://github.com/bakpakin/binser",
-   "tags"          : ["serialization and formats"],
+   "tags"          : ["serialization"],
    "luarocks_name" : "binser",
    "lux_name"      : "binser",
    "last_review"   : null,

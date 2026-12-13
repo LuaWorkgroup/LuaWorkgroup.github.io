@@ -2,7 +2,7 @@
    "name"          : "LTCN",
    "description"   : "Deserializes Lua Table Constructor Notation by parsing with LPeg as a safe alternative to load/loadstring. Similar in purpose to JSON.parse() vs. JavaScript eval().",
    "link"          : "https://gitlab.com/craigbarnes/ltcn",
-   "tags"          : ["persistence / serialization"],
+   "tags"          : ["serialization"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "teal-types",
    "description"   : "Teal type definitions of Lua libraries!",
    "link"          : "https://github.com/teal-language/teal-types",
-   "tags"          : ["linters and formatters"],
+   "tags"          : ["static analysis"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

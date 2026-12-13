@@ -2,7 +2,7 @@
    "name"          : "sitegen",
    "description"   : "A static site generator which uses MoonScript and supports HTML and Markdown, page grouping, and plugins.",
    "link"          : "http://leafo.net/sitegen/",
-   "tags"          : ["miscellaneous"],
+   "tags"          : ["web"],
    "luarocks_name" : "sitegen",
    "lux_name"      : "sitegen",
    "last_review"   : null,

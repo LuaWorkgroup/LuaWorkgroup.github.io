@@ -2,7 +2,7 @@
    "name"          : "Verse",
    "description"   : "a Jabber/XMPP library for Lua.",
    "link"          : "http://matthewwild.co.uk/projects/verse",
-   "tags"          : ["networking", "chat / im / voip"],
+   "tags"          : ["networking", "messaging"],
    "luarocks_name" : "verse",
    "lux_name"      : "verse",
    "last_review"   : null,

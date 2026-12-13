@@ -2,7 +2,7 @@
    "name"          : "PLoop",
    "description"   : "Prototype Lua object-oriented program system and frameworks.",
    "link"          : "https://github.com/kurapica/PLoop",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["oop"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

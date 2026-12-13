@@ -2,7 +2,7 @@
    "name"          : "betaflight-tx-lua-scripts",
    "description"   : "Collection of scripts to configure Betaflight from your TX (currently only supported in OpenTx)",
    "link"          : "https://github.com/betaflight/betaflight-tx-lua-scripts",
-   "tags"          : ["scientific computing"],
+   "tags"          : ["math"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

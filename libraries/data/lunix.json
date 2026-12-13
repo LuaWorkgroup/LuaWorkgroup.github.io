@@ -2,7 +2,7 @@
    "name"          : "lunix",
    "description"   : "Bindings to common Unix system APIs, striving for thread-safety.",
    "link"          : "http://25thandclement.com/~william/projects/lunix.html",
-   "tags"          : ["posix", "file system", "operating system", "file system and os", "posix / filesystem / linux"],
+   "tags"          : ["os", "filesystem"],
    "luarocks_name" : "lunix",
    "lux_name"      : "lunix",
    "last_review"   : null,

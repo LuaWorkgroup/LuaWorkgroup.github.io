@@ -2,7 +2,7 @@
    "name"          : "CD",
    "description"   : "a platform-independent graphics library with a binding for Lua.",
    "link"          : "http://www.tecgraf.puc-rio.br/cd/",
-   "tags"          : ["gui toolkits and graphics", "image manipulation", "desktop publishing"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

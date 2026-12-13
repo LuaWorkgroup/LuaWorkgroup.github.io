@@ -2,7 +2,7 @@
    "name"          : "lualint",
    "description"   : "lua linter",
    "link"          : "https://github.com/philips/lualint",
-   "tags"          : ["linters and formatters"],
+   "tags"          : ["static analysis"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

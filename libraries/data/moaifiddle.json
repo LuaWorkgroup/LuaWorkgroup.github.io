@@ -2,7 +2,7 @@
    "name"          : "moaifiddle",
    "description"   : "Edit and share short scripts for the MOAI game engine and run them in the browser using WebGL.",
    "link"          : "https://moaifiddle.com",
-   "tags"          : ["game development"],
+   "tags"          : ["games"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

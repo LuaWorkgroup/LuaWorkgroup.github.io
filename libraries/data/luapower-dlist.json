@@ -2,7 +2,7 @@
    "name"          : "luapower/dlist",
    "description"   : "Doubly-linked lists",
    "link"          : "http://luapower.com/dlist",
-   "tags"          : ["miscellaneous"],
+   "tags"          : ["data structures"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

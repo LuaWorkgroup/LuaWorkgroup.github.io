@@ -2,7 +2,7 @@
    "name"          : "lua-amalg",
    "description"   : "Amalgamation of Lua modules/scripts",
    "link"          : "https://github.com/siffiejoe/lua-amalg",
-   "tags"          : ["build systems"],
+   "tags"          : ["build"],
    "luarocks_name" : "amalg",
    "lux_name"      : "amalg",
    "last_review"   : null,

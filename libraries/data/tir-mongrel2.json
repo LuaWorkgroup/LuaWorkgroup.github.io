@@ -2,7 +2,7 @@
    "name"          : "Tir",
    "description"   : "A Simple Lua Web Framework For Mongrel2",
    "link"          : "https://github.com/mongrel2/Tir",
-   "tags"          : ["web frameworks"],
+   "tags"          : ["web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

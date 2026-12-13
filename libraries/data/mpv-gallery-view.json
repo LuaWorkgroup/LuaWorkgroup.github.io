@@ -2,7 +2,7 @@
    "name"          : "mpv-gallery-view",
    "description"   : "Gallery-view scripts for mpv",
    "link"          : "https://github.com/occivink/mpv-gallery-view",
-   "tags"          : ["image and video"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

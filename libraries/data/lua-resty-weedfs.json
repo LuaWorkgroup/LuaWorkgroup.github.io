@@ -2,7 +2,7 @@
    "name"          : "lua-resty-weedfs",
    "description"   : "weefs,lua,nginx and file post processing with ffmpeg and graphicsmagick",
    "link"          : "https://github.com/medcl/lua-resty-weedfs",
-   "tags"          : ["image and video"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

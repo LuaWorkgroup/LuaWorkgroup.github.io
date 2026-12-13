@@ -2,7 +2,7 @@
    "name"          : "LuaExec",
    "description"   : "small object oriented server supporting Copas, rudimentary HTTP/1.1 class, Lua pages with a parser written in C, included as an example for embedding a HTTP server into an application",
    "link"          : "http://luaexec.neoscientists.org/",
-   "tags"          : ["networking", "web servers"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

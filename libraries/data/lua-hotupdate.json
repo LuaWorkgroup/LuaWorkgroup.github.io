@@ -2,7 +2,7 @@
    "name"          : "lua_hotupdate",
    "description"   : "my lua hotudpate(hot swap) implement",
    "link"          : "https://github.com/asqbtcupid/lua_hotupdate",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

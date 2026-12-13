@@ -2,7 +2,7 @@
    "name"          : "reCaptcha",
    "description"   : "a Lua interface to [reCAPTCHA].",
    "link"          : "http://sputnik.freewisdom.org/lib/recaptcha/",
-   "tags"          : ["networking", "cgi / web server bindings"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : "recaptcha",
    "lux_name"      : "recaptcha",
    "last_review"   : null,

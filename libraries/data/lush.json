@@ -2,7 +2,7 @@
    "name"          : "Lush",
    "description"   : "a Lua module for writing shell script style programs. Features include: string expansion and subprocess management.",
    "link"          : "https://github.com/parke/lush",
-   "tags"          : ["shell"],
+   "tags"          : ["cli", "os"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -231,6 +231,32 @@ a:hover
 }
 /* >>> */
 
+/* tags <<< */
+.data .tags
+{
+   margin-top: 0.3em;
+}
+
+.data .tag
+{
+   display: inline-block;
+   font-size: 0.8em;
+   line-height: 1.6em;
+   padding: 0 0.6em;
+   margin: 0.2em 0.4em 0 0;
+   border-radius: 3px;
+   color: #CAC2B4;
+   background-color: #575757;
+   cursor: pointer;
+}
+
+.data .tag:hover
+{
+   color: #282828;
+   background-color: #8FB930;
+}
+/* >>> */
+
 /* dropdown menu <<< */
 .dropdown
 {

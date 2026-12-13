@@ -2,7 +2,7 @@
    "name"          : "nginx-lua-fastdfs-GraphicsMagick",
    "description"   : "nginx+lua+fastdfs+GraphicsMagick 动态生成缩略图",
    "link"          : "https://github.com/hpxl/nginx-lua-fastdfs-GraphicsMagick",
-   "tags"          : ["image and video"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

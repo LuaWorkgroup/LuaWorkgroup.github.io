@@ -2,7 +2,7 @@
    "name"          : "Microlight",
    "description"   : "A little library of useful Lua functions; the 'extra light' version of Penlight.",
    "link"          : "https://github.com/stevedonovan/Microlight",
-   "tags"          : ["utility belts", "general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : "microlight",
    "lux_name"      : "microlight",
    "last_review"   : null,

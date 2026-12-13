@@ -2,7 +2,7 @@
    "name"          : "classic",
    "description"   : "A class system for Lua. *(archived)*",
    "link"          : "https://github.com/google-deepmind/classic",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["oop"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

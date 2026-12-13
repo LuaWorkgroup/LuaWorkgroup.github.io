@@ -2,7 +2,7 @@
    "name"          : "luapower/mustache",
    "description"   : "a conforming mustache.js renderer written in Lua.",
    "link"          : "http://luapower.com/mustache",
-   "tags"          : ["text processing", "templating"],
+   "tags"          : ["text", "templating"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

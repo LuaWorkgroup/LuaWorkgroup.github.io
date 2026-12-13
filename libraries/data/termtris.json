@@ -2,7 +2,7 @@
    "name"          : "termtris",
    "description"   : "A tetris clone, written in literate style with \"an emphasis on learn-from-ability\".",
    "link"          : "https://github.com/tylerneylon/termtris",
-   "tags"          : ["game development"],
+   "tags"          : ["games"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

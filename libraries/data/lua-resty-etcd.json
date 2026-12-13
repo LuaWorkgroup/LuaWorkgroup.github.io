@@ -2,7 +2,7 @@
    "name"          : "lua-resty-etcd",
    "description"   : "Nonblocking Lua etcd driver library for OpenResty",
    "link"          : "https://github.com/api7/lua-resty-etcd",
-   "tags"          : ["database clients and orms"],
+   "tags"          : ["database"],
    "luarocks_name" : "lua-resty-etcd",
    "lux_name"      : "lua-resty-etcd",
    "last_review"   : null,

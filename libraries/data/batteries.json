@@ -2,7 +2,7 @@
    "name"          : "batteries",
    "description"   : "Reusable dependencies for games made with lua (especially with love)",
    "link"          : "https://github.com/1bardesign/batteries",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

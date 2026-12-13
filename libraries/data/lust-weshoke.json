@@ -2,7 +2,7 @@
    "name"          : "Lust",
    "description"   : "Lua String Templates",
    "link"          : "https://github.com/weshoke/Lust",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : "lust",
    "lux_name"      : "lust",
    "last_review"   : null,

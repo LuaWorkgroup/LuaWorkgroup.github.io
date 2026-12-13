@@ -2,7 +2,7 @@
    "name"          : "t",
    "description"   : "A Runtime Typechecker for Roblox",
    "link"          : "https://github.com/osyrisrblx/t",
-   "tags"          : ["linters and formatters"],
+   "tags"          : ["static analysis"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

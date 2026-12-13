@@ -2,7 +2,7 @@
    "name"          : "Luabuild",
    "description"   : "Highly customizable Lua 5.2 build system.",
    "link"          : "https://github.com/stevedonovan/luabuild",
-   "tags"          : ["build tools and standalone makers"],
+   "tags"          : ["build"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "LuaNLP",
    "description"   : "Natural language processing library for Lua. [*L]",
    "link"          : "https://github.com/pncnmnp/LuaNLP",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

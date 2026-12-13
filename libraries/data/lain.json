@@ -2,7 +2,7 @@
    "name"          : "lain",
    "description"   : "Awesome WM complements",
    "link"          : "https://github.com/lcpz/lain",
-   "tags"          : ["gui toolkits"],
+   "tags"          : ["gui"],
    "luarocks_name" : "lain",
    "lux_name"      : "lain",
    "last_review"   : null,

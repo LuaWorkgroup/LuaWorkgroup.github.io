@@ -2,7 +2,7 @@
    "name"          : "LuaFileSystem",
    "description"   : "Extends and complements Lua's built-in set of file system functions.",
    "link"          : "http://keplerproject.github.io/luafilesystem/",
-   "tags"          : ["file system and os"],
+   "tags"          : ["filesystem", "os"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

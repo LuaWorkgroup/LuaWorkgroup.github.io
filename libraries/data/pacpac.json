@@ -2,7 +2,7 @@
    "name"          : "PacPac",
    "description"   : "A Pac-man clone, made with LÖVE.",
    "link"          : "https://github.com/tylerneylon/pacpac",
-   "tags"          : ["game development"],
+   "tags"          : ["games"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

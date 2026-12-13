@@ -2,7 +2,7 @@
    "name"          : "Flu",
    "description"   : "a Lua binding for [FUSE].",
    "link"          : "http://piratery.net/flu/",
-   "tags"          : ["posix / filesystem / linux"],
+   "tags"          : ["os", "filesystem"],
    "luarocks_name" : "flu",
    "lux_name"      : "flu",
    "last_review"   : null,

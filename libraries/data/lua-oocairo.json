@@ -2,7 +2,7 @@
    "name"          : "Lua-OOCairo",
    "description"   : "provides Lua with full access to the Cairo vector graphics API. [installable via Luarocks].",
    "link"          : "https://github.com/awesomeWM/oocairo",
-   "tags"          : ["gui toolkits and graphics", "image manipulation"],
+   "tags"          : ["graphics"],
    "luarocks_name" : "oocairo",
    "lux_name"      : "oocairo",
    "last_review"   : null,

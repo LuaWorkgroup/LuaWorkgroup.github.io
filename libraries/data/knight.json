@@ -2,7 +2,7 @@
    "name"          : "knight",
    "description"   : "Nginx Http 集群api 统计监控、灰度发布、频率控制",
    "link"          : "https://github.com/songweihang/knight",
-   "tags"          : ["monitoring and observability"],
+   "tags"          : ["logging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

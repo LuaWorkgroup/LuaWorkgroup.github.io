@@ -2,7 +2,7 @@
    "name"          : "djot",
    "description"   : "A light markup language",
    "link"          : "https://github.com/jgm/djot",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

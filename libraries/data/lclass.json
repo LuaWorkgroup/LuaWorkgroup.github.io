@@ -2,7 +2,7 @@
    "name"          : "lclass",
    "description"   : "Class-based object-oriented programming in Lua",
    "link"          : "https://github.com/andrewmcwatters/lclass",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["oop"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

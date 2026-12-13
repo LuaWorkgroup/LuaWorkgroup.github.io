@@ -2,7 +2,7 @@
    "name"          : "skywalking-nginx-lua",
    "description"   : "The Nginx Lua agent for Apache SkyWalking",
    "link"          : "https://github.com/apache/skywalking-nginx-lua",
-   "tags"          : ["monitoring and observability"],
+   "tags"          : ["logging"],
    "luarocks_name" : "skywalking-nginx-lua",
    "lux_name"      : "skywalking-nginx-lua",
    "last_review"   : null,

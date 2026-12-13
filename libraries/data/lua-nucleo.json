@@ -2,7 +2,7 @@
    "name"          : "lua-nucleo",
    "description"   : "A random collection of core and utility level Lua libraries",
    "link"          : "https://github.com/lua-nucleo/lua-nucleo",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : "lua-nucleo",
    "lux_name"      : "lua-nucleo",
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "Orbit",
    "description"   : "an [MVC]-oriented web framework. No longer under active development.",
    "link"          : "http://keplerproject.org/en/Orbit",
-   "tags"          : ["networking", "web frameworks"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

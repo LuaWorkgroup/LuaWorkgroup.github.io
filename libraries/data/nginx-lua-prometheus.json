@@ -2,7 +2,7 @@
    "name"          : "nginx-lua-prometheus",
    "description"   : "Prometheus metric library for Nginx written in Lua",
    "link"          : "https://github.com/knyar/nginx-lua-prometheus",
-   "tags"          : ["monitoring and observability"],
+   "tags"          : ["logging"],
    "luarocks_name" : "nginx-lua-prometheus",
    "lux_name"      : "nginx-lua-prometheus",
    "last_review"   : null,

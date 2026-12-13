@@ -2,7 +2,7 @@
    "name"          : "awesome-resty",
    "description"   : "A list like this one, but focused on OpenResty.",
    "link"          : "https://github.com/bungle/awesome-resty",
-   "tags"          : ["openresty"],
+   "tags"          : ["openresty", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

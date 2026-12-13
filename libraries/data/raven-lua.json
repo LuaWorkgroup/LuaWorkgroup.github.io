@@ -2,7 +2,7 @@
    "name"          : "raven-lua",
    "description"   : "A Lua interface to Sentry",
    "link"          : "https://github.com/cloudflare/raven-lua",
-   "tags"          : ["debugging and profiling"],
+   "tags"          : ["debugging"],
    "luarocks_name" : "raven",
    "lux_name"      : "raven",
    "last_review"   : null,

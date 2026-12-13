@@ -2,7 +2,7 @@
    "name"          : "plugin-lua",
    "description"   : "Prettier Lua Plugin (WIP)",
    "link"          : "https://github.com/prettier/plugin-lua",
-   "tags"          : ["linters and formatters"],
+   "tags"          : ["static analysis"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

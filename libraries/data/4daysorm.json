@@ -2,7 +2,7 @@
    "name"          : "4DaysORM",
    "description"   : "Lua 4Days ORM for sqlite3 and mysql",
    "link"          : "https://github.com/itdxer/4DaysORM",
-   "tags"          : ["database clients and orms"],
+   "tags"          : ["database"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

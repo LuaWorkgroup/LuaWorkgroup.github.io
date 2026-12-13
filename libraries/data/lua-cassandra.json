@@ -2,7 +2,7 @@
    "name"          : "lua-cassandra",
    "description"   : "Pure Lua driver for Apache Cassandra",
    "link"          : "https://github.com/thibaultcha/lua-cassandra",
-   "tags"          : ["database clients and orms"],
+   "tags"          : ["database"],
    "luarocks_name" : "lua-cassandra",
    "lux_name"      : "lua-cassandra",
    "last_review"   : null,

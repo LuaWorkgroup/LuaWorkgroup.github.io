@@ -2,7 +2,7 @@
    "name"          : "Colors",
    "description"   : "Color manipulation in HSV color space. [*L]",
    "link"          : "http://sputnik.freewisdom.org/lib/colors/",
-   "tags"          : ["gui toolkits and graphics", "other"],
+   "tags"          : ["graphics"],
    "luarocks_name" : "colors",
    "lux_name"      : "colors",
    "last_review"   : null,

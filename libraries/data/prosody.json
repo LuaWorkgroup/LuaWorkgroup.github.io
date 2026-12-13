@@ -2,7 +2,7 @@
    "name"          : "Prosody",
    "description"   : "a lightweight XMPP server written entirely in Lua (using common libraries/modules where necessary). [*L]",
    "link"          : "http://prosody.im/",
-   "tags"          : ["networking", "chat / im / voip"],
+   "tags"          : ["networking", "messaging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

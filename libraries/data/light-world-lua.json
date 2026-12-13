@@ -2,7 +2,7 @@
    "name"          : "light_world.lua",
    "description"   : "A lighting model made for love 2d",
    "link"          : "https://github.com/tanema/light_world.lua",
-   "tags"          : ["graphics and rendering"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

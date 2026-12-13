@@ -2,7 +2,7 @@
    "name"          : "etlua",
    "description"   : "Embedded Lua templates, ERB-style.",
    "link"          : "https://github.com/leafo/etlua",
-   "tags"          : ["templating", "text processing"],
+   "tags"          : ["templating", "text"],
    "luarocks_name" : "etlua",
    "lux_name"      : "etlua",
    "last_review"   : null,

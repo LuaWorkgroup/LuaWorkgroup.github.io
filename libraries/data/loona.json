@@ -2,7 +2,7 @@
    "name"          : "LOona",
    "description"   : "small, fast and extensible CMS with wiki-like features.",
    "link"          : "http://loona.neoscientists.org/",
-   "tags"          : ["networking", "cms / wiki"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "luaossl",
    "description"   : "\"Most comprehensive OpenSSL module in the Lua universe\" - used by lapis, kong, and lua-http.",
    "link"          : "https://github.com/wahern/luaossl",
-   "tags"          : ["cryptography"],
+   "tags"          : ["security"],
    "luarocks_name" : "luaossl",
    "lux_name"      : "luaossl",
    "last_review"   : null,

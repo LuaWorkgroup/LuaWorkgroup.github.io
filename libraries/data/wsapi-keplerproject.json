@@ -2,7 +2,7 @@
    "name"          : "wsapi",
    "description"   : "WSAPI is an API that abstracts the web server from Lua web applications.",
    "link"          : "https://github.com/keplerproject/wsapi",
-   "tags"          : ["web frameworks"],
+   "tags"          : ["web"],
    "luarocks_name" : "wsapi",
    "lux_name"      : "wsapi",
    "last_review"   : null,

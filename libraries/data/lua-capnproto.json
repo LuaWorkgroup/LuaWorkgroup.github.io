@@ -2,7 +2,7 @@
    "name"          : "lua-capnproto",
    "description"   : "Lua-capnp is a pure lua implementation of capnproto based on luajit.",
    "link"          : "https://github.com/calio/lua-capnproto",
-   "tags"          : ["serialization and formats"],
+   "tags"          : ["serialization"],
    "luarocks_name" : "lua-capnproto",
    "lux_name"      : "lua-capnproto",
    "last_review"   : null,

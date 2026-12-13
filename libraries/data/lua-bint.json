@@ -2,7 +2,7 @@
    "name"          : "lua-bint",
    "description"   : "a big integer library in pure Lua.",
    "link"          : "https://github.com/edubart/lua-bint",
-   "tags"          : ["math", "high-precision / arbitrary precision"],
+   "tags"          : ["math"],
    "luarocks_name" : "bint",
    "lux_name"      : "bint",
    "last_review"   : null,

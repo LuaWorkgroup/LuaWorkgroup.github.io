@@ -2,7 +2,7 @@
    "name"          : "catui",
    "description"   : "A very light-weight GUI library for the Löve2D",
    "link"          : "https://github.com/wilhantian/catui",
-   "tags"          : ["gui toolkits"],
+   "tags"          : ["gui"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

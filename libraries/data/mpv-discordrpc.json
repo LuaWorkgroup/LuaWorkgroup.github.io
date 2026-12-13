@@ -2,7 +2,7 @@
    "name"          : "mpv-discordRPC",
    "description"   : "Discord Rich Presence integration for mpv Media Player",
    "link"          : "https://github.com/cniw/mpv-discordRPC",
-   "tags"          : ["image and video"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

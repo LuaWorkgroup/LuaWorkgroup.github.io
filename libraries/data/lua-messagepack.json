@@ -2,7 +2,7 @@
    "name"          : "lua-MessagePack",
    "description"   : "Pure Lua implementation of MessagePack.",
    "link"          : "https://github.com/fperrad/lua-MessagePack",
-   "tags"          : ["parsing and serialization"],
+   "tags"          : ["parsing", "serialization"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "lua-resty-validation",
    "description"   : "Validation Library (Input Validation and Filtering) for Lua and OpenResty.",
    "link"          : "https://github.com/bungle/lua-resty-validation",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : "lua-resty-validation",
    "lux_name"      : "lua-resty-validation",
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "ConcurrentLua",
    "description"   : "Implements an Erlang-style message-passing concurrency model.",
    "link"          : "https://github.com/lefcha/concurrentlua",
-   "tags"          : ["concurrency and multithreading", "concurrency and parallelism"],
+   "tags"          : ["concurrency"],
    "luarocks_name" : "concurrentlua",
    "lux_name"      : "concurrentlua",
    "last_review"   : null,

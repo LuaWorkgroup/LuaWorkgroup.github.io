@@ -2,7 +2,7 @@
    "name"          : "CGILua",
    "description"   : "a tool for creating dynamic HTML pages and manipulating input data from forms using an Apache 2 module, Fast-CGI or traditional CGI. [*L]",
    "link"          : "http://keplerproject.org/cgilua/",
-   "tags"          : ["networking", "cgi / web server bindings"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

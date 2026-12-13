@@ -2,7 +2,7 @@
    "name"          : "lua-resty-postgres",
    "description"   : "Nonblocking Lua PostgreSQL driver library for ngx_lua",
    "link"          : "https://github.com/azurewang/lua-resty-postgres",
-   "tags"          : ["database clients and orms"],
+   "tags"          : ["database"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

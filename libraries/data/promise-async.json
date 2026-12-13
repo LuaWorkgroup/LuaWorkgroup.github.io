@@ -2,7 +2,7 @@
    "name"          : "promise-async",
    "description"   : "Promise & Async in Lua",
    "link"          : "https://github.com/kevinhwang91/promise-async",
-   "tags"          : ["concurrency and parallelism"],
+   "tags"          : ["concurrency"],
    "luarocks_name" : "promise-async",
    "lux_name"      : "promise-async",
    "last_review"   : null,

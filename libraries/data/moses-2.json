@@ -2,7 +2,7 @@
    "name"          : "Moses",
    "description"   : "Library for tables processing.",
    "link"          : "http://yonaba.github.com/Moses",
-   "tags"          : ["tables processing"],
+   "tags"          : ["data structures"],
    "luarocks_name" : "moses",
    "lux_name"      : "moses",
    "last_review"   : null,

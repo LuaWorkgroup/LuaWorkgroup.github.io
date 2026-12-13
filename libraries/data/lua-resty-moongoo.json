@@ -2,7 +2,7 @@
    "name"          : "lua-resty-moongoo",
    "description"   : "MongoDB library for OpenResty",
    "link"          : "https://github.com/isage/lua-resty-moongoo",
-   "tags"          : ["database clients and orms"],
+   "tags"          : ["database"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

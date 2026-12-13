@@ -2,7 +2,7 @@
    "name"          : "plc",
    "description"   : "Pure Lua Crypto",
    "link"          : "https://github.com/philanc/plc",
-   "tags"          : ["cryptography"],
+   "tags"          : ["security"],
    "luarocks_name" : "plc",
    "lux_name"      : "plc",
    "last_review"   : null,

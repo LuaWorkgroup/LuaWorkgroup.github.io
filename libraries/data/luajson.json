@@ -2,7 +2,7 @@
    "name"          : "luajson",
    "description"   : "JSON encoder/decoder implemented in Lua on top of LPeg.",
    "link"          : "https://github.com/harningt/luajson",
-   "tags"          : ["parsing and serialization", "serialization and formats"],
+   "tags"          : ["parsing", "serialization"],
    "luarocks_name" : "luajson",
    "lux_name"      : "luajson",
    "last_review"   : null,

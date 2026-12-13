@@ -2,7 +2,7 @@
    "name"          : "llthreads2",
    "description"   : "Newer rewrite of llthreads.",
    "link"          : "https://github.com/moteus/lua-llthreads2",
-   "tags"          : ["concurrency and multithreading", "concurrency and parallelism"],
+   "tags"          : ["concurrency"],
    "luarocks_name" : "lua-llthreads2",
    "lux_name"      : "lua-llthreads2",
    "last_review"   : null,

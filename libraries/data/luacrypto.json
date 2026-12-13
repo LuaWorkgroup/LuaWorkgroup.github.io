@@ -2,7 +2,7 @@
    "name"          : "LuaCrypto",
    "description"   : "Lua bindings to OpenSSL.",
    "link"          : "https://github.com/mkottman/luacrypto",
-   "tags"          : ["cryptography"],
+   "tags"          : ["security"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "HTK",
    "description"   : "a library of Lua constructors for HTML elements. [*L]",
    "link"          : "http://www.tecgraf.puc-rio.br/~tomas/htk/",
-   "tags"          : ["networking", "html"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

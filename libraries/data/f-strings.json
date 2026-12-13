@@ -2,7 +2,7 @@
    "name"          : "f-strings",
    "description"   : "String interpolation for Lua",
    "link"          : "https://github.com/hishamhm/f-strings",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : "f-strings",
    "lux_name"      : "f-strings",
    "last_review"   : null,

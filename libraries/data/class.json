@@ -2,7 +2,7 @@
    "name"          : "class",
    "description"   : "Oriented Object Programming for Lua",
    "link"          : "https://github.com/torch/class",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

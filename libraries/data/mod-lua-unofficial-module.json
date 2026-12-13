@@ -2,7 +2,7 @@
    "name"          : "mod_lua (unofficial module)",
    "description"   : "an Apache 2 module to enable web based applications much like PHP.",
    "link"          : "http://oss.digirati.com.br/mod_lua/2.0/",
-   "tags"          : ["networking", "cgi / web server bindings"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

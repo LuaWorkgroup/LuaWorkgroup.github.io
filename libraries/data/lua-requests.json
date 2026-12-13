@@ -2,7 +2,7 @@
    "name"          : "lua-requests",
    "description"   : "Requests for Lua!",
    "link"          : "https://github.com/JakobGreen/lua-requests",
-   "tags"          : ["http and networking clients"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : "lua-requests",
    "lux_name"      : "lua-requests",
    "last_review"   : null,

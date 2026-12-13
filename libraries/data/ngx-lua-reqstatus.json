@@ -2,7 +2,7 @@
    "name"          : "ngx_lua_reqstatus",
    "description"   : "实时统计 nginx 状态的 lua 拓展",
    "link"          : "https://github.com/zheng-ji/ngx_lua_reqstatus",
-   "tags"          : ["monitoring and observability"],
+   "tags"          : ["logging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

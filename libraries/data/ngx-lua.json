@@ -2,7 +2,7 @@
    "name"          : "ngx_lua",
    "description"   : "The core piece of OpenResty. Embeds Lua in Nginx and exposes, among other things, the cosocket API for non-blocking sockets (compatible with LuaSocket's API).",
    "link"          : "https://www.nginx.com/resources/wiki/modules/lua/",
-   "tags"          : ["openresty"],
+   "tags"          : ["openresty", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

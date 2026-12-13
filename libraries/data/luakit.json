@@ -2,7 +2,7 @@
    "name"          : "Luakit",
    "description"   : "a highly configurable, micro-browser framework based on WebKit? and GTK+, extensible by Lua.",
    "link"          : "http://luakit.org",
-   "tags"          : ["networking", "web browsers"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

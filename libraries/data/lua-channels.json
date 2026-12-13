@@ -2,7 +2,7 @@
    "name"          : "lua-channels",
    "description"   : "Go style channels in pure Lua",
    "link"          : "https://github.com/majek/lua-channels",
-   "tags"          : ["concurrency and parallelism"],
+   "tags"          : ["concurrency"],
    "luarocks_name" : "lua-channels",
    "lux_name"      : "lua-channels",
    "last_review"   : null,

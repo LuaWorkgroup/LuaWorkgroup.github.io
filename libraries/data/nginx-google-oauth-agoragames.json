@@ -2,7 +2,7 @@
    "name"          : "nginx-google-oauth",
    "description"   : "Lua module to add Google OAuth to nginx",
    "link"          : "https://github.com/agoragames/nginx-google-oauth",
-   "tags"          : ["authentication and authorization"],
+   "tags"          : ["security", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

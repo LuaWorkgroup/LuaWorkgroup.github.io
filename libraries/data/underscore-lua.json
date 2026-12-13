@@ -2,7 +2,7 @@
    "name"          : "underscore-lua",
    "description"   : "Underscore is a utility-belt library for Lua *(archived)*",
    "link"          : "https://github.com/jtarchie/underscore-lua",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : "underscore",
    "lux_name"      : "underscore",
    "last_review"   : null,

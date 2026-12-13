@@ -2,7 +2,7 @@
    "name"          : "lua-resty-http",
    "description"   : "Lua HTTP client driver, built on the cosocket API.",
    "link"          : "https://github.com/ledgetech/lua-resty-http",
-   "tags"          : ["openresty", "http and networking clients"],
+   "tags"          : ["openresty", "web", "networking"],
    "luarocks_name" : "lua-resty-http",
    "lux_name"      : "lua-resty-http",
    "last_review"   : null,

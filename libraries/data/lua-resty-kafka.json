@@ -2,7 +2,7 @@
    "name"          : "lua-resty-kafka",
    "description"   : "Kafka client driver based on OpenResty cosockets.",
    "link"          : "https://github.com/doujiang24/lua-resty-kafka",
-   "tags"          : ["message brokers", "caching and queues"],
+   "tags"          : ["messaging", "database"],
    "luarocks_name" : "lua-resty-kafka",
    "lux_name"      : "lua-resty-kafka",
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "lua-tz",
    "description"   : "Lua date and time functions with support for time zones",
    "link"          : "https://github.com/anaef/lua-tz",
-   "tags"          : ["miscellaneous"],
+   "tags"          : ["time"],
    "luarocks_name" : "lua-tz",
    "lux_name"      : "lua-tz",
    "last_review"   : null,

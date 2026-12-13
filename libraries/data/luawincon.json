@@ -2,7 +2,7 @@
    "name"          : "luawincon",
    "description"   : "Low-level Windows console interface",
    "link"          : "https://github.com/laurasia99/luawincon",
-   "tags"          : ["miscellaneous"],
+   "tags"          : ["os", "cli"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "lua-http",
    "description"   : "Asynchronous HTTP and WebSocket library with client and server APIs, TLS, and HTTP/2; based on cqueues.",
    "link"          : "https://github.com/daurnimator/lua-http",
-   "tags"          : ["network", "networking", "http and networking clients"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : "http",
    "lux_name"      : "http",
    "last_review"   : null,

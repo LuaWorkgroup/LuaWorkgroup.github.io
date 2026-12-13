@@ -2,7 +2,7 @@
    "name"          : "FreeSWITCH",
    "description"   : "an open source communications framework for creation of voice and chat driven products scaling from a soft-phone up to a soft-switch. Supports SIP, H.323, IAX2, XMPP, and more. Includes conferencing, interactive voice response, text to speech/automatic speech recognition, PSTN interconnection, etc. Interfaces with C/C++, Perl, Python, Lua, JavaScript, Java and Mono/.NET.",
    "link"          : "http://www.freeswitch.org/",
-   "tags"          : ["networking", "chat / im / voip"],
+   "tags"          : ["networking", "messaging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

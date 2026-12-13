@@ -2,7 +2,7 @@
    "name"          : "luazen",
    "description"   : "A small self-contained library with base64 and base58 encoding functions (base58 uses the Bitcoin alphabet). It also includes low-grade cryptographic functions (MD5, SHA1, RC4) and compression functions (LZF). No dependencies.",
    "link"          : "https://github.com/philanc/luazen",
-   "tags"          : ["text processing", "binary-to-text encoding"],
+   "tags"          : ["text", "serialization"],
    "luarocks_name" : "luazen",
    "lux_name"      : "luazen",
    "last_review"   : null,

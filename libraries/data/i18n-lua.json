@@ -2,7 +2,7 @@
    "name"          : "i18n.lua",
    "description"   : "Internationalization library with locales, formatting, and pluralization.",
    "link"          : "https://github.com/kikito/i18n.lua",
-   "tags"          : ["humanize", "text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : "i18n",
    "lux_name"      : "i18n",
    "last_review"   : null,

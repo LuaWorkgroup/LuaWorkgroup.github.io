@@ -2,7 +2,7 @@
    "name"          : "jsonschema",
    "description"   : "Pure Lua JSON schema validator for Lua/LuaJIT",
    "link"          : "https://github.com/api7/jsonschema",
-   "tags"          : ["serialization and formats"],
+   "tags"          : ["serialization"],
    "luarocks_name" : "jsonschema",
    "lux_name"      : "jsonschema",
    "last_review"   : null,

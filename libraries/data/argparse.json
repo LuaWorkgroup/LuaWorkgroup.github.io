@@ -2,7 +2,7 @@
    "name"          : "argparse",
    "description"   : "A feature-rich command line parser inspired by argparse for Python.",
    "link"          : "https://github.com/mpeterv/argparse",
-   "tags"          : ["command-line utilities"],
+   "tags"          : ["cli"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

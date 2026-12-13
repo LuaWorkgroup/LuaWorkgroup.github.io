@@ -2,7 +2,7 @@
    "name"          : "Lua Fun",
    "description"   : "High-performance functional programming library designed for LuaJIT.",
    "link"          : "https://github.com/luafun/luafun",
-   "tags"          : ["utility belts", "general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : "fun",
    "lux_name"      : "fun",
    "last_review"   : null,

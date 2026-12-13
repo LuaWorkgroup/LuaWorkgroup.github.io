@@ -2,7 +2,7 @@
    "name"          : "love-release",
    "description"   : ":love_letter: Lua script that makes LÖVE game release easier *(archived)*",
    "link"          : "https://github.com/MisterDA/love-release",
-   "tags"          : ["build systems"],
+   "tags"          : ["build"],
    "luarocks_name" : "love-release",
    "lux_name"      : "love-release",
    "last_review"   : null,

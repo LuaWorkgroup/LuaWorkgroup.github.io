@@ -2,7 +2,7 @@
    "name"          : "lua-resty-requests",
    "description"   : "Yet Another HTTP library for OpenResty - For human beings!",
    "link"          : "https://github.com/tokers/lua-resty-requests",
-   "tags"          : ["http and networking clients"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : "lua-resty-requests",
    "lux_name"      : "lua-resty-requests",
    "last_review"   : null,

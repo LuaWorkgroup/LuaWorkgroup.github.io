@@ -2,7 +2,7 @@
    "name"          : "LuaMemorySnapshotDump",
    "description"   : "Lua memory snapshot dump utility, used for memory leak detection。",
    "link"          : "https://github.com/yaukeywang/LuaMemorySnapshotDump",
-   "tags"          : ["debugging and profiling"],
+   "tags"          : ["debugging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

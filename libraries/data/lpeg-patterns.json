@@ -2,7 +2,7 @@
    "name"          : "lpeg_patterns",
    "description"   : "A collection of LPeg patterns.",
    "link"          : "https://github.com/daurnimator/lpeg_patterns",
-   "tags"          : ["parsing and serialization", "text processing"],
+   "tags"          : ["parsing", "serialization", "text"],
    "luarocks_name" : "lpeg_patterns",
    "lux_name"      : "lpeg_patterns",
    "last_review"   : null,

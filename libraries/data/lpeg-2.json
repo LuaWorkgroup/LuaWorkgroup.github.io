@@ -2,7 +2,7 @@
    "name"          : "LPeg",
    "description"   : "a New Pattern-Matching Library for Lua. See also LpegRecipes.",
    "link"          : "http://www.inf.puc-rio.br/~roberto/lpeg.html",
-   "tags"          : ["text processing", "pattern matching / templates / preprocessing"],
+   "tags"          : ["text", "templating"],
    "luarocks_name" : "lpeg",
    "lux_name"      : "lpeg",
    "last_review"   : null,

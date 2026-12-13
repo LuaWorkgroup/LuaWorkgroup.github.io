@@ -2,7 +2,7 @@
    "name"          : "locco",
    "description"   : "Locco is Docco in Lua.",
    "link"          : "https://github.com/rgieseke/locco",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

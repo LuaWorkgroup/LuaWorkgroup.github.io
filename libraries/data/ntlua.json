@@ -2,7 +2,7 @@
    "name"          : "NTLua",
    "description"   : "a Lua module and console application to create Windows NT administration and logon scripts.",
    "link"          : "http://www.tecgraf.puc-rio.br/~scuri/ntlua/",
-   "tags"          : ["shell"],
+   "tags"          : ["cli", "os"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "lua-resty-redis",
    "description"   : "Lua Redis client driver for OpenResty.",
    "link"          : "https://github.com/openresty/lua-resty-redis",
-   "tags"          : ["data stores", "database clients and orms"],
+   "tags"          : ["database"],
    "luarocks_name" : "lua-resty-redis",
    "lux_name"      : "lua-resty-redis",
    "last_review"   : null,

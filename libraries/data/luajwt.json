@@ -2,7 +2,7 @@
    "name"          : "luajwt",
    "description"   : "JSON Web Tokens for Lua",
    "link"          : "https://github.com/x25/luajwt",
-   "tags"          : ["authentication and authorization"],
+   "tags"          : ["security", "web"],
    "luarocks_name" : "luajwt",
    "lux_name"      : "luajwt",
    "last_review"   : null,

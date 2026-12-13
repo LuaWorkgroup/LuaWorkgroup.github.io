@@ -2,7 +2,7 @@
    "name"          : "llthreads",
    "description"   : "A simple wrapper for low-level pthreads & WIN32 threads.",
    "link"          : "https://github.com/Neopallium/lua-llthreads",
-   "tags"          : ["concurrency and multithreading"],
+   "tags"          : ["concurrency"],
    "luarocks_name" : "lua-llthreads",
    "lux_name"      : "lua-llthreads",
    "last_review"   : null,

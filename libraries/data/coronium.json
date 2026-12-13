@@ -2,7 +2,7 @@
    "name"          : "Coronium",
    "description"   : "Simple cloud platform supporting analytics, data objects, user management, and more.",
    "link"          : "https://develephant.github.io/coronium-core-docs/",
-   "tags"          : ["game development"],
+   "tags"          : ["games"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

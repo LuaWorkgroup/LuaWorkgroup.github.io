@@ -2,7 +2,7 @@
    "name"          : "Mako Server",
    "description"   : "Lua App Server includes support for client/server HTTP/HTTPS, (secure) sockets, client/server WebSockets?, MQTT client, WebDAV server, and Lua Server Pages (LSP) for creating web apps.",
    "link"          : "https://makoserver.net/",
-   "tags"          : ["networking", "web servers"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

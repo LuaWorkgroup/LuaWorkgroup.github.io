@@ -2,7 +2,7 @@
    "name"          : "lrc-immich-plugin",
    "description"   : "Lightroom Classic Plugin for Immich",
    "link"          : "https://github.com/bmachek/lrc-immich-plugin",
-   "tags"          : ["image and video"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

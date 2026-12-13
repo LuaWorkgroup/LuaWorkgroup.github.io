@@ -2,7 +2,7 @@
    "name"          : "The Lua Class Library",
    "description"   : "A class library (provides support for the class keyword)",
    "link"          : "http://luaforge.net/projects/class/",
-   "tags"          : ["miscellaneous"],
+   "tags"          : ["oop"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

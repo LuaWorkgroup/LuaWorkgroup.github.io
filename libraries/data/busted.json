@@ -2,7 +2,7 @@
    "name"          : "busted",
    "description"   : "Elegant Lua unit testing",
    "link"          : "https://github.com/lunarmodules/busted",
-   "tags"          : ["unit testing", "unit tests", "testing"],
+   "tags"          : ["testing"],
    "luarocks_name" : "busted",
    "lux_name"      : "busted",
    "last_review"   : null,

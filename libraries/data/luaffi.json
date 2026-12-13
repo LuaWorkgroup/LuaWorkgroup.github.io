@@ -2,7 +2,7 @@
    "name"          : "luaffi",
    "description"   : "Standalone FFI library, compatible with the LuaJIT FFI interface.",
    "link"          : "https://github.com/jmckaskill/luaffi",
-   "tags"          : ["foreign function interfaces"],
+   "tags"          : ["ffi"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

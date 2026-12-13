@@ -2,7 +2,7 @@
    "name"          : "MixLua",
    "description"   : "an onload preprocessor for Lua files and allow mixing of Lua code with other data.",
    "link"          : "http://thomas-lavergne.org/projects.html",
-   "tags"          : ["text processing", "pattern matching / templates / preprocessing"],
+   "tags"          : ["text", "templating"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

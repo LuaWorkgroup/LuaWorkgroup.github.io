@@ -2,7 +2,7 @@
    "name"          : "lua-term",
    "description"   : "Terminal operations and manipulations.",
    "link"          : "https://github.com/hoelzro/lua-term",
-   "tags"          : ["command-line utilities"],
+   "tags"          : ["cli"],
    "luarocks_name" : "lua-term",
    "lux_name"      : "lua-term",
    "last_review"   : null,

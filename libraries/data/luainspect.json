@@ -2,7 +2,7 @@
    "name"          : "LuaInspect",
    "description"   : "Lua's most powerful code analysis and linting tool, built on Metalua. Used by ZeroBraneStudio, among others.",
    "link"          : "https://github.com/davidm/lua-inspect",
-   "tags"          : ["analysis tools and asts", "linters and formatters"],
+   "tags"          : ["static analysis", "parsing"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

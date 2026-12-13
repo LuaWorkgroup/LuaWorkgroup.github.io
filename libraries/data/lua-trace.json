@@ -2,7 +2,7 @@
    "name"          : "lua-trace",
    "description"   : "Trace for debug lua",
    "link"          : "https://github.com/cloudwu/lua-trace",
-   "tags"          : ["debugging and profiling"],
+   "tags"          : ["debugging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

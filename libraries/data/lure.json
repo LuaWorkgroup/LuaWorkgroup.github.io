@@ -2,7 +2,7 @@
    "name"          : "LURE",
    "description"   : "Lua User Interface Rendering engine *(archived)*",
    "link"          : "https://github.com/rdlaitila/LURE",
-   "tags"          : ["gui toolkits"],
+   "tags"          : ["gui"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

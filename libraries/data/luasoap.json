@@ -2,7 +2,7 @@
    "name"          : "LuaSOAP",
    "description"   : ". [*L]",
    "link"          : "http://tomasguisasola.github.io/luasoap/",
-   "tags"          : ["networking", "xml / xml-rpc / soap"],
+   "tags"          : ["networking", "serialization", "messaging"],
    "luarocks_name" : "luasoap",
    "lux_name"      : "luasoap",
    "last_review"   : null,

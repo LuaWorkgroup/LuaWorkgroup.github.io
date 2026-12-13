@@ -2,7 +2,7 @@
    "name"          : "AbsTK",
    "description"   : "The Abstract Toolkit – a widget toolkit for GUI and text-mode applications.",
    "link"          : "https://github.com/PedroAlvesV/AbsTK",
-   "tags"          : ["gui toolkits"],
+   "tags"          : ["gui"],
    "luarocks_name" : "abstk",
    "lux_name"      : "abstk",
    "last_review"   : null,

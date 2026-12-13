@@ -2,7 +2,7 @@
    "name"          : "luajit-request",
    "description"   : "Simple HTTPS for LuaJIT!",
    "link"          : "https://github.com/LPGhatguy/luajit-request",
-   "tags"          : ["http and networking clients"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

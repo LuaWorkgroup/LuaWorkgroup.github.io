@@ -2,7 +2,7 @@
    "name"          : "orbit",
    "description"   : "Orbit is an MVC web framework for Lua. *(archived)*",
    "link"          : "https://github.com/keplerproject/orbit",
-   "tags"          : ["web frameworks"],
+   "tags"          : ["web"],
    "luarocks_name" : "orbit",
    "lux_name"      : "orbit",
    "last_review"   : null,

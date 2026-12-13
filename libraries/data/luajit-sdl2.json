@@ -2,7 +2,7 @@
    "name"          : "LuaJIT-SDL2",
    "description"   : "ffi binding to SDL2 with audio and threads.",
    "link"          : "https://github.com/sonoro1234/LuaJIT-SDL2",
-   "tags"          : ["gui toolkits and graphics", "sdl (simple directmedia layer)"],
+   "tags"          : ["graphics", "games"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

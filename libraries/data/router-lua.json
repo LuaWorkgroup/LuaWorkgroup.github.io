@@ -2,7 +2,7 @@
    "name"          : "router.lua",
    "description"   : "A barebones router for Lua. It matches urls and executes lua functions. *(archived)*",
    "link"          : "https://github.com/APItools/router.lua",
-   "tags"          : ["web frameworks"],
+   "tags"          : ["web"],
    "luarocks_name" : "router",
    "lux_name"      : "router",
    "last_review"   : null,

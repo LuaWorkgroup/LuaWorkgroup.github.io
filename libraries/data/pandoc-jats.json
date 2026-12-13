@@ -2,7 +2,7 @@
    "name"          : "pandoc-jats",
    "description"   : "A Lua custom writer for Pandoc generating JATS XML *(archived)*",
    "link"          : "https://github.com/mfenner/pandoc-jats",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

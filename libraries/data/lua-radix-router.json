@@ -2,7 +2,7 @@
    "name"          : "lua-radix-router",
    "description"   : "A lightweight high-performance and radix tree based router for Lua/LuaJIT/OpenResty",
    "link"          : "https://github.com/vm-001/lua-radix-router",
-   "tags"          : ["web frameworks"],
+   "tags"          : ["web"],
    "luarocks_name" : "radix-router",
    "lux_name"      : "radix-router",
    "last_review"   : null,

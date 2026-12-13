@@ -2,7 +2,7 @@
    "name"          : "lua-resty-redis-util",
    "description"   : "openresty/lua-resty-redis 封装工具类",
    "link"          : "https://github.com/anjia0532/lua-resty-redis-util",
-   "tags"          : ["database clients and orms"],
+   "tags"          : ["database"],
    "luarocks_name" : "lua-resty-redis-util",
    "lux_name"      : "lua-resty-redis-util",
    "last_review"   : null,

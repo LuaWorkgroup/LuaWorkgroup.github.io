@@ -2,7 +2,7 @@
    "name"          : "luastatic",
    "description"   : "Simple tool for turning Lua programs into standalone executables.",
    "link"          : "https://github.com/ers35/luastatic",
-   "tags"          : ["build tools and standalone makers", "build systems"],
+   "tags"          : ["build"],
    "luarocks_name" : "luastatic",
    "lux_name"      : "luastatic",
    "last_review"   : null,

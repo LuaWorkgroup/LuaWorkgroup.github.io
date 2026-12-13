@@ -2,7 +2,7 @@
    "name"          : "Luapress",
    "description"   : ":newspaper: Static site/blog generator written in Lua. *(archived)*",
    "link"          : "https://github.com/Fizzadar/Luapress",
-   "tags"          : ["web frameworks"],
+   "tags"          : ["web"],
    "luarocks_name" : "luapress",
    "lux_name"      : "luapress",
    "last_review"   : null,

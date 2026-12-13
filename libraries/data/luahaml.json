@@ -2,7 +2,7 @@
    "name"          : "LuaHaml",
    "description"   : ", an implementation of the [Haml] template language",
    "link"          : "https://github.com/norman/lua-haml",
-   "tags"          : ["text processing", "markup languages"],
+   "tags"          : ["text", "parsing"],
    "luarocks_name" : "luahaml",
    "lux_name"      : "luahaml",
    "last_review"   : null,

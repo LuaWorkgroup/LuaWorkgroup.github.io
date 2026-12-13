@@ -2,7 +2,7 @@
    "name"          : "lua-resty-ssdb",
    "description"   : "Lua ssdb client driver for the ngx_lua based on the cosocket API, SSDB is a leveldb server.",
    "link"          : "https://github.com/LazyZhu/lua-resty-ssdb",
-   "tags"          : ["database clients and orms"],
+   "tags"          : ["database"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

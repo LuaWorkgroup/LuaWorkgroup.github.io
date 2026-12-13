@@ -2,7 +2,7 @@
    "name"          : "luatrace",
    "description"   : "Toolset for tracing/analyzing/profiling script execution and generating detailed reports.",
    "link"          : "https://github.com/geoffleyland/luatrace",
-   "tags"          : ["debugging and profiling"],
+   "tags"          : ["debugging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

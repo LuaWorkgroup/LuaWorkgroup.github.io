@@ -2,7 +2,7 @@
    "name"          : "elasticsearch-lua",
    "description"   : "Lua client for Elasticsearch",
    "link"          : "https://github.com/DhavalKapil/elasticsearch-lua",
-   "tags"          : ["database clients and orms"],
+   "tags"          : ["database"],
    "luarocks_name" : "elasticsearch",
    "lux_name"      : "elasticsearch",
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "lua-htmlparser",
    "description"   : "An HTML parser for lua.",
    "link"          : "https://github.com/msva/lua-htmlparser",
-   "tags"          : ["serialization and formats"],
+   "tags"          : ["serialization"],
    "luarocks_name" : "htmlparser",
    "lux_name"      : "htmlparser",
    "last_review"   : null,

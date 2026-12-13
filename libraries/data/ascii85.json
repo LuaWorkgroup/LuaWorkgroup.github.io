@@ -2,7 +2,7 @@
    "name"          : "Ascii85",
    "description"   : "A pure Lua implementation of Ascii85[6] Encoding",
    "link"          : "https://github.com/SatheeshJM/Ascii85-Encoding-in-Pure-Lua",
-   "tags"          : ["text processing", "binary-to-text encoding"],
+   "tags"          : ["text", "serialization"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

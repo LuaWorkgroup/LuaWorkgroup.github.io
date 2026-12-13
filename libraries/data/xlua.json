@@ -2,7 +2,7 @@
    "name"          : "xlua",
    "description"   : "A set of useful functions to extend Lua (string, table, ...).",
    "link"          : "https://github.com/torch/xlua",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : "xlua",
    "lux_name"      : "xlua",
    "last_review"   : null,

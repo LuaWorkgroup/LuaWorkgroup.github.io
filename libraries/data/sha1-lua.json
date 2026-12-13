@@ -2,7 +2,7 @@
    "name"          : "sha1.lua",
    "description"   : "(Deprecated Repo) SHA-1 secure hash computation, and HMAC-SHA1 signature computation in Lua (5.1)",
    "link"          : "https://github.com/kikito/sha1.lua",
-   "tags"          : ["cryptography"],
+   "tags"          : ["security"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

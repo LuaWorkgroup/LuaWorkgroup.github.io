@@ -2,7 +2,7 @@
    "name"          : "Luvent",
    "description"   : "Simple Event Library for Lua",
    "link"          : "https://github.com/ejmr/Luvent",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

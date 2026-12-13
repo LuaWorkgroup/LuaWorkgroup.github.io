@@ -2,7 +2,7 @@
    "name"          : "nginx-prometheus-metrics",
    "description"   : "A production demo to collect prometheus metrics for nginx with lua embedded.",
    "link"          : "https://github.com/sysulq/nginx-prometheus-metrics",
-   "tags"          : ["monitoring and observability"],
+   "tags"          : ["logging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

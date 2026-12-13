@@ -2,7 +2,7 @@
    "name"          : "lua-struct",
    "description"   : "Implementation of binary packing/unpacking in pure lua",
    "link"          : "https://github.com/iryont/lua-struct",
-   "tags"          : ["serialization and formats"],
+   "tags"          : ["serialization"],
    "luarocks_name" : "lua-struct",
    "lux_name"      : "lua-struct",
    "last_review"   : null,

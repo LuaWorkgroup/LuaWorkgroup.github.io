@@ -2,7 +2,7 @@
    "name"          : "mpv-autosub",
    "description"   : "Fully automatic subtitle downloading for the MPV media player",
    "link"          : "https://github.com/davidde/mpv-autosub",
-   "tags"          : ["image and video"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

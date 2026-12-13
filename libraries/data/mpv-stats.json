@@ -2,7 +2,7 @@
    "name"          : "mpv-stats",
    "description"   : "Display file statistics in mpv.",
    "link"          : "https://github.com/Argon-/mpv-stats",
-   "tags"          : ["image and video"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

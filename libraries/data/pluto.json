@@ -2,7 +2,7 @@
    "name"          : "Pluto",
    "description"   : "heavy-duty persistence for Lua. See also PlutoLibrary.",
    "link"          : "http://luaforge.net/projects/pluto/",
-   "tags"          : ["persistence / serialization"],
+   "tags"          : ["serialization"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

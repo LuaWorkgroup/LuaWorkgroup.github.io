@@ -2,7 +2,7 @@
    "name"          : "Mio",
    "description"   : "API statistics/summary and health datas in NGINX based on OpenResty/ngx_lua, just like NGINX Plus",
    "link"          : "https://github.com/iresty/Mio",
-   "tags"          : ["monitoring and observability"],
+   "tags"          : ["logging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "croissant",
    "description"   : "🥐 A Lua REPL and debugger",
    "link"          : "https://github.com/giann/croissant",
-   "tags"          : ["debugging and profiling"],
+   "tags"          : ["debugging"],
    "luarocks_name" : "croissant",
    "lux_name"      : "croissant",
    "last_review"   : null,

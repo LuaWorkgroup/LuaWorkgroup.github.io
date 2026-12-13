@@ -2,7 +2,7 @@
    "name"          : "lredis",
    "description"   : "Asynchronous Redis client with pipelining and Pub/Sub support; based on cqueues.",
    "link"          : "https://github.com/daurnimator/lredis",
-   "tags"          : ["data stores", "networking"],
+   "tags"          : ["database", "networking"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "JSONRPC4Lua",
    "description"   : "JSON-RPC-over-http client (or server in a CGILua environment) for Lua. [*L]",
    "link"          : "http://json.luaforge.net/",
-   "tags"          : ["networking", "json-rpc"],
+   "tags"          : ["networking", "messaging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

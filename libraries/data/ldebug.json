@@ -2,7 +2,7 @@
    "name"          : "ldebug",
    "description"   : "A Lua Remote Debugger",
    "link"          : "https://github.com/cloudwu/ldebug",
-   "tags"          : ["debugging and profiling"],
+   "tags"          : ["debugging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

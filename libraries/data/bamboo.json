@@ -2,7 +2,7 @@
    "name"          : "bamboo",
    "description"   : "Bamboo is the web framework of Lua based on Mongrel2, ZeroMQ and NoSQL database.",
    "link"          : "https://github.com/miketang84/bamboo",
-   "tags"          : ["web frameworks"],
+   "tags"          : ["web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

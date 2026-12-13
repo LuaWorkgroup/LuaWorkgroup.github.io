@@ -2,7 +2,7 @@
    "name"          : "OpenTX-Telemetry-Widget",
    "description"   : "INAV Lua Telemetry with support for EdgeTX",
    "link"          : "https://github.com/iNavFlight/OpenTX-Telemetry-Widget",
-   "tags"          : ["scientific computing"],
+   "tags"          : ["math"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

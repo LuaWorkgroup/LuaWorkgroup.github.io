@@ -2,7 +2,7 @@
    "name"          : "protoc-gen-lua",
    "description"   : "Google's Protocol Buffers project, ported to Lua",
    "link"          : "https://github.com/sean-lin/protoc-gen-lua",
-   "tags"          : ["serialization and formats"],
+   "tags"          : ["serialization"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

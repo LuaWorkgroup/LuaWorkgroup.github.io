@@ -2,7 +2,7 @@
    "name"          : "lua-resty-upstream-healthcheck",
    "description"   : "Health Checker for Nginx Upstream Servers in Pure Lua",
    "link"          : "https://github.com/openresty/lua-resty-upstream-healthcheck",
-   "tags"          : ["monitoring and observability"],
+   "tags"          : ["logging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

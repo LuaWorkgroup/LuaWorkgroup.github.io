@@ -2,7 +2,7 @@
    "name"          : "prometheus-lua-nginx",
    "description"   : "API Gateway monitoring tools, out-of-box dashboard helps you find out performance issue,help improve SLA.",
    "link"          : "https://github.com/zrbcool/prometheus-lua-nginx",
-   "tags"          : ["monitoring and observability"],
+   "tags"          : ["logging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

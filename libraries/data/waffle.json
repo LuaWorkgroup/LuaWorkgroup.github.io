@@ -2,7 +2,7 @@
    "name"          : "waffle",
    "description"   : "Fast, asynchronous web framework for Lua/Torch",
    "link"          : "https://github.com/benglard/waffle",
-   "tags"          : ["web frameworks"],
+   "tags"          : ["web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

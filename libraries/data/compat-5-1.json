@@ -2,7 +2,7 @@
    "name"          : "Compat-5.1",
    "description"   : "simulates the Lua 5.1 package model under Lua 5.0 so you can use 5.1 packages. [*L]",
    "link"          : "http://keplerproject.org/compat/",
-   "tags"          : ["miscellaneous"],
+   "tags"          : ["utilities"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

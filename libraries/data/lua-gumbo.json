@@ -2,7 +2,7 @@
    "name"          : "lua-gumbo",
    "description"   : "HTML5 parser and DOM API.",
    "link"          : "https://gitlab.com/craigbarnes/lua-gumbo",
-   "tags"          : ["networking", "html"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

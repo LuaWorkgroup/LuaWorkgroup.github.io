@@ -2,7 +2,7 @@
    "name"          : "lrexlib",
    "description"   : "a POSIX and Perl (PCRE) regular expression library for Lua.",
    "link"          : "http://luaforge.net/projects/lrexlib/",
-   "tags"          : ["text processing", "pattern matching / templates / preprocessing"],
+   "tags"          : ["text", "templating"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

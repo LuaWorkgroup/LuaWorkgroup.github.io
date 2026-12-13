@@ -2,7 +2,7 @@
    "name"          : "luastar",
    "description"   : "一个基于openresty的http接口开发框架或网关",
    "link"          : "https://github.com/luastar/luastar",
-   "tags"          : ["web frameworks"],
+   "tags"          : ["web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "Binary Heaps",
    "description"   : "Implementation of binary heaps in pure Lua.",
    "link"          : "http://yonaba.github.com/Binary-Heaps",
-   "tags"          : ["miscellaneous"],
+   "tags"          : ["data structures"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "mpv_thumbnail_script",
    "description"   : "A Lua script to show preview thumbnails in mpv's OSC seekbar, sans external dependencies",
    "link"          : "https://github.com/TheAMM/mpv_thumbnail_script",
-   "tags"          : ["image and video"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

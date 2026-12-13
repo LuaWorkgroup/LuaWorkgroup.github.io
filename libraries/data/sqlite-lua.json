@@ -2,7 +2,7 @@
    "name"          : "sqlite.lua",
    "description"   : "SQLite LuaJIT binding with a very simple api.",
    "link"          : "https://github.com/kkharji/sqlite.lua",
-   "tags"          : ["database clients and orms"],
+   "tags"          : ["database"],
    "luarocks_name" : "sqlite",
    "lux_name"      : "sqlite",
    "last_review"   : null,

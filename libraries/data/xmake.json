@@ -2,7 +2,7 @@
    "name"          : "xmake",
    "description"   : "🔥 A cross-platform build utility based on Lua",
    "link"          : "https://github.com/xmake-io/xmake",
-   "tags"          : ["build systems"],
+   "tags"          : ["build"],
    "luarocks_name" : "xmake",
    "lux_name"      : "xmake",
    "last_review"   : null,

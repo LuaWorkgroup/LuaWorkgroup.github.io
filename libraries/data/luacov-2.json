@@ -2,7 +2,7 @@
    "name"          : "luacov",
    "description"   : "Simple coverage analyzer, used by busted and telescope for checking test coverage.",
    "link"          : "http://keplerproject.github.io/luacov/",
-   "tags"          : ["analysis tools and asts"],
+   "tags"          : ["static analysis", "parsing"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "Kong",
    "description"   : "Microservice & API Management Layer.",
    "link"          : "https://github.com/Kong/kong",
-   "tags"          : ["openresty"],
+   "tags"          : ["openresty", "web"],
    "luarocks_name" : "kong",
    "lux_name"      : "kong",
    "last_review"   : null,

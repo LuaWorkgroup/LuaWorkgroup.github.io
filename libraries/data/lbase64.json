@@ -2,7 +2,7 @@
    "name"          : "lbase64",
    "description"   : "Lua base64 decoder/encoder",
    "link"          : "https://github.com/iskolbin/lbase64",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "lustache",
    "description"   : "Mustache templates for Lua",
    "link"          : "https://github.com/Olivine-Labs/lustache",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : "lustache",
    "lux_name"      : "lustache",
    "last_review"   : null,

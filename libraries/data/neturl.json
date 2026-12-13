@@ -2,7 +2,7 @@
    "name"          : "neturl",
    "description"   : "URL and Query string parser, builder, normalizer for Lua",
    "link"          : "https://github.com/golgote/neturl",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

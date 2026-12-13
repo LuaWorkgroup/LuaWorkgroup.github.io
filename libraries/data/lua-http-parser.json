@@ -2,7 +2,7 @@
    "name"          : "lua-http-parser",
    "description"   : "Lua binding to Ryan Dahl's \"http-parser\".",
    "link"          : "https://github.com/brimworks/lua-http-parser",
-   "tags"          : ["http and networking clients"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

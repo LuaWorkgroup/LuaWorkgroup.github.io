@@ -2,7 +2,7 @@
    "name"          : "FrskyTelemetryScript",
    "description"   : "A LUA telemetry script and widget for the Horus X10(S),X12 and Taranis X9D+,X9E,QX7 and X-Lite radios using ArduPilot frsky passthru protocol",
    "link"          : "https://github.com/yaapu/FrskyTelemetryScript",
-   "tags"          : ["scientific computing"],
+   "tags"          : ["math"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

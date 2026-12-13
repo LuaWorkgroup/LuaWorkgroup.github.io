@@ -2,7 +2,7 @@
    "name"          : "rest.nvim",
    "description"   : "A very fast, powerful, extensible and asynchronous Neovim HTTP client written in Lua.",
    "link"          : "https://github.com/rest-nvim/rest.nvim",
-   "tags"          : ["http and networking clients"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

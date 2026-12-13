@@ -2,7 +2,7 @@
    "name"          : "redis-lua",
    "description"   : "Pure Lua client library for Redis.",
    "link"          : "https://github.com/nrk/redis-lua",
-   "tags"          : ["data stores", "database clients and orms"],
+   "tags"          : ["database"],
    "luarocks_name" : "redis-lua",
    "lux_name"      : "redis-lua",
    "last_review"   : null,

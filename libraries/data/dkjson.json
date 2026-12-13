@@ -2,7 +2,7 @@
    "name"          : "dkjson",
    "description"   : "JSON encoder/decoder implemented in pure Lua.",
    "link"          : "http://dkolf.de/src/dkjson-lua.fsl/home",
-   "tags"          : ["parsing and serialization"],
+   "tags"          : ["parsing", "serialization"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

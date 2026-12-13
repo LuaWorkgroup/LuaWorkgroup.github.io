@@ -2,7 +2,7 @@
    "name"          : "lua-imagick",
    "description"   : "Lua pure-c bindings to ImageMagick",
    "link"          : "https://github.com/isage/lua-imagick",
-   "tags"          : ["image and video"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

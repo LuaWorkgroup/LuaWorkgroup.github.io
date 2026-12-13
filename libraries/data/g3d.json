@@ -2,7 +2,7 @@
    "name"          : "g3d",
    "description"   : "Simple and easy 3D engine for LÖVE.",
    "link"          : "https://github.com/groverburger/g3d",
-   "tags"          : ["graphics and rendering"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

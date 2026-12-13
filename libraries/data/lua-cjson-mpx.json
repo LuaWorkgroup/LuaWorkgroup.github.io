@@ -2,7 +2,7 @@
    "name"          : "lua-cjson",
    "description"   : "Blazing fast JSON encoding/decoding implemented in C and exposed to Lua.",
    "link"          : "https://github.com/mpx/lua-cjson",
-   "tags"          : ["parsing and serialization"],
+   "tags"          : ["parsing", "serialization"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

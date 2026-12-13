@@ -2,7 +2,7 @@
    "name"          : "RxLua",
    "description"   : "Reactive Extensions, Observables, etc.",
    "link"          : "https://github.com/bjornbytes/RxLua",
-   "tags"          : ["utility belts", "concurrency and parallelism"],
+   "tags"          : ["utilities", "concurrency"],
    "luarocks_name" : "rxlua",
    "lux_name"      : "rxlua",
    "last_review"   : null,

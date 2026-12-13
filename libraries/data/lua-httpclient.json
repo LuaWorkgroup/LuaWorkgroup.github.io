@@ -2,7 +2,7 @@
    "name"          : "lua-httpclient",
    "description"   : "A unified http/s client library for lua *(archived)*",
    "link"          : "https://github.com/lusis/lua-httpclient",
-   "tags"          : ["http and networking clients"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : "httpclient",
    "lux_name"      : "httpclient",
    "last_review"   : null,

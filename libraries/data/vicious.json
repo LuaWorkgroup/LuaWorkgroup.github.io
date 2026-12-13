@@ -2,7 +2,7 @@
    "name"          : "vicious",
    "description"   : "Vicious is a modular widget library for the \"awesome\" window manager.",
    "link"          : "https://github.com/vicious-widgets/vicious",
-   "tags"          : ["gui toolkits"],
+   "tags"          : ["gui"],
    "luarocks_name" : "vicious",
    "lux_name"      : "vicious",
    "last_review"   : null,

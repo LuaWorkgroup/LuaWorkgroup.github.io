@@ -2,7 +2,7 @@
    "name"          : "LuaJIT FFI",
    "description"   : "LuaJIT's mechanism for calling external C functions and using C data structures from pure Lua code.",
    "link"          : "http://luajit.org/ext_ffi.html",
-   "tags"          : ["foreign function interfaces"],
+   "tags"          : ["ffi"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

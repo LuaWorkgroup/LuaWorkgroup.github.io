@@ -2,7 +2,7 @@
    "name"          : "magick",
    "description"   : "Lua bindings to ImageMagick for LuaJIT using FFI.",
    "link"          : "https://github.com/leafo/magick",
-   "tags"          : ["image manipulation", "image and video"],
+   "tags"          : ["graphics"],
    "luarocks_name" : "magick",
    "lux_name"      : "magick",
    "last_review"   : null,

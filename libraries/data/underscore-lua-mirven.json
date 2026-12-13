@@ -2,7 +2,7 @@
    "name"          : "underscore.lua",
    "description"   : "A utility library for Lua",
    "link"          : "https://github.com/mirven/underscore.lua",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

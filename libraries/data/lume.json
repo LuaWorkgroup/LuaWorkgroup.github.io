@@ -2,7 +2,7 @@
    "name"          : "lume",
    "description"   : "Utility belt library geared toward game development.",
    "link"          : "https://github.com/rxi/lume",
-   "tags"          : ["game development", "general purpose libraries"],
+   "tags"          : ["games", "utilities"],
    "luarocks_name" : "lume",
    "lux_name"      : "lume",
    "last_review"   : null,

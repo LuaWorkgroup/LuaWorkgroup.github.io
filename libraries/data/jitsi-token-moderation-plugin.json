@@ -2,7 +2,7 @@
    "name"          : "jitsi-token-moderation-plugin",
    "description"   : "Lua plugin for jitsi which determines whether users are moderator or not based on token contents",
    "link"          : "https://github.com/nvonahsen/jitsi-token-moderation-plugin",
-   "tags"          : ["authentication and authorization"],
+   "tags"          : ["security", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

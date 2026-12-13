@@ -2,7 +2,7 @@
    "name"          : "LuaPanda",
    "description"   : "lua debug and code tools for VS Code",
    "link"          : "https://github.com/Tencent/LuaPanda",
-   "tags"          : ["debugging and profiling"],
+   "tags"          : ["debugging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

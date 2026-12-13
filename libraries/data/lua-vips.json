@@ -2,7 +2,7 @@
    "name"          : "lua-vips",
    "description"   : "Lua binding for the libvips image processing library",
    "link"          : "https://github.com/libvips/lua-vips",
-   "tags"          : ["image and video"],
+   "tags"          : ["graphics"],
    "luarocks_name" : "lua-vips",
    "lux_name"      : "lua-vips",
    "last_review"   : null,

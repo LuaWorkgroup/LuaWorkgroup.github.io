@@ -2,7 +2,7 @@
    "name"          : "LuaWeb",
    "description"   : "A very simple blog engine using openresty, nginx, lua, markdown, git and redis",
    "link"          : "https://github.com/torhve/LuaWeb",
-   "tags"          : ["web frameworks"],
+   "tags"          : ["web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

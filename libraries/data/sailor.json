@@ -2,7 +2,7 @@
    "name"          : "Sailor",
    "description"   : "An MVC web framework compatible with OpenResty, Apache and other webservers.",
    "link"          : "https://github.com/sailorproject/sailor",
-   "tags"          : ["openresty", "web frameworks"],
+   "tags"          : ["openresty", "web"],
    "luarocks_name" : "sailor",
    "lux_name"      : "sailor",
    "last_review"   : null,

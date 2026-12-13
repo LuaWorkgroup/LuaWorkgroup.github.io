@@ -2,7 +2,7 @@
    "name"          : "LuaSVN",
    "description"   : "A library that allows to use some Subversion (SVN) facilities inside Lua programs.",
    "link"          : "https://code.google.com/p/luasvn/",
-   "tags"          : ["miscellaneous"],
+   "tags"          : ["utilities"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

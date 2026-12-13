@@ -2,7 +2,7 @@
    "name"          : "OpenResty",
    "description"   : "A fast and scalable web application platform created by extending Nginx with Lua. Today's de-facto Lua web platform, used heavily by Cloudflare, Taobao, Tencent, and others.",
    "link"          : "http://openresty.org/en/",
-   "tags"          : ["web/networking platforms"],
+   "tags"          : ["web", "networking"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

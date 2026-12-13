@@ -2,7 +2,7 @@
    "name"          : "llmk",
    "description"   : "Light LaTeX Make",
    "link"          : "https://github.com/wtsnjp/llmk",
-   "tags"          : ["build systems"],
+   "tags"          : ["build"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

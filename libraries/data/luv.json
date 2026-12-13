@@ -2,7 +2,7 @@
    "name"          : "luv",
    "description"   : "Bare libuv bindings for lua",
    "link"          : "https://github.com/luvit/luv",
-   "tags"          : ["concurrency and parallelism"],
+   "tags"          : ["concurrency"],
    "luarocks_name" : "luv",
    "lux_name"      : "luv",
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "Discordia",
    "description"   : "Discord API library written in Lua for the Luvit runtime environment",
    "link"          : "https://github.com/SinisterRectus/Discordia",
-   "tags"          : ["http and networking clients"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

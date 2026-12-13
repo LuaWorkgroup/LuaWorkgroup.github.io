@@ -2,7 +2,7 @@
    "name"          : "LuaOAuth",
    "description"   : "A OAuth client library for Lua",
    "link"          : "https://github.com/ignacio/LuaOAuth",
-   "tags"          : ["authentication and authorization"],
+   "tags"          : ["security", "web"],
    "luarocks_name" : "oauth",
    "lux_name"      : "oauth",
    "last_review"   : null,

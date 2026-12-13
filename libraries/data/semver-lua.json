@@ -2,7 +2,7 @@
    "name"          : "semver.lua",
    "description"   : "Semantic versioning for Lua",
    "link"          : "https://github.com/kikito/semver.lua",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : "semver",
    "lux_name"      : "semver",
    "last_review"   : null,

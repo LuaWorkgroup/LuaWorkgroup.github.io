@@ -2,7 +2,7 @@
    "name"          : "lanes",
    "description"   : "Library implementing a message passing model with one OS thread per Lua thread.",
    "link"          : "https://github.com/LuaLanes/lanes",
-   "tags"          : ["concurrency and multithreading"],
+   "tags"          : ["concurrency"],
    "luarocks_name" : "lanes",
    "lux_name"      : "lanes",
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "strong",
    "description"   : "A Lua library that makes your strings stronger!",
    "link"          : "https://github.com/mebens/strong",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : "strong",
    "lux_name"      : "strong",
    "last_review"   : null,

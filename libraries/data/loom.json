@@ -2,7 +2,7 @@
    "name"          : "loom",
    "description"   : "Easier to read LuaJIT dumps",
    "link"          : "https://github.com/cloudflare/loom",
-   "tags"          : ["debugging and profiling"],
+   "tags"          : ["debugging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

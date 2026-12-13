@@ -2,7 +2,7 @@
    "name"          : "PLplot",
    "description"   : "PLplot is a cross-platform software package for creating scientific plots. Lua bindings were added 02/2009.",
    "link"          : "http://plplot.sf.net",
-   "tags"          : ["gui toolkits and graphics", "plots/graphs"],
+   "tags"          : ["graphics", "math"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

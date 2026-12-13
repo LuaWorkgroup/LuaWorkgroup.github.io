@@ -2,7 +2,7 @@
    "name"          : "LuaGRAPH",
    "description"   : "A library to create, manipulate, layout and render graphs. Based on the [GRAPHVIZ] library from AT&T.",
    "link"          : "https://github.com/hleuwer/luagraph",
-   "tags"          : ["gui toolkits and graphics", "plots/graphs"],
+   "tags"          : ["graphics", "math"],
    "luarocks_name" : "luagraph",
    "lux_name"      : "luagraph",
    "last_review"   : null,

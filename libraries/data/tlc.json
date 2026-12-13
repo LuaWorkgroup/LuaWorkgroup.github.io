@@ -2,7 +2,7 @@
    "name"          : "TLC",
    "description"   : "The Tiny Lua Cocoa Bridge",
    "link"          : "https://github.com/fjolnir/TLC",
-   "tags"          : ["gui toolkits"],
+   "tags"          : ["gui"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

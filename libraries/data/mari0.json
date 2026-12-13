@@ -2,7 +2,7 @@
    "name"          : "Mari0",
    "description"   : "Fusion of Mario and Portal, made with LÖVE. See also its wikipedia entry.",
    "link"          : "https://github.com/Stabyourself/mari0",
-   "tags"          : ["game development"],
+   "tags"          : ["games"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

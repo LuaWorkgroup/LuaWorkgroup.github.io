@@ -2,7 +2,7 @@
    "name"          : "HUMP",
    "description"   : "A set of lightweight helpers for LÖVE; a game-oriented utility belt.",
    "link"          : "http://vrld.github.io/hump/",
-   "tags"          : ["game development"],
+   "tags"          : ["games"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "nodemcu-modules",
    "description"   : "Modules for nodeMcu (LUA intepreter for ESP8266) *(archived)*",
    "link"          : "https://github.com/javieryanez/nodemcu-modules",
-   "tags"          : ["scientific computing"],
+   "tags"          : ["math"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

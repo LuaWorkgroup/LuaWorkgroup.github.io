@@ -2,7 +2,7 @@
    "name"          : "luacov-coveralls",
    "description"   : "LuaCov reporter for coveralls.io.",
    "link"          : "https://github.com/moteus/luacov-coveralls",
-   "tags"          : ["analysis tools and asts"],
+   "tags"          : ["static analysis", "parsing"],
    "luarocks_name" : "luacov-coveralls",
    "lux_name"      : "luacov-coveralls",
    "last_review"   : null,

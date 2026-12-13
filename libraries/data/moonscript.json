@@ -2,7 +2,7 @@
    "name"          : "MoonScript",
    "description"   : "Moonscript is a dynamic scripting language that compiles to Lua. It reduces verbosity and provides a rich set of features like comprehensions and classes. Its author calls it 'CoffeeScript for Lua'.",
    "link"          : "http://moonscript.org/",
-   "tags"          : ["miscellaneous"],
+   "tags"          : ["utilities"],
    "luarocks_name" : "moonscript",
    "lux_name"      : "moonscript",
    "last_review"   : null,

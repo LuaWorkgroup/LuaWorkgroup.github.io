@@ -2,7 +2,7 @@
    "name"          : "utf8.lua",
    "description"   : "pure-lua 5.3 regex library",
    "link"          : "https://github.com/Stepets/utf8.lua",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

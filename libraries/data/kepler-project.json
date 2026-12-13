@@ -2,7 +2,7 @@
    "name"          : "Kepler Project",
    "description"   : "A collection of web-oriented projects using a common set of standards and components.",
    "link"          : "https://github.com/keplerproject",
-   "tags"          : ["web/networking platforms"],
+   "tags"          : ["web", "networking"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

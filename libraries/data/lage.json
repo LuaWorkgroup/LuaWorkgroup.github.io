@@ -2,7 +2,7 @@
    "name"          : "lAGE",
    "description"   : "a tiny game engine for 2D adventure games, in the style of old LucasArts adventures. Uses Lua as the script language and SDL for the multimedia part.",
    "link"          : "http://lage.luaforge.net/",
-   "tags"          : ["gui toolkits and graphics", "sdl (simple directmedia layer)"],
+   "tags"          : ["graphics", "games"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

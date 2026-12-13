@@ -2,7 +2,7 @@
    "name"          : "bitser",
    "description"   : "Serializes and deserializes Lua values with LuaJIT",
    "link"          : "https://github.com/gvx/bitser",
-   "tags"          : ["serialization and formats"],
+   "tags"          : ["serialization"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

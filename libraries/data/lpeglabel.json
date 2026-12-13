@@ -2,7 +2,7 @@
    "name"          : "LPegLabel",
    "description"   : "An extension of LPeg adding support for labeled failures.",
    "link"          : "https://github.com/sqmedeiros/lpeglabel",
-   "tags"          : ["parsing and serialization"],
+   "tags"          : ["parsing", "serialization"],
    "luarocks_name" : "lpeglabel",
    "lux_name"      : "lpeglabel",
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "Lua-Simple-XML-Parser",
    "description"   : "Read simple XML easily",
    "link"          : "https://github.com/Cluain/Lua-Simple-XML-Parser",
-   "tags"          : ["serialization and formats"],
+   "tags"          : ["serialization"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "luamodo",
    "description"   : "an object oriented IRC bot framework.",
    "link"          : "http://code.google.com/p/luamodo/",
-   "tags"          : ["networking", "chat / im / voip"],
+   "tags"          : ["networking", "messaging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "Jumper",
    "description"   : "Fast, lightweight, and easy-to-use pathfinding library for grid-based games.",
    "link"          : "https://github.com/Yonaba/Jumper",
-   "tags"          : ["game development", "ai"],
+   "tags"          : ["games", "math"],
    "luarocks_name" : "jumper",
    "lux_name"      : "jumper",
    "last_review"   : null,

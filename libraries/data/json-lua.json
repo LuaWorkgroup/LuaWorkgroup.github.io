@@ -2,7 +2,7 @@
    "name"          : "json.lua",
    "description"   : "A fast and tiny JSON library in pure Lua.",
    "link"          : "https://github.com/rxi/json.lua",
-   "tags"          : ["parsing and serialization", "serialization and formats"],
+   "tags"          : ["parsing", "serialization"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

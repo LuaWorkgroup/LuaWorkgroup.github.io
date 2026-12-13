@@ -2,7 +2,7 @@
    "name"          : "HardonCollider",
    "description"   : "Detect collisions between arbitrarily positioned and rotated shapes of any type.",
    "link"          : "http://vrld.github.io/HardonCollider/",
-   "tags"          : ["game development"],
+   "tags"          : ["games"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

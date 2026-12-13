@@ -2,7 +2,7 @@
    "name"          : "Moonstalk",
    "description"   : "a web hosting backend and web development framework. No longer under active development.",
    "link"          : "http://moonstalk.org/",
-   "tags"          : ["networking", "web frameworks"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

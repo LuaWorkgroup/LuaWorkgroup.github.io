@@ -2,7 +2,7 @@
    "name"          : "LuaPOP3",
    "description"   : "a POP3 client library for Lua.",
    "link"          : "http://luaforge.net/projects/luapop3/",
-   "tags"          : ["networking", "e-mail"],
+   "tags"          : ["networking"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

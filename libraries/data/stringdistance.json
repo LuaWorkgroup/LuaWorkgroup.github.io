@@ -2,7 +2,7 @@
    "name"          : "StringDistance",
    "description"   : "calculate string distances based on Levenshtein and Damerau algorithms.",
    "link"          : "http://www.ccpa.puc-rio.br/software/stringdistance/",
-   "tags"          : ["text processing", "analysis"],
+   "tags"          : ["text", "static analysis"],
    "luarocks_name" : "stringdistance",
    "lux_name"      : "stringdistance",
    "last_review"   : null,

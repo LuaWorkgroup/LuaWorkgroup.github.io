@@ -2,7 +2,7 @@
    "name"          : "mpv-scripts",
    "description"   : "This repository contain scripts I have made for mpv media player...",
    "link"          : "https://github.com/Eisa01/mpv-scripts",
-   "tags"          : ["image and video"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

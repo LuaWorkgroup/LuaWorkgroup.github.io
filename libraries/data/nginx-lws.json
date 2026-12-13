@@ -2,7 +2,7 @@
    "name"          : "nginx-lws",
    "description"   : "An NGINX module for implementing web services in Lua, with blocking IO support",
    "link"          : "https://github.com/anaef/nginx-lws",
-   "tags"          : ["networking", "cgi / web server bindings"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

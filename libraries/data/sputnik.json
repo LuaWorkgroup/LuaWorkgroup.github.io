@@ -2,7 +2,7 @@
    "name"          : "Sputnik",
    "description"   : "an extensible wiki framework. Depends on Kepler and [Saci]. [*L]",
    "link"          : "http://spu.tnik.org/",
-   "tags"          : ["networking", "cms / wiki"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : "sputnik",
    "lux_name"      : "sputnik",
    "last_review"   : null,

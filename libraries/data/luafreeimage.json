@@ -2,7 +2,7 @@
    "name"          : "LuaFreeImage",
    "description"   : "[FreeImage] interface to Lua.",
    "link"          : "https://github.com/tnodir/luafreeimage",
-   "tags"          : ["gui toolkits and graphics", "image manipulation"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

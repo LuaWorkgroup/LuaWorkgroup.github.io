@@ -2,7 +2,7 @@
    "name"          : "lusty",
    "description"   : "Lua RESTful Web Application Framework",
    "link"          : "https://github.com/Olivine-Labs/lusty",
-   "tags"          : ["web frameworks"],
+   "tags"          : ["web"],
    "luarocks_name" : "lusty",
    "lux_name"      : "lusty",
    "last_review"   : null,

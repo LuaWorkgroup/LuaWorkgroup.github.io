@@ -2,7 +2,7 @@
    "name"          : "Diff for Lua",
    "description"   : "a diff library, also providing an implementation of Least Common Subsequence. [*L]",
    "link"          : "http://sputnik.freewisdom.org/lib/diff/",
-   "tags"          : ["text processing", "analysis"],
+   "tags"          : ["text", "static analysis"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

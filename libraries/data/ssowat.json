@@ -2,7 +2,7 @@
    "name"          : "SSOwat",
    "description"   : "A simple SSO for NGINX, written in Lua",
    "link"          : "https://github.com/YunoHost/SSOwat",
-   "tags"          : ["authentication and authorization"],
+   "tags"          : ["security", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

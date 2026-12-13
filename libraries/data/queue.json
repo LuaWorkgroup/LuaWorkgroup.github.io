@@ -2,7 +2,7 @@
    "name"          : "queue",
    "description"   : "Create task queues, add and take jobs, monitor failed tasks",
    "link"          : "https://github.com/tarantool/queue",
-   "tags"          : ["caching and queues"],
+   "tags"          : ["messaging", "database"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "VEnv",
    "description"   : "Provides a way to execute a Lua function in a separate environment, protecting the original one. [*L]",
    "link"          : "http://keplerproject.org/venv/",
-   "tags"          : ["miscellaneous"],
+   "tags"          : ["security"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

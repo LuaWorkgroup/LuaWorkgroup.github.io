@@ -2,7 +2,7 @@
    "name"          : "lgi",
    "description"   : "[gobject-introspection] based dynamic Lua binding to [GObject based] libraries. It allows using many introspected libraries including most of Gnome libs, Clutter, DBus/GDbus, GStreamer, WebKit?, databases with GDA, and many, many more.",
    "link"          : "https://github.com/lgi-devs/lgi",
-   "tags"          : ["gui toolkits and graphics", "image manipulation", "gui toolkits"],
+   "tags"          : ["graphics", "gui"],
    "luarocks_name" : "lgi",
    "lux_name"      : "lgi",
    "last_review"   : null,

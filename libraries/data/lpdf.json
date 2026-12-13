@@ -2,7 +2,7 @@
    "name"          : "lpdf",
    "description"   : "a library for generating PDF files based on PDFlib [1].",
    "link"          : "http://www.tecgraf.puc-rio.br/~lhf/ftp/lua/#lpdf",
-   "tags"          : ["gui toolkits and graphics", "desktop publishing", "text processing", "pattern matching / templates / preprocessing", "binary-to-text encoding", "math", "high-precision / arbitrary precision", "persistence / serialization", "posix / filesystem / linux"],
+   "tags"          : ["graphics", "text", "templating", "serialization", "math", "os", "filesystem"],
    "luarocks_name" : "lpdf",
    "lux_name"      : "lpdf",
    "last_review"   : null,

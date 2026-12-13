@@ -2,7 +2,7 @@
    "name"          : "Luassert",
    "description"   : "Assertion library for Lua",
    "link"          : "https://github.com/lunarmodules/luassert",
-   "tags"          : ["assert", "assertion", "testing"],
+   "tags"          : ["testing"],
    "luarocks_name" : "luassert",
    "lux_name"      : "luassert",
    "last_review"   : null,

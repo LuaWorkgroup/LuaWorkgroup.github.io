@@ -2,7 +2,7 @@
    "name"          : "graphicsmagick",
    "description"   : "A simple Lua wrapper to graphicsmagick.",
    "link"          : "https://github.com/clementfarabet/graphicsmagick",
-   "tags"          : ["image and video"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

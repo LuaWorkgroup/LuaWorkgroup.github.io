@@ -2,7 +2,7 @@
    "name"          : "rime-wanxiang",
    "description"   : "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
    "link"          : "https://github.com/amzxyz/rime-wanxiang",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

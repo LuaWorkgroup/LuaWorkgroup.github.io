@@ -2,7 +2,7 @@
    "name"          : "diagnosticls-configs-nvim",
    "description"   : "An unofficial collection of linters and formatters configured for diagnostic-languageserver for neovim.",
    "link"          : "https://github.com/creativenull/diagnosticls-configs-nvim",
-   "tags"          : ["linters and formatters"],
+   "tags"          : ["static analysis"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

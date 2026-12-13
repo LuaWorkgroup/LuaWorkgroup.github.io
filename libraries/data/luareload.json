@@ -2,7 +2,7 @@
    "name"          : "luareload",
    "description"   : "reload a lua module *(archived)*",
    "link"          : "https://github.com/cloudwu/luareload",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

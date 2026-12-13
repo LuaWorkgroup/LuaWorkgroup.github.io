@@ -2,7 +2,7 @@
    "name"          : "lua-cURLv3",
    "description"   : "Lua binding to libcurl.",
    "link"          : "https://github.com/Lua-cURL/Lua-cURLv3",
-   "tags"          : ["network"],
+   "tags"          : ["networking"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

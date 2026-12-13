@@ -2,7 +2,7 @@
    "name"          : "mplua",
    "description"   : "a binding to [MessagePack], a binary-based efficient object serialization library. Enables to exchange structured objects between many languages like JSON.",
    "link"          : "https://github.com/nobu-k/mplua",
-   "tags"          : ["persistence / serialization"],
+   "tags"          : ["serialization"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

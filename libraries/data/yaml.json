@@ -2,7 +2,7 @@
    "name"          : "yaml",
    "description"   : "a LibYAML binding for Lua.",
    "link"          : "http://yaml.luaforge.net/",
-   "tags"          : ["text processing", "data serialization languages", "yaml"],
+   "tags"          : ["text", "serialization"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

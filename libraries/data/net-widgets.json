@@ -2,7 +2,7 @@
    "name"          : "net_widgets",
    "description"   : "Network widgets for Awesome WM",
    "link"          : "https://github.com/pltanton/net_widgets",
-   "tags"          : ["gui toolkits"],
+   "tags"          : ["gui"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

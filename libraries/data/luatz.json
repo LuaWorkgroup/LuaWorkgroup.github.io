@@ -2,7 +2,7 @@
    "name"          : "luatz",
    "description"   : "Time, date, and timezone library.",
    "link"          : "https://github.com/daurnimator/luatz",
-   "tags"          : ["time", "date", "timezone", "time and date"],
+   "tags"          : ["time"],
    "luarocks_name" : "luatz",
    "lux_name"      : "luatz",
    "last_review"   : null,

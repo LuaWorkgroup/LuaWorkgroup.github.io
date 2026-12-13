@@ -2,7 +2,7 @@
    "name"          : "luasoldout",
    "description"   : "a simple lua binding to libsoldout, a lightweight C library that can parse Markdown.",
    "link"          : "https://github.com/jturner/luasoldout",
-   "tags"          : ["text processing", "markup languages"],
+   "tags"          : ["text", "parsing"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

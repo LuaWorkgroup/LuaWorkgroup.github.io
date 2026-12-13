@@ -2,7 +2,7 @@
    "name"          : "lua-gntp",
    "description"   : "Implementation of Growl Notify Transport Protocol (GNTP).",
    "link"          : "https://github.com/moteus/lua-gntp",
-   "tags"          : ["networking", "chat / im / voip"],
+   "tags"          : ["networking", "messaging"],
    "luarocks_name" : "gntp",
    "lux_name"      : "gntp",
    "last_review"   : null,

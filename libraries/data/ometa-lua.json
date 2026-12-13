@@ -2,7 +2,7 @@
    "name"          : "OMeta/Lua",
    "description"   : "OMeta language implementation for Lua.",
    "link"          : "https://github.com/progranet/OMeta.Lua",
-   "tags"          : ["text processing", "pattern matching / templates / preprocessing"],
+   "tags"          : ["text", "templating"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

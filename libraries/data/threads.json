@@ -2,7 +2,7 @@
    "name"          : "threads",
    "description"   : "Threads for Lua and LuaJIT. Transparent exchange of data between threads is allowed thanks to torch serialization.",
    "link"          : "https://github.com/torch/threads",
-   "tags"          : ["concurrency and parallelism"],
+   "tags"          : ["concurrency"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

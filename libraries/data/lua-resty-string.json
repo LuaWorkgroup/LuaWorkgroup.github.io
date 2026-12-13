@@ -2,7 +2,7 @@
    "name"          : "lua-resty-string",
    "description"   : "String utilities and common hash functions for ngx_lua and LuaJIT",
    "link"          : "https://github.com/openresty/lua-resty-string",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : "lua-resty-string",
    "lux_name"      : "lua-resty-string",
    "last_review"   : null,

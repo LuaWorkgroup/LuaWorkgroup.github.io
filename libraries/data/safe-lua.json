@@ -2,7 +2,7 @@
    "name"          : "Safe Lua",
    "description"   : "a variant of Lua that allows creating advanced sandboxes",
    "link"          : "http://safelua.sf.net/",
-   "tags"          : ["sandboxing"],
+   "tags"          : ["security"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

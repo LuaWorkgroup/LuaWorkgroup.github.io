@@ -2,7 +2,7 @@
    "name"          : "Tethys",
    "description"   : "an simple yet extensible SMTP server. Designed to avoid the configuration nightmare that are most SMTP servers. [*L]",
    "link"          : "http://lua.net-core.org/sputnik.lua?p=Tethys:About",
-   "tags"          : ["networking", "e-mail"],
+   "tags"          : ["networking"],
    "luarocks_name" : "tethys",
    "lux_name"      : "tethys",
    "last_review"   : null,

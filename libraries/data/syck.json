@@ -2,7 +2,7 @@
    "name"          : "Syck",
    "description"   : "Scripters' YAML Cobble-yourself-a-parser Kit. It's optimized for use with high-level interpreted languages, obtaining speed by writing directly to the symbol table of the language.",
    "link"          : "https://github.com/indeyets/syck",
-   "tags"          : ["text processing", "data serialization languages", "yaml"],
+   "tags"          : ["text", "serialization"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

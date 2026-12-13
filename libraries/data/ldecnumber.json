@@ -2,7 +2,7 @@
    "name"          : "ldecNumber",
    "description"   : "wrapper for IBM [decNumber]. Implements General Decimal Arithmetic standard IEEE 754r. Full control over rounding modes and working precision.",
    "link"          : "http://luaforge.net/projects/ldecnumber/",
-   "tags"          : ["math", "high-precision / arbitrary precision"],
+   "tags"          : ["math"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

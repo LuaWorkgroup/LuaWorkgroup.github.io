@@ -2,7 +2,7 @@
    "name"          : "nginx-lua-image-module",
    "description"   : "A nginx module to resize, crop images",
    "link"          : "https://github.com/hopesoft/nginx-lua-image-module",
-   "tags"          : ["image and video"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

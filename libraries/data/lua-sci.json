@@ -2,7 +2,7 @@
    "name"          : "lua-sci",
    "description"   : "SciLua: Scientific Computing with LuaJIT",
    "link"          : "https://github.com/stepelu/lua-sci",
-   "tags"          : ["scientific computing"],
+   "tags"          : ["math"],
    "luarocks_name" : "sci",
    "lux_name"      : "sci",
    "last_review"   : null,

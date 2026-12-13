@@ -2,7 +2,7 @@
    "name"          : "nana",
    "description"   : "Lua http api framework",
    "link"          : "https://github.com/junwei000/nana",
-   "tags"          : ["web frameworks"],
+   "tags"          : ["web"],
    "luarocks_name" : "nana",
    "lux_name"      : "nana",
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "redis-lua-debugger",
    "description"   : "A Redis Lua script for debugging Redis Lua scripts",
    "link"          : "https://github.com/RedisLabs/redis-lua-debugger",
-   "tags"          : ["debugging and profiling"],
+   "tags"          : ["debugging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

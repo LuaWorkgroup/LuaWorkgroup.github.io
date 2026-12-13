@@ -2,7 +2,7 @@
    "name"          : "lua-resty-http",
    "description"   : "Lua http client driver for the ngx_lua based on the cosocket API",
    "link"          : "https://github.com/liseen/lua-resty-http",
-   "tags"          : ["http and networking clients"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

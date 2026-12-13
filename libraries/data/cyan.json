@@ -2,7 +2,7 @@
    "name"          : "Cyan",
    "description"   : "Convert tables to strings and vice-versa using Cyan encoding",
    "link"          : "http://github.com/GymbylCoding/Cyan",
-   "tags"          : ["text processing", "data serialization languages", "cyan"],
+   "tags"          : ["text", "serialization"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

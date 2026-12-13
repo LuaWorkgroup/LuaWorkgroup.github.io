@@ -2,7 +2,7 @@
    "name"          : "wiola",
    "description"   : "WAMP implementation in Lua",
    "link"          : "https://github.com/KSDaemon/wiola",
-   "tags"          : ["rpc and messaging"],
+   "tags"          : ["messaging"],
    "luarocks_name" : "wiola",
    "lux_name"      : "wiola",
    "last_review"   : null,

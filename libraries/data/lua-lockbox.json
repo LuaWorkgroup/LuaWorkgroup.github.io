@@ -2,7 +2,7 @@
    "name"          : "lua-lockbox",
    "description"   : "A collection of cryptographic primitives written in pure Lua.",
    "link"          : "https://github.com/somesocks/lua-lockbox",
-   "tags"          : ["cryptography"],
+   "tags"          : ["security"],
    "luarocks_name" : "lockbox",
    "lux_name"      : "lockbox",
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "knife",
    "description"   : "A collection of useful micro-modules for Lua.",
    "link"          : "https://github.com/airstruck/knife",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

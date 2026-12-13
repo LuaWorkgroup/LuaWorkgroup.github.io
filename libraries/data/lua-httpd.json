@@ -2,7 +2,7 @@
    "name"          : "lua-httpd",
    "description"   : "a simple networking binding and sample webserver implemented using it.",
    "link"          : "http://www.steve.org.uk/Software/lua-httpd",
-   "tags"          : ["networking", "web servers"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "ivrWorx",
    "description"   : "VoIP application prototyping tool (SIP,MRCP,RTSP,...).",
    "link"          : "http://code.google.com/p/altalena/",
-   "tags"          : ["networking", "chat / im / voip"],
+   "tags"          : ["networking", "messaging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

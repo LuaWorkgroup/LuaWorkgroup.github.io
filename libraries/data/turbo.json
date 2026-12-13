@@ -2,7 +2,7 @@
    "name"          : "turbo",
    "description"   : "Event-driven, non-blocking, LuaJIT-based networking suite and framework, inspired by Tornado.",
    "link"          : "https://turbo.readthedocs.io/en/latest/",
-   "tags"          : ["web/networking platforms"],
+   "tags"          : ["web", "networking"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

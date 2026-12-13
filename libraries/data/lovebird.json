@@ -2,7 +2,7 @@
    "name"          : "lovebird",
    "description"   : "Browser-based debug console. Originally made for LÖVE, but works in any project with LuaSocket support.",
    "link"          : "https://github.com/rxi/lovebird",
-   "tags"          : ["debugging and profiling"],
+   "tags"          : ["debugging"],
    "luarocks_name" : "lovebird",
    "lux_name"      : "lovebird",
    "last_review"   : null,

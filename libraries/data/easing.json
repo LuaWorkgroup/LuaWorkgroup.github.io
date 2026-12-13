@@ -2,7 +2,7 @@
    "name"          : "easing",
    "description"   : "Easing functions implemented in lua (Functions from http://www.robertpenner.com/easing/ )",
    "link"          : "https://github.com/EmmanuelOga/easing",
-   "tags"          : ["graphics and rendering"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

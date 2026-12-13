@@ -2,7 +2,7 @@
    "name"          : "eLua",
    "description"   : "Lua, extended with optimizations and specific features for efficient and portable embedded software development.",
    "link"          : "http://www.eluaproject.net/",
-   "tags"          : ["hardware and embedded systems"],
+   "tags"          : ["hardware"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

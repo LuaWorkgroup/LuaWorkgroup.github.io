@@ -2,7 +2,7 @@
    "name"          : "lua-resty-worker-events",
    "description"   : "Cross Worker Events for Nginx in Pure Lua",
    "link"          : "https://github.com/Kong/lua-resty-worker-events",
-   "tags"          : ["rpc and messaging"],
+   "tags"          : ["messaging"],
    "luarocks_name" : "lua-resty-worker-events",
    "lux_name"      : "lua-resty-worker-events",
    "last_review"   : null,

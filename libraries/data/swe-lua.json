@@ -2,7 +2,7 @@
    "name"          : "SWE_lua",
    "description"   : "It is a simple Lua bindings to the graphics scene provides a surface for managing a large number of 2D graphical items.",
    "link"          : "https://github.com/AndreyBarmaley/sdl-window-engine",
-   "tags"          : ["gui toolkits and graphics", "sdl (simple directmedia layer)"],
+   "tags"          : ["graphics", "games"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

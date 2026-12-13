@@ -2,7 +2,7 @@
    "name"          : "basexx",
    "description"   : "A Lua library which provides base2(bitfield), base16(hex), base32(crockford/rfc), base64(rfc/url), base85(z85) decoding and encoding.",
    "link"          : "https://github.com/aiq/basexx",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : "basexx",
    "lux_name"      : "basexx",
    "last_review"   : null,

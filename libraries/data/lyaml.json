@@ -2,7 +2,7 @@
    "name"          : "lyaml",
    "description"   : "YAML encoding/decoding via binding to LibYAML.",
    "link"          : "https://github.com/gvvaughan/lyaml",
-   "tags"          : ["parsing and serialization", "serialization and formats"],
+   "tags"          : ["parsing", "serialization"],
    "luarocks_name" : "lyaml",
    "lux_name"      : "lyaml",
    "last_review"   : null,

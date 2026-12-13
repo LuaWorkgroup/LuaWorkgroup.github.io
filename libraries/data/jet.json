@@ -2,7 +2,7 @@
    "name"          : "Jet",
    "description"   : "Realtime Message Bus for Lua, Node.js and Browser",
    "link"          : "http://jetbus.io/",
-   "tags"          : ["networking", "web frameworks"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : "lua-jet",
    "lux_name"      : "lua-jet",
    "last_review"   : null,

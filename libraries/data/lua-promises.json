@@ -2,7 +2,7 @@
    "name"          : "lua-promises",
    "description"   : "A+ promises in Lua",
    "link"          : "https://github.com/zserge/lua-promises",
-   "tags"          : ["concurrency and parallelism"],
+   "tags"          : ["concurrency"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

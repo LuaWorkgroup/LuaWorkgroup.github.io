@@ -2,7 +2,7 @@
    "name"          : "lua---parallel",
    "description"   : "A (simple) parallel computing framework for Lua",
    "link"          : "https://github.com/clementfarabet/lua---parallel",
-   "tags"          : ["concurrency and parallelism"],
+   "tags"          : ["concurrency"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

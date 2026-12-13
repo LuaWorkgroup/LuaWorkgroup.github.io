@@ -2,7 +2,7 @@
    "name"          : "WindUI",
    "description"   : "WindUI is a open source UI library for Roblox Script Hubs",
    "link"          : "https://github.com/Footagesus/WindUI",
-   "tags"          : ["gui toolkits"],
+   "tags"          : ["gui"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

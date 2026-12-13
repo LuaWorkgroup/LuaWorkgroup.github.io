@@ -2,7 +2,7 @@
    "name"          : "luajit-msgpack-pure",
    "description"   : "MessagePack for LuaJIT (using FFI, no bindings, V4 API) *(archived)*",
    "link"          : "https://github.com/catwell/luajit-msgpack-pure",
-   "tags"          : ["serialization and formats"],
+   "tags"          : ["serialization"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

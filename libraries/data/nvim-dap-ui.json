@@ -2,7 +2,7 @@
    "name"          : "nvim-dap-ui",
    "description"   : "A UI for nvim-dap",
    "link"          : "https://github.com/rcarriga/nvim-dap-ui",
-   "tags"          : ["debugging and profiling"],
+   "tags"          : ["debugging"],
    "luarocks_name" : "nvim-dap-ui",
    "lux_name"      : "nvim-dap-ui",
    "last_review"   : null,

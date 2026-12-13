@@ -2,7 +2,7 @@
    "name"          : "kodelua",
    "description"   : "Kode is a free Open Source Model-View-Controller framework using Lua. *(archived)*",
    "link"          : "https://github.com/andycai/kodelua",
-   "tags"          : ["web frameworks"],
+   "tags"          : ["web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

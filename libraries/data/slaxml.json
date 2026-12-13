@@ -2,7 +2,7 @@
    "name"          : "SLAXML",
    "description"   : "Pure Lua SAX-like streaming XML parser.",
    "link"          : "https://github.com/Phrogz/SLAXML",
-   "tags"          : ["parsing and serialization", "serialization and formats"],
+   "tags"          : ["parsing", "serialization"],
    "luarocks_name" : "slaxml",
    "lux_name"      : "slaxml",
    "last_review"   : null,

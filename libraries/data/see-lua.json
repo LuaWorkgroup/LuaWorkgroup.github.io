@@ -2,7 +2,7 @@
    "name"          : "see.lua",
    "description"   : "A Lua 5.x/LuaJIT introspection library for humans",
    "link"          : "https://github.com/leegao/see.lua",
-   "tags"          : ["debugging and profiling"],
+   "tags"          : ["debugging"],
    "luarocks_name" : "see",
    "lux_name"      : "see",
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "lua-ssl-nginx-module",
    "description"   : "NGINX C module that extends ngx_http_lua_module for enhanced SSL/TLS capabilities",
    "link"          : "https://github.com/openresty/lua-ssl-nginx-module",
-   "tags"          : ["cryptography"],
+   "tags"          : ["security"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

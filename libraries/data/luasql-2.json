@@ -2,7 +2,7 @@
    "name"          : "LuaSQL",
    "description"   : "Simple interface for connecting to ODBC, ADO, Oracle, MySQL, SQLite and PostgreSQL.",
    "link"          : "http://keplerproject.github.io/luasql/",
-   "tags"          : ["data stores"],
+   "tags"          : ["database"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

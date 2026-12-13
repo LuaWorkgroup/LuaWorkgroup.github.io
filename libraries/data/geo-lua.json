@@ -2,7 +2,7 @@
    "name"          : "geo.lua",
    "description"   : "A helper library for Redis geospatial indices",
    "link"          : "https://github.com/RedisLabs/geo.lua",
-   "tags"          : ["database clients and orms"],
+   "tags"          : ["database"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

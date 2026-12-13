@@ -2,7 +2,7 @@
    "name"          : "roblox-lua-promise",
    "description"   : "Promise implementation for Roblox",
    "link"          : "https://github.com/evaera/roblox-lua-promise",
-   "tags"          : ["concurrency and parallelism"],
+   "tags"          : ["concurrency"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

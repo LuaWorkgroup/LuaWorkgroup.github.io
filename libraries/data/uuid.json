@@ -2,7 +2,7 @@
    "name"          : "uuid",
    "description"   : "A pure Lua uuid generator (modified from a Rackspace module)",
    "link"          : "https://github.com/Tieske/uuid",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : "uuid",
    "lux_name"      : "uuid",
    "last_review"   : null,

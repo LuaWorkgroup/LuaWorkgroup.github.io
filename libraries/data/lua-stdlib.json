@@ -2,7 +2,7 @@
    "name"          : "lua-stdlib",
    "description"   : "Middle-weight standard library extension; adds some useful data structures, utility functions, and basic functional stuff.",
    "link"          : "https://github.com/lua-stdlib/lua-stdlib",
-   "tags"          : ["utility belts", "general purpose libraries", "miscellaneous"],
+   "tags"          : ["utilities", "data structures"],
    "luarocks_name" : "stdlib",
    "lux_name"      : "stdlib",
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "Markdown.lua",
    "description"   : "an implementation of the Markdown text markup language in pure Lua. [*L]",
    "link"          : "http://www.frykholm.se/files/markdown.lua",
-   "tags"          : ["text processing", "markup languages"],
+   "tags"          : ["text", "parsing"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

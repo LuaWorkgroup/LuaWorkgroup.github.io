@@ -2,7 +2,7 @@
    "name"          : "pprint.lua",
    "description"   : "yet another lua pretty printer",
    "link"          : "https://github.com/jagt/pprint.lua",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

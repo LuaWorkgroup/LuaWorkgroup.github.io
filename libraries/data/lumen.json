@@ -2,7 +2,7 @@
    "name"          : "Lumen",
    "description"   : "Simple concurrent task scheduling.",
    "link"          : "https://github.com/xopxe/lumen",
-   "tags"          : ["concurrency and multithreading", "concurrency and parallelism"],
+   "tags"          : ["concurrency"],
    "luarocks_name" : "lumen",
    "lux_name"      : "lumen",
    "last_review"   : null,

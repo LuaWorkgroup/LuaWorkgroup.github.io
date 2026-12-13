@@ -2,7 +2,7 @@
    "name"          : "Torch7",
    "description"   : "Scientific computing framework with wide support for machine learning algorithms, used by Facebook, Google, and more.",
    "link"          : "http://torch.ch/",
-   "tags"          : ["math and scientific computing", "math"],
+   "tags"          : ["math"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

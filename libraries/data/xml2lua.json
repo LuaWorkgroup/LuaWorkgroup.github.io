@@ -2,7 +2,7 @@
    "name"          : "xml2lua",
    "description"   : "XML Parser written entirely in Lua that works for Lua 5.1+. Convert XML to and from Lua Tables 🌖💱",
    "link"          : "https://github.com/manoelcampos/xml2lua",
-   "tags"          : ["serialization and formats"],
+   "tags"          : ["serialization"],
    "luarocks_name" : "xml2lua",
    "lux_name"      : "xml2lua",
    "last_review"   : null,

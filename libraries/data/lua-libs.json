@@ -2,7 +2,7 @@
    "name"          : "lua-libs",
    "description"   : "a collection of utilities, oop, linked list, memoization, memento, flyweight, string manipulation. [*L]",
    "link"          : "https://github.com/Wozzy06/lua-libs",
-   "tags"          : ["miscellaneous"],
+   "tags"          : ["utilities", "oop", "data structures"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

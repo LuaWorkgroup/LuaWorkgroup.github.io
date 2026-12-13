@@ -2,7 +2,7 @@
    "name"          : "nvim-dap-view",
    "description"   : "Visualize debugging sessions in neovim",
    "link"          : "https://github.com/igorlfs/nvim-dap-view",
-   "tags"          : ["debugging and profiling"],
+   "tags"          : ["debugging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

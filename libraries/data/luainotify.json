@@ -2,7 +2,7 @@
    "name"          : "luainotify",
    "description"   : "a Lua interface to the Linux inotify subsystem.",
    "link"          : "http://pobox.com/~taj.khattra/luainotify.html",
-   "tags"          : ["posix / filesystem / linux"],
+   "tags"          : ["os", "filesystem"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

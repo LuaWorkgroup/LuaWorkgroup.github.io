@@ -2,7 +2,7 @@
    "name"          : "luadoc",
    "description"   : "LuaDoc is obsolete, use LDoc instead → *(archived)*",
    "link"          : "https://github.com/keplerproject/luadoc",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

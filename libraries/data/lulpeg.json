@@ -2,7 +2,7 @@
    "name"          : "LuLPeg",
    "description"   : "A pure Lua implementation of LPeg v0.12.",
    "link"          : "https://github.com/pygy/LuLPeg",
-   "tags"          : ["parsing and serialization", "text processing"],
+   "tags"          : ["parsing", "serialization", "text"],
    "luarocks_name" : "lulpeg",
    "lux_name"      : "lulpeg",
    "last_review"   : null,

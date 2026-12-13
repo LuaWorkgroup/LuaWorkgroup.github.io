@@ -2,7 +2,7 @@
    "name"          : "lua-zmq",
    "description"   : "Lua bindings to ZeroMQ.",
    "link"          : "https://github.com/Neopallium/lua-zmq",
-   "tags"          : ["message brokers", "networking"],
+   "tags"          : ["messaging", "networking"],
    "luarocks_name" : "lua-zmq",
    "lux_name"      : "lua-zmq",
    "last_review"   : null,

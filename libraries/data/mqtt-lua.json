@@ -2,7 +2,7 @@
    "name"          : "mqtt_lua",
    "description"   : "MQTT Client library for the Lua language",
    "link"          : "https://github.com/geekscape/mqtt_lua",
-   "tags"          : ["rpc and messaging"],
+   "tags"          : ["messaging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

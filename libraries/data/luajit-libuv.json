@@ -2,7 +2,7 @@
    "name"          : "luajit-libuv",
    "description"   : "LuaJIT FFI binding for libuv",
    "link"          : "https://github.com/pguillory/luajit-libuv",
-   "tags"          : ["concurrency and parallelism"],
+   "tags"          : ["concurrency"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

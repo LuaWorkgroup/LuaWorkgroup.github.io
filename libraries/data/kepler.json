@@ -2,7 +2,7 @@
    "name"          : "Kepler",
    "description"   : "[4] (5.0/5.1) - the portable web development platform. No longer under active development.",
    "link"          : "http://keplerproject.org/",
-   "tags"          : ["networking", "web frameworks"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

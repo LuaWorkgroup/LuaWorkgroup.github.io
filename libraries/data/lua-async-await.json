@@ -2,7 +2,7 @@
    "name"          : "lua-async-await",
    "description"   : "Async Await in 90 lines of code.",
    "link"          : "https://github.com/ms-jpq/lua-async-await",
-   "tags"          : ["concurrency and parallelism"],
+   "tags"          : ["concurrency"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

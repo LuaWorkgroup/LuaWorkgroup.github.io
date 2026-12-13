@@ -2,7 +2,7 @@
    "name"          : "luaradio",
    "description"   : "A lightweight, embeddable software-defined radio framework built on LuaJIT",
    "link"          : "https://github.com/vsergeev/luaradio",
-   "tags"          : ["scientific computing"],
+   "tags"          : ["math"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

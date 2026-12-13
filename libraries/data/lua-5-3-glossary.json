@@ -2,7 +2,7 @@
    "name"          : "Lua 5.3 Glossary",
    "description"   : "A glossary of some essential Lua terms.",
    "link"          : "https://rawgit.com/dlaurie/lua-notes/master/glossary.html",
-   "tags"          : ["glossaries"],
+   "tags"          : ["documentation"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

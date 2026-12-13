@@ -2,7 +2,7 @@
    "name"          : "lua-filters",
    "description"   : "A collection of lua filters for pandoc",
    "link"          : "https://github.com/pandoc/lua-filters",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

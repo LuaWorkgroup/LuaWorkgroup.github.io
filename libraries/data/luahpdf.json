@@ -2,7 +2,7 @@
    "name"          : "LuaHPDF",
    "description"   : "a Lua binding to the Haru Free PDF Library [2]. Last updated in 2007.",
    "link"          : "http://luahpdf.luaforge.net/",
-   "tags"          : ["gui toolkits and graphics", "desktop publishing"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

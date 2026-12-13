@@ -2,7 +2,7 @@
    "name"          : "serpent",
    "description"   : "Serializer and pretty printer.",
    "link"          : "https://github.com/pkulchenko/serpent",
-   "tags"          : ["humanize", "serialization and formats"],
+   "tags"          : ["text", "serialization"],
    "luarocks_name" : "serpent",
    "lux_name"      : "serpent",
    "last_review"   : null,

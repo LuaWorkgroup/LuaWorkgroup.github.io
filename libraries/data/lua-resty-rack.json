@@ -2,7 +2,7 @@
    "name"          : "lua-resty-rack",
    "description"   : "A simple and extensible HTTP server framework for OpenResty.",
    "link"          : "https://github.com/pintsized/lua-resty-rack",
-   "tags"          : ["web frameworks"],
+   "tags"          : ["web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

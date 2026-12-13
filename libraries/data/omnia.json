@@ -2,7 +2,7 @@
    "name"          : "omnia",
    "description"   : "A batteries-included creator of standalone executables, built on top of luastatic.",
    "link"          : "https://github.com/tongson/omnia",
-   "tags"          : ["build tools and standalone makers"],
+   "tags"          : ["build"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

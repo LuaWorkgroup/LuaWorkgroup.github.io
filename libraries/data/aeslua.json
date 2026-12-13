@@ -2,7 +2,7 @@
    "name"          : "aeslua",
    "description"   : "Implementation of aes in nearly pure lua (bitlib is required)",
    "link"          : "https://github.com/bighil/aeslua",
-   "tags"          : ["cryptography"],
+   "tags"          : ["security"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

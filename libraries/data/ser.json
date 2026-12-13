@@ -2,7 +2,7 @@
    "name"          : "Ser",
    "description"   : "Dead simple serializer with good performance.",
    "link"          : "https://github.com/gvx/Ser",
-   "tags"          : ["humanize", "serialization and formats"],
+   "tags"          : ["text", "serialization"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "lua-bgfx",
    "description"   : "Yet another bgfx lua binding",
    "link"          : "https://github.com/cloudwu/lua-bgfx",
-   "tags"          : ["graphics and rendering"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

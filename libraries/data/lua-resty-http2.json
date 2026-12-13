@@ -2,7 +2,7 @@
    "name"          : "lua-resty-http2",
    "description"   : "The HTTP/2 Protocol (Client Side) Implementation for OpenResty.",
    "link"          : "https://github.com/tokers/lua-resty-http2",
-   "tags"          : ["http and networking clients"],
+   "tags"          : ["networking", "web"],
    "luarocks_name" : "lua-resty-http2",
    "lux_name"      : "lua-resty-http2",
    "last_review"   : null,

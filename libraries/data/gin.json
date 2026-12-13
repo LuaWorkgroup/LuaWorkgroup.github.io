@@ -2,7 +2,7 @@
    "name"          : "gin",
    "description"   : "A LUA fast, low-latency, low-memory footprint, web JSON-API framework with Test Driven Development helpers and patterns.",
    "link"          : "https://github.com/ostinelli/gin",
-   "tags"          : ["web frameworks"],
+   "tags"          : ["web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

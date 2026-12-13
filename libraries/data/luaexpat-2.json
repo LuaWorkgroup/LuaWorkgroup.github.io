@@ -2,7 +2,7 @@
    "name"          : "LuaExpat",
    "description"   : "SAX XML parser via binding to the Expat library.",
    "link"          : "https://matthewwild.co.uk/projects/luaexpat/",
-   "tags"          : ["parsing and serialization", "networking", "xml / xml-rpc / soap"],
+   "tags"          : ["parsing", "serialization", "networking", "messaging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

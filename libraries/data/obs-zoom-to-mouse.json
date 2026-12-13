@@ -2,7 +2,7 @@
    "name"          : "obs-zoom-to-mouse",
    "description"   : "An OBS lua script to zoom a display-capture source to focus on the mouse",
    "link"          : "https://github.com/BlankSourceCode/obs-zoom-to-mouse",
-   "tags"          : ["image and video"],
+   "tags"          : ["graphics"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

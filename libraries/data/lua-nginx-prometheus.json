@@ -2,7 +2,7 @@
    "name"          : "lua-nginx-prometheus",
    "description"   : "Monitoring nginx using prometheus",
    "link"          : "https://github.com/vovolie/lua-nginx-prometheus",
-   "tags"          : ["monitoring and observability"],
+   "tags"          : ["logging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

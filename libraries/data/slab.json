@@ -2,7 +2,7 @@
    "name"          : "Slab",
    "description"   : "An immediate mode GUI for the Love2D framework.",
    "link"          : "https://github.com/flamendless/Slab",
-   "tags"          : ["gui toolkits"],
+   "tags"          : ["gui"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

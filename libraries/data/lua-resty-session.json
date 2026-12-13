@@ -2,7 +2,7 @@
    "name"          : "lua-resty-session",
    "description"   : "Session library for OpenResty – flexible and secure",
    "link"          : "https://github.com/bungle/lua-resty-session",
-   "tags"          : ["authentication and authorization"],
+   "tags"          : ["security", "web"],
    "luarocks_name" : "lua-resty-session",
    "lux_name"      : "lua-resty-session",
    "last_review"   : null,

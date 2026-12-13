@@ -2,7 +2,7 @@
    "name"          : "ldislin",
    "description"   : "A Lua wrapper for the [DISLIN] plotting and widgets library from MPS.",
    "link"          : "http://luaforge.net/projects/ldislin/",
-   "tags"          : ["gui toolkits and graphics", "plots/graphs"],
+   "tags"          : ["graphics", "math"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

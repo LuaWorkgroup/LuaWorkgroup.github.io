@@ -2,7 +2,7 @@
    "name"          : "lzmq",
    "description"   : "A newer Lua binding to ZeroMQ.",
    "link"          : "https://github.com/zeromq/lzmq",
-   "tags"          : ["message brokers", "rpc and messaging"],
+   "tags"          : ["messaging"],
    "luarocks_name" : "lzmq",
    "lux_name"      : "lzmq",
    "last_review"   : null,

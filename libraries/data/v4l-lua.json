@@ -2,7 +2,7 @@
    "name"          : "v4l-lua",
    "description"   : "a Lua bind for V4L2 Cameras",
    "link"          : "https://github.com/gabrield/v4l-lua",
-   "tags"          : ["posix / filesystem / linux"],
+   "tags"          : ["os", "filesystem"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

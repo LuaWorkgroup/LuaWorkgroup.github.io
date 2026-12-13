@@ -2,7 +2,7 @@
    "name"          : "punchdrunk.js",
    "description"   : "Moonshine + LÖVE API reimplementation = run LÖVE games in the browser.",
    "link"          : "https://github.com/TannerRogalsky/punchdrunk",
-   "tags"          : ["experimental, etc"],
+   "tags"          : ["games", "web"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

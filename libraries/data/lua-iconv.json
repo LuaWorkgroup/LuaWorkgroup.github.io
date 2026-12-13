@@ -2,7 +2,7 @@
    "name"          : "lua-iconv",
    "description"   : "bindings to the [iconv] library.",
    "link"          : "http://ittner.github.com/lua-iconv/",
-   "tags"          : ["internationalization (i18n)"],
+   "tags"          : ["text"],
    "luarocks_name" : "lua-iconv",
    "lux_name"      : "lua-iconv",
    "last_review"   : null,

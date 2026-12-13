@@ -2,7 +2,7 @@
    "name"          : "lua-resty-woothee",
    "description"   : "Woothee Lua-Openresty implementation",
    "link"          : "https://github.com/woothee/lua-resty-woothee",
-   "tags"          : ["text processing"],
+   "tags"          : ["text"],
    "luarocks_name" : "lua-resty-woothee",
    "lux_name"      : "lua-resty-woothee",
    "last_review"   : null,

@@ -2,7 +2,7 @@
    "name"          : "one-small-step-for-vimkind",
    "description"   : "Debug adapter for Neovim plugins",
    "link"          : "https://github.com/jbyuki/one-small-step-for-vimkind",
-   "tags"          : ["debugging and profiling"],
+   "tags"          : ["debugging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

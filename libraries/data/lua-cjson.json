@@ -2,7 +2,7 @@
    "name"          : "Lua CJSON",
    "description"   : "Fast JSON parsing/encoding support for Lua.",
    "link"          : "http://www.kyne.com.au/~mark/software/lua-cjson.php",
-   "tags"          : ["text processing", "data serialization languages", "json:"],
+   "tags"          : ["text", "serialization"],
    "luarocks_name" : "lua-cjson",
    "lux_name"      : "lua-cjson",
    "last_review"   : null,

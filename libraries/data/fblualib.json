@@ -2,7 +2,7 @@
    "name"          : "fblualib",
    "description"   : "Facebook libraries and utilities for Lua *(archived)*",
    "link"          : "https://github.com/facebookarchive/fblualib",
-   "tags"          : ["general purpose libraries"],
+   "tags"          : ["utilities"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

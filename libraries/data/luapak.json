@@ -2,7 +2,7 @@
    "name"          : "luapak",
    "description"   : "Easily build a standalone executable for any Lua program",
    "link"          : "https://github.com/jirutka/luapak",
-   "tags"          : ["build systems"],
+   "tags"          : ["build"],
    "luarocks_name" : "luapak",
    "lux_name"      : "luapak",
    "last_review"   : null,

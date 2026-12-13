@@ -2,7 +2,7 @@
    "name"          : "LXSH",
    "description"   : "A collection of lexers and syntax highlighters written with LPeg.",
    "link"          : "https://github.com/xolox/lua-lxsh",
-   "tags"          : ["parsing and serialization", "text processing"],
+   "tags"          : ["parsing", "serialization", "text"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

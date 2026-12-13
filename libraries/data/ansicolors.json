@@ -2,7 +2,7 @@
    "name"          : "ansicolors",
    "description"   : "Simple function for printing to the console in color.",
    "link"          : "https://github.com/kikito/ansicolors.lua",
-   "tags"          : ["command-line utilities"],
+   "tags"          : ["cli"],
    "luarocks_name" : "ansicolors",
    "lux_name"      : "ansicolors",
    "last_review"   : null,

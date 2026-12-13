@@ -2,7 +2,7 @@
    "name"          : "profile.nvim",
    "description"   : "lua profiler for nvim",
    "link"          : "https://github.com/stevearc/profile.nvim",
-   "tags"          : ["debugging and profiling"],
+   "tags"          : ["debugging"],
    "luarocks_name" : null,
    "lux_name"      : null,
    "last_review"   : null,

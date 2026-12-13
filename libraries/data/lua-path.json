@@ -2,7 +2,7 @@
    "name"          : "lua-path",
    "description"   : "File system path manipulation library.",
    "link"          : "https://github.com/moteus/lua-path",
-   "tags"          : ["file system", "operating system", "file system and os"],
+   "tags"          : ["filesystem", "os"],
    "luarocks_name" : "lua-path",
    "lux_name"      : "lua-path",
    "last_review"   : null,
