@@ -1,14 +1,18 @@
-$.ajaxSetup({ async: false })
-
 // variables <<<
 
 var Data          = []
 // var Categories = []
 var DDMSelection  = "ddmall" // DropDownMenu initialization
 
+// Lua versions shown in the table, oldest first. The last one counts as "up to date".
+// To add a new Lua version, extend this list, add a column header and a filter entry in libraries.html,
+// and add the version to the "lua" object of the data files.
+var LuaVersions   = ["51", "52", "53", "54", "55"]
+var LatestLua     = LuaVersions[LuaVersions.length - 1]
+
 var Unknown       = '<span title="Unknown" class="grey"><span class="glyphicon glyphicon-minus"></span></span>'
 var Supported     = '<span title="Supported" class="green"><span class="glyphicon glyphicon-ok"></span></span>'
-var NotSupported  = '<span title="Not supported "class="red"><span class="glyphicon glyphicon-remove"></span></span>'
+var NotSupported  = '<span title="Not supported" class="red"><span class="glyphicon glyphicon-remove"></span></span>'
 var Active        = '<span title="Active" class="glyphicon glyphicon-heart"></span>'
 var Dead          = '<span title="Unmaintained" class="glyphicon glyphicon-flag"></span>'
 var HelpNeeded    = '<span title="Help needed" class="glyphicon glyphicon-plus"></span>'
@@ -16,32 +20,26 @@ var NewMaintainer = '<span title="New maintainer" class="glyphicon glyphicon-use
 
 // >>>
 
+function isFilteredOut(Item) // <<<
+{
+   if(DDMSelection == "ddmout")                { return Item.lua[LatestLua] === true }
+   if(DDMSelection.startsWith("ddmlua"))       { return Item.lua[DDMSelection.slice(6)] !== true }
+   if(DDMSelection == "ddmactive")             { return Item.status.active == false }
+   if(DDMSelection == "ddmdead")               { return Item.status.active == true }
+   if(DDMSelection == "ddmhelp")               { return Item.status.help == false }
+   if(DDMSelection == "ddmnew")                { return Item.status.maintainer == false }
+   return false
+} // >>>
+
 function fillTable() // <<<
 {
-   var tbody = document.getElementsByTagName('tbody')[0]
+   var tbody = document.getElementById("databody")
 
    $("#databody").empty()
 
    for(var i=0; i < Data.length; i++)
    {
-           if(DDMSelection == "ddmout")    { if(Data[i].lua["54"] == true){continue} }
-
-      else if(DDMSelection == "ddmlua54")  { if(Data[i].lua["54"] == false){continue} }
-
-      else if(DDMSelection == "ddmlua53")  { if(Data[i].lua["53"] == false){continue} }
-
-      else if(DDMSelection == "ddmlua52")  { if(Data[i].lua["52"] == false){continue} }
-
-      else if(DDMSelection == "ddmlua51")  { if(Data[i].lua["51"] == false){continue} }
-
-      else if(DDMSelection == "ddmactive") { if(Data[i].status.active == false){continue} }
-
-      else if(DDMSelection == "ddmdead")   { if(Data[i].status.active == true){continue} }
-
-      else if(DDMSelection == "ddmhelp")   { if(Data[i].status.help == false){continue} }
-
-      else if(DDMSelection == "ddmnew")    { if(Data[i].status.maintainer == false){continue} }
-
+      if(isFilteredOut(Data[i])){continue}
 
       // Add maintainance status
       var modstatus = (Data[i].status.active     ? Active : Dead )
@@ -49,34 +47,44 @@ function fillTable() // <<<
                     + (Data[i].status.maintainer ? NewMaintainer : '')
 
       // Adds support to Lua versions
-      var modluaver = '';
-      for (let ver=51; ver<=54; ver++) {
-         let info = Data[i].lua[ver.toString(10)]
+      var modluaver = ''
+      for(let ver of LuaVersions)
+      {
+         let info = Data[i].lua[ver]
          let support = info ? Supported : ( info == false ? NotSupported : Unknown )
-         modluaver += `<td luaver="${ver.toString(10).replace(/^(.)/,"$1.")}">${support}</td>`
+         modluaver += `<td data-luaver="${ver[0]}.${ver.slice(1)}">${support}</td>`
       }
 
       var tr = tbody.insertRow(-1)
-      tr.innerHTML += `<td><a href="${Data[i].link}" target="_blank">${Data[i].name}</a></td>`
-      tr.innerHTML += `<td>${Data[i].description}</td>`
-      tr.innerHTML += `<td title="status">${modstatus}</td>${modluaver}`
+      tr.innerHTML = `<td><a href="${Data[i].link}" target="_blank">${Data[i].name}</a></td>`
+                   + `<td>${Data[i].description}</td>`
+                   + `<td class="status">${modstatus}</td>${modluaver}`
    }
+
+   filterTable() // keep the search box filter after the table was rebuilt
 } // >>>
 
 function loadData() // <<<
 {
-   $.getJSON("data.json?_=" + new Date().getTime(), function(JSON_Data)
-   {
-      for(let Filename of JSON_Data)
-      {
-         $.getJSON(Filename + "?_=" + new Date().getTime(), function(Item)
-         {
-            Data[Data.length] = Item
-         })
-      }
-   })
+   var nocache = "?_=" + new Date().getTime()
 
-   fillTable()
+   $.getJSON("data.json" + nocache).then(function(Filenames)
+   {
+      // load all data files in parallel, Promise.all keeps the order of data.json.
+      // A file that fails to load or parse is reported in the console and skipped.
+      return Promise.all(Filenames.map(function(Filename)
+      {
+         return $.getJSON(Filename + nocache).then(null, function()
+         {
+            console.error("Could not load " + Filename)
+            return $.Deferred().resolve(null)
+         })
+      }))
+   }).then(function(Items)
+   {
+      Data = Items.filter(function(Item) { return Item !== null })
+      fillTable()
+   })
 } // >>>
 
 function filterTable() // <<<
