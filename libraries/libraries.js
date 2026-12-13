@@ -1,99 +1,90 @@
-$.ajaxSetup({ async: false })
-
 // variables <<<
 
 var Data          = []
 // var Categories = []
 var DDMSelection  = "ddmall" // DropDownMenu initialization
 
-var Unknown       = '<td><span class="grey"><span class="glyphicon glyphicon-minus"></span></span></td>'
-var Supported     = '<td><span class="green"><span class="glyphicon glyphicon-ok"></span></span></td>' 
-var NotSupported  = '<td><span class="red"><span class="glyphicon glyphicon-remove"></span></span></td>'
-var Active        = '<span class="glyphicon glyphicon-heart"></span>'
-var Dead          = '<span class="glyphicon glyphicon-flag"></span>'
-var HelpNeeded    = '<span class="glyphicon glyphicon-plus"></span>'
-var NewMaintainer = '<span class="glyphicon glyphicon-user"></span>'
+// Lua versions shown in the table, oldest first. The last one counts as "up to date".
+// To add a new Lua version, extend this list, add a column header and a filter entry in libraries.html,
+// and add the version to the "lua" object of the data files.
+var LuaVersions   = ["51", "52", "53", "54", "55"]
+var LatestLua     = LuaVersions[LuaVersions.length - 1]
+
+var Unknown       = '<span title="Unknown" class="grey"><span class="glyphicon glyphicon-minus"></span></span>'
+var Supported     = '<span title="Supported" class="green"><span class="glyphicon glyphicon-ok"></span></span>'
+var NotSupported  = '<span title="Not supported" class="red"><span class="glyphicon glyphicon-remove"></span></span>'
+var Active        = '<span title="Active" class="glyphicon glyphicon-heart"></span>'
+var Dead          = '<span title="Unmaintained" class="glyphicon glyphicon-flag"></span>'
+var HelpNeeded    = '<span title="Help needed" class="glyphicon glyphicon-plus"></span>'
+var NewMaintainer = '<span title="New maintainer" class="glyphicon glyphicon-user"></span>'
 
 // >>>
 
+function isFilteredOut(Item) // <<<
+{
+   if(DDMSelection == "ddmout")                { return Item.lua[LatestLua] === true }
+   if(DDMSelection.startsWith("ddmlua"))       { return Item.lua[DDMSelection.slice(6)] !== true }
+   if(DDMSelection == "ddmactive")             { return Item.status.active == false }
+   if(DDMSelection == "ddmdead")               { return Item.status.active == true }
+   if(DDMSelection == "ddmhelp")               { return Item.status.help == false }
+   if(DDMSelection == "ddmnew")                { return Item.status.maintainer == false }
+   return false
+} // >>>
+
 function fillTable() // <<<
 {
-   var tbody = document.getElementsByTagName('tbody')[0]
+   var tbody = document.getElementById("databody")
 
    $("#databody").empty()
 
    for(var i=0; i < Data.length; i++)
    {
-           if(DDMSelection == "ddmout")    { if(Data[i].lua["54"] == true){continue} }
+      if(isFilteredOut(Data[i])){continue}
 
-      else if(DDMSelection == "ddmlua54")  { if(Data[i].lua["54"] == false){continue} }
+      // Add maintainance status
+      var modstatus = (Data[i].status.active     ? Active : Dead )
+                    + (Data[i].status.help       ? HelpNeeded : '' )
+                    + (Data[i].status.maintainer ? NewMaintainer : '')
 
-      else if(DDMSelection == "ddmlua53")  { if(Data[i].lua["53"] == false){continue} }
-
-      else if(DDMSelection == "ddmlua52")  { if(Data[i].lua["52"] == false){continue} }
-
-      else if(DDMSelection == "ddmlua51")  { if(Data[i].lua["51"] == false){continue} }
-
-      else if(DDMSelection == "ddmactive") { if(Data[i].status.active == false){continue} }
-
-      else if(DDMSelection == "ddmdead")   { if(Data[i].status.active == true){continue} }
-
-      else if(DDMSelection == "ddmhelp")   { if(Data[i].status.help == false){continue} }
-
-      else if(DDMSelection == "ddmnew")    { if(Data[i].status.maintainer == false){continue} }
+      // Adds support to Lua versions
+      var modluaver = ''
+      for(let ver of LuaVersions)
+      {
+         let info = Data[i].lua[ver]
+         let support = info ? Supported : ( info == false ? NotSupported : Unknown )
+         modluaver += `<td data-luaver="${ver[0]}.${ver.slice(1)}">${support}</td>`
+      }
 
       var tr = tbody.insertRow(-1)
-
-      tr.innerHTML += '<td><a href="'+Data[i].link+'" target="_blank">'+Data[i].name+'</a></td>'
-
-      tr.innerHTML += '<td>'+Data[i].description+'</td>'
-
-      var tdstatus = tr.insertCell(-1);
-
-      if(Data[i].status.active){ tdstatus.innerHTML += Active }
-      else { tdstatus.innerHTML += Dead }
-
-      if(Data[i].status.help){ tdstatus.innerHTML += HelpNeeded }
-
-      if(Data[i].status.maintainer){ tdstatus.innerHTML += NewMaintainer }
-
-
-      if(Data[i].lua["51"]){ tr.innerHTML += Supported }
-      else{
-         if(Data[i].lua["51"] == false){ tr.innerHTML += NotSupported }
-         else{ tr.innerHTML += Unknown }}
-
-      if(Data[i].lua["52"]){ tr.innerHTML += Supported }
-      else{
-         if(Data[i].lua["52"] == false){ tr.innerHTML += NotSupported }
-         else{ tr.innerHTML += Unknown }}
-
-      if(Data[i].lua["53"]){ tr.innerHTML += Supported }
-      else{
-         if(Data[i].lua["53"] == false){ tr.innerHTML += NotSupported }
-         else{ tr.innerHTML += Unknown }}
-
-      if(Data[i].lua["54"]){ tr.innerHTML += Supported }
-      else{
-         if(Data[i].lua["54"] == false){ tr.innerHTML += NotSupported }
-         else{ tr.innerHTML += Unknown }}
+      tr.innerHTML = `<td><a href="${Data[i].link}" target="_blank">${Data[i].name}</a></td>`
+                   + `<td>${Data[i].description}</td>`
+                   + `<td class="status">${modstatus}</td>${modluaver}`
    }
+
+   filterTable() // keep the search box filter after the table was rebuilt
 } // >>>
 
 function loadData() // <<<
 {
-   $.getJSON("data.json?_=" + new Date().getTime(), function(JSON_Data)
-   {
-      for(let Filename of JSON_Data)
-      {
-         $.getJSON(Filename + "?_=" + new Date().getTime(), function(Item)
-         {
-            Data[Data.length] = Item
-         })
-      }
-   })
+   var nocache = "?_=" + new Date().getTime()
 
-   fillTable()
+   $.getJSON("data.json" + nocache).then(function(Filenames)
+   {
+      // load all data files in parallel, Promise.all keeps the order of data.json.
+      // A file that fails to load or parse is reported in the console and skipped.
+      return Promise.all(Filenames.map(function(Filename)
+      {
+         return $.getJSON(Filename + nocache).then(null, function()
+         {
+            console.error("Could not load " + Filename)
+            return $.Deferred().resolve(null)
+         })
+      }))
+   }).then(function(Items)
+   {
+      Data = Items.filter(function(Item) { return Item !== null })
+      fillTable()
+   })
 } // >>>
 
 function filterTable() // <<<
@@ -206,4 +197,4 @@ $(document).ready(function() // <<<
 //       }
 //    }); // >>>
 
-// vim: fmr=<<<,>>> fdm=marker
+// vim: fmr=<<<,>>> fdm=marker sts=3 ts=3 sw=3

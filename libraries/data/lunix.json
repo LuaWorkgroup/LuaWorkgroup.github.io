@@ -1,4 +1,4 @@
-[
+{
    "name"        : "lunix",
    "description" : "Bindings to common Unix system APIs, striving for thread-safety.",
    "link"        : "http://25thandclement.com/~william/projects/lunix.html",
@@ -16,7 +16,7 @@
       "51" : true,
       "52" : true,
       "53" : true,
-      "54" : true
+      "54" : true,
+      "55" : null
    }
-]
-
+}
