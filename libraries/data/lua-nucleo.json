@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-nucleo",
+   "description"   : "A random collection of core and utility level Lua libraries",
+   "link"          : "https://github.com/lua-nucleo/lua-nucleo",
+   "tags"          : ["general purpose libraries"],
+   "luarocks_name" : "lua-nucleo",
+   "lux_name"      : "lua-nucleo",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

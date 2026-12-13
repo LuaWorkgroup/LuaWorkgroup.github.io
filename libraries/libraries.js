@@ -17,6 +17,7 @@ var Active        = '<span title="Active" class="glyphicon glyphicon-heart"></sp
 var Dead          = '<span title="Unmaintained" class="glyphicon glyphicon-flag"></span>'
 var HelpNeeded    = '<span title="Help needed" class="glyphicon glyphicon-plus"></span>'
 var NewMaintainer = '<span title="New maintainer" class="glyphicon glyphicon-user"></span>'
+var UnknownStatus = '<span title="Status unknown" class="grey glyphicon glyphicon-question-sign"></span>'
 
 // >>>
 
@@ -24,10 +25,10 @@ function isFilteredOut(Item) // <<<
 {
    if(DDMSelection == "ddmout")                { return Item.lua[LatestLua] === true }
    if(DDMSelection.startsWith("ddmlua"))       { return Item.lua[DDMSelection.slice(6)] !== true }
-   if(DDMSelection == "ddmactive")             { return Item.status.active == false }
-   if(DDMSelection == "ddmdead")               { return Item.status.active == true }
-   if(DDMSelection == "ddmhelp")               { return Item.status.help == false }
-   if(DDMSelection == "ddmnew")                { return Item.status.maintainer == false }
+   if(DDMSelection == "ddmactive")             { return Item.status.active !== true }
+   if(DDMSelection == "ddmdead")               { return Item.status.active !== false }
+   if(DDMSelection == "ddmhelp")               { return Item.status.help !== true }
+   if(DDMSelection == "ddmnew")                { return Item.status.maintainer !== true }
    return false
 } // >>>
 
@@ -42,7 +43,9 @@ function fillTable() // <<<
       if(isFilteredOut(Data[i])){continue}
 
       // Add maintainance status
-      var modstatus = (Data[i].status.active     ? Active : Dead )
+      var modstatus = (Data[i].status.active === true  ? Active
+                     : Data[i].status.active === false ? Dead
+                     : UnknownStatus)
                     + (Data[i].status.help       ? HelpNeeded : '' )
                     + (Data[i].status.maintainer ? NewMaintainer : '')
 
@@ -67,7 +70,7 @@ function fillTable() // <<<
 function fillLegend() // <<<
 {
    // the icons and their meaning, same as used in the table
-   var Groups = [[Active, Dead, HelpNeeded, NewMaintainer], [Supported, NotSupported, Unknown]]
+   var Groups = [[Active, Dead, UnknownStatus, HelpNeeded, NewMaintainer], [Supported, NotSupported, Unknown]]
 
    document.getElementById("legend").innerHTML = Groups.map(function(Group)
    {

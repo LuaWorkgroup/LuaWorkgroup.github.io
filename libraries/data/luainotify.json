@@ -1,0 +1,25 @@
+{
+   "name"          : "luainotify",
+   "description"   : "a Lua interface to the Linux inotify subsystem.",
+   "link"          : "http://pobox.com/~taj.khattra/luainotify.html",
+   "tags"          : ["posix / filesystem / linux"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

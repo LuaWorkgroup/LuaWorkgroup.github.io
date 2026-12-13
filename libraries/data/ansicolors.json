@@ -1,0 +1,25 @@
+{
+   "name"          : "ansicolors",
+   "description"   : "Simple function for printing to the console in color.",
+   "link"          : "https://github.com/kikito/ansicolors.lua",
+   "tags"          : ["command-line utilities"],
+   "luarocks_name" : "ansicolors",
+   "lux_name"      : "ansicolors",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "efmls-configs-nvim",
+   "description"   : "An unofficial collection of linters and formatters configured for efm-langserver for neovim.",
+   "link"          : "https://github.com/creativenull/efmls-configs-nvim",
+   "tags"          : ["linters and formatters"],
+   "luarocks_name" : "efmls-configs-nvim",
+   "lux_name"      : "efmls-configs-nvim",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

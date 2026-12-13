@@ -1,0 +1,25 @@
+{
+   "name"          : "luaFPDF",
+   "description"   : "a pure lua port of PHP FPDF library, it isn't complete but is functional, any comments, suggestions, enhancements are welcome.",
+   "link"          : "http://code.google.com/p/fpdf-plus-plus/downloads/list",
+   "tags"          : ["gui toolkits and graphics", "desktop publishing"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

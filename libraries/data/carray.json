@@ -1,0 +1,25 @@
+{
+   "name"          : "carray",
+   "description"   : "array data type for handling arrays of primitive numeric C data types in Lua script code and also in native C code for enhancing native Lua module interoperability and performance.",
+   "link"          : "https://github.com/osch/lua-carray",
+   "tags"          : ["binary structure / bitwise op"],
+   "luarocks_name" : "carray",
+   "lux_name"      : "carray",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

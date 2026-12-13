@@ -1,0 +1,25 @@
+{
+   "name"          : "obs-zoom-to-mouse",
+   "description"   : "An OBS lua script to zoom a display-capture source to focus on the mouse",
+   "link"          : "https://github.com/BlankSourceCode/obs-zoom-to-mouse",
+   "tags"          : ["image and video"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

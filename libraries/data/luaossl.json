@@ -1,0 +1,25 @@
+{
+   "name"          : "luaossl",
+   "description"   : "\"Most comprehensive OpenSSL module in the Lua universe\" - used by lapis, kong, and lua-http.",
+   "link"          : "https://github.com/wahern/luaossl",
+   "tags"          : ["cryptography"],
+   "luarocks_name" : "luaossl",
+   "lux_name"      : "luaossl",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

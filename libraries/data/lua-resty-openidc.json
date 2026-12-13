@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-resty-openidc",
+   "description"   : "OpenID Connect Relying Party and OAuth 2.0 Resource Server implementation in Lua for NGINX / OpenResty",
+   "link"          : "https://github.com/zmartzone/lua-resty-openidc",
+   "tags"          : ["authentication and authorization"],
+   "luarocks_name" : "lua-resty-openidc",
+   "lux_name"      : "lua-resty-openidc",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

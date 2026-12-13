@@ -1,22 +1,25 @@
 {
-   "name"        : "LuaDate",
-   "description" : "Date and time module with parsing, formatting, addition/subtraction, localization, and ISO 8601 support.",
-   "link"        : "https://github.com/Tieske/date",
-   "tags"        : ["time","date"],
+   "name"          : "LuaDate",
+   "description"   : "Date and time module with parsing, formatting, addition/subtraction, localization, and ISO 8601 support.",
+   "link"          : "https://github.com/Tieske/date",
+   "tags"          : ["time", "date", "time and date"],
+   "luarocks_name" : "date",
+   "lux_name"      : "date",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : true,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : true,
-      "53" : true,
-      "54" : true,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

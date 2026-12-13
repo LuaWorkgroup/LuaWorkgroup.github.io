@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-resty-couchbase",
+   "description"   : "Lua couchbase client driver for the ngx_lua based on the cosocket API / 使用cosocket纯lua实现的couchbase的client，已经在爱奇艺重要的服务播放服务稳定运行5年多",
+   "link"          : "https://github.com/iqiyi/lua-resty-couchbase",
+   "tags"          : ["database clients and orms"],
+   "luarocks_name" : "lua-resty-couchbase",
+   "lux_name"      : "lua-resty-couchbase",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

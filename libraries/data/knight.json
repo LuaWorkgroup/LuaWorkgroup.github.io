@@ -1,0 +1,25 @@
+{
+   "name"          : "knight",
+   "description"   : "Nginx Http 集群api 统计监控、灰度发布、频率控制",
+   "link"          : "https://github.com/songweihang/knight",
+   "tags"          : ["monitoring and observability"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

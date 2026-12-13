@@ -1,0 +1,25 @@
+{
+   "name"          : "LuaTelemetry",
+   "description"   : "FrSky SmartPort(S.Port), D-series, F.Port and TBS Crossfire telemetry on all Taranis and Horus transmitters",
+   "link"          : "https://github.com/teckel12/LuaTelemetry",
+   "tags"          : ["scientific computing"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "LuaFileSystem",
+   "description"   : "Extends and complements Lua's built-in set of file system functions.",
+   "link"          : "http://keplerproject.github.io/luafilesystem/",
+   "tags"          : ["file system and os"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

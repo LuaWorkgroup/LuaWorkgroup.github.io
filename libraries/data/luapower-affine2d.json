@@ -1,0 +1,25 @@
+{
+   "name"          : "luapower/affine2d",
+   "description"   : "2D affine transforms",
+   "link"          : "http://luapower.com/affine2d",
+   "tags"          : ["math"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

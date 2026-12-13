@@ -1,0 +1,25 @@
+{
+   "name"          : "LURE",
+   "description"   : "Lua User Interface Rendering engine *(archived)*",
+   "link"          : "https://github.com/rdlaitila/LURE",
+   "tags"          : ["gui toolkits"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

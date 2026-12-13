@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-websockets",
+   "description"   : "WebSocket client and server modules. Webserver-agnostic, implemented in Lua on top of LuaSocket.",
+   "link"          : "https://github.com/lipp/lua-websockets",
+   "tags"          : ["network", "networking"],
+   "luarocks_name" : "lua-websockets",
+   "lux_name"      : "lua-websockets",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

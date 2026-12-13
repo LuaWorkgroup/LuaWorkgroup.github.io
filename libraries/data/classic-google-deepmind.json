@@ -1,0 +1,25 @@
+{
+   "name"          : "classic",
+   "description"   : "A class system for Lua. *(archived)*",
+   "link"          : "https://github.com/google-deepmind/classic",
+   "tags"          : ["general purpose libraries"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

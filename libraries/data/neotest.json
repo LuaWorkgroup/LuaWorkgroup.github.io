@@ -1,0 +1,25 @@
+{
+   "name"          : "neotest",
+   "description"   : "An extensible framework for interacting with tests within NeoVim.",
+   "link"          : "https://github.com/nvim-neotest/neotest",
+   "tags"          : ["testing"],
+   "luarocks_name" : "neotest",
+   "lux_name"      : "neotest",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

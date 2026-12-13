@@ -1,0 +1,25 @@
+{
+   "name"          : "lunajson",
+   "description"   : "A strict and fast JSON parser/decoder/encoder written in pure Lua.",
+   "link"          : "https://github.com/grafi-tt/lunajson",
+   "tags"          : ["serialization and formats"],
+   "luarocks_name" : "lunajson",
+   "lux_name"      : "lunajson",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

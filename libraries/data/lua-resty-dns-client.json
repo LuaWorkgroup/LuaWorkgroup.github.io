@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-resty-dns-client",
+   "description"   : "Lua DNS client, load balancer, and utility library *(archived)*",
+   "link"          : "https://github.com/Kong/lua-resty-dns-client",
+   "tags"          : ["networking"],
+   "luarocks_name" : "lua-resty-dns-client",
+   "lux_name"      : "lua-resty-dns-client",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

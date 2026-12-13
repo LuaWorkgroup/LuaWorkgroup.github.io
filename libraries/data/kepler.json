@@ -1,0 +1,25 @@
+{
+   "name"          : "Kepler",
+   "description"   : "[4] (5.0/5.1) - the portable web development platform. No longer under active development.",
+   "link"          : "http://keplerproject.org/",
+   "tags"          : ["networking", "web frameworks"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

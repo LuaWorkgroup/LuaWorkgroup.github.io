@@ -1,0 +1,25 @@
+{
+   "name"          : "turbo",
+   "description"   : "Turbo is a framework built for LuaJIT 2 to simplify the task of building fast and scalable network applications. It uses a event-driven, non-blocking, no thread design to deliver excellent performance and minimal footprint to high-load applications while also providing excellent support for embedded uses.",
+   "link"          : "https://github.com/kernelsauce/turbo",
+   "tags"          : ["web frameworks"],
+   "luarocks_name" : "turbo",
+   "lux_name"      : "turbo",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

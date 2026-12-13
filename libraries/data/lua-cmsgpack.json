@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-cmsgpack",
+   "description"   : "A MessagePack C implementation with Lua bindings, as used by Redis.=",
+   "link"          : "https://github.com/antirez/lua-cmsgpack",
+   "tags"          : ["parsing and serialization"],
+   "luarocks_name" : "lua-cmsgpack",
+   "lux_name"      : "lua-cmsgpack",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "lustache",
+   "description"   : "Mustache template implementation.",
+   "link"          : "http://olivinelabs.com/lustache/",
+   "tags"          : ["templating"],
+   "luarocks_name" : "lustache",
+   "lux_name"      : "lustache",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

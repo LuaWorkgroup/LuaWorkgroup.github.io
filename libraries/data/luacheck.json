@@ -1,22 +1,25 @@
 {
-   "name"        : "Luacheck",
-   "description" : "A tool for linting and static analysis of Lua code",
-   "link"        : "https://github.com/lunarmodules/luacheck",
-   "tags"        : ["linter","linting","static analysis","code checker"],
+   "name"          : "Luacheck",
+   "description"   : "A tool for linting and static analysis of Lua code",
+   "link"          : "https://github.com/lunarmodules/luacheck",
+   "tags"          : ["linter", "linting", "static analysis", "code checker"],
+   "luarocks_name" : "luacheck",
+   "lux_name"      : "luacheck",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : true,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : true,
-      "53" : true,
-      "54" : true,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

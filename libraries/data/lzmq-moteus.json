@@ -1,0 +1,25 @@
+{
+   "name"          : "lzmq",
+   "description"   : "Lua binding to the [ZeroMQ] 3.x library.",
+   "link"          : "https://github.com/moteus/lzmq",
+   "tags"          : ["networking"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

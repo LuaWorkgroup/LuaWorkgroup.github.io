@@ -1,0 +1,25 @@
+{
+   "name"          : "qOOP",
+   "description"   : "A simple, lightweight Lua Library which offers lots of OOP facilities using Lua Programming Language.",
+   "link"          : "http://qooplua.codeplex.com",
+   "tags"          : ["miscellaneous"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

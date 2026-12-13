@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-zip",
+   "description"   : "Lua binding to libzip. Reads and writes zip files.",
+   "link"          : "https://github.com/brimworks/lua-zip",
+   "tags"          : ["compression"],
+   "luarocks_name" : "lua-zip",
+   "lux_name"      : "lua-zip",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

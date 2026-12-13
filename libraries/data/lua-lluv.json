@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-lluv",
+   "description"   : "Low level binding to libuv.",
+   "link"          : "https://github.com/moteus/lua-lluv",
+   "tags"          : ["networking"],
+   "luarocks_name" : "lluv",
+   "lux_name"      : "lluv",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

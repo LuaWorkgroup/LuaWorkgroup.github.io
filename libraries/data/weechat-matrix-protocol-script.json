@@ -1,0 +1,25 @@
+{
+   "name"          : "weechat-matrix-protocol-script",
+   "description"   : "A WeeChat script in Lua that implements the matrix.org chat protocol",
+   "link"          : "https://github.com/torhve/weechat-matrix-protocol-script",
+   "tags"          : ["networking"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

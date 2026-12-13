@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-resty-validation",
+   "description"   : "Validation Library (Input Validation and Filtering) for Lua and OpenResty.",
+   "link"          : "https://github.com/bungle/lua-resty-validation",
+   "tags"          : ["general purpose libraries"],
+   "luarocks_name" : "lua-resty-validation",
+   "lux_name"      : "lua-resty-validation",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

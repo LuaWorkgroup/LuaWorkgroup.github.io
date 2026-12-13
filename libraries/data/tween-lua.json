@@ -1,0 +1,25 @@
+{
+   "name"          : "tween.lua",
+   "description"   : "Small library for tweening, with several easing functions.",
+   "link"          : "https://github.com/kikito/tween.lua",
+   "tags"          : ["game development"],
+   "luarocks_name" : "tween",
+   "lux_name"      : "tween",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

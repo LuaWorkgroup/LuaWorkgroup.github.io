@@ -1,0 +1,25 @@
+{
+   "name"          : "orbit",
+   "description"   : "Orbit is an MVC web framework for Lua. *(archived)*",
+   "link"          : "https://github.com/keplerproject/orbit",
+   "tags"          : ["web frameworks"],
+   "luarocks_name" : "orbit",
+   "lux_name"      : "orbit",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

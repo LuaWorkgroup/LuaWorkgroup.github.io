@@ -1,0 +1,25 @@
+{
+   "name"          : "ljndpi",
+   "description"   : "Binding for the nDPI deep-packet inpection library, using the LuaJIT FFI.",
+   "link"          : "https://github.com/aperezdc/ljndpi",
+   "tags"          : ["networking"],
+   "luarocks_name" : "ljndpi",
+   "lux_name"      : "ljndpi",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "luacov-coveralls",
+   "description"   : "LuaCov reporter for coveralls.io.",
+   "link"          : "https://github.com/moteus/luacov-coveralls",
+   "tags"          : ["analysis tools and asts"],
+   "luarocks_name" : "luacov-coveralls",
+   "lux_name"      : "luacov-coveralls",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

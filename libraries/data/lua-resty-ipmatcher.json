@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-resty-ipmatcher",
+   "description"   : "High-performance match IP address for Nginx + Lua",
+   "link"          : "https://github.com/api7/lua-resty-ipmatcher",
+   "tags"          : ["networking"],
+   "luarocks_name" : "lua-resty-ipmatcher",
+   "lux_name"      : "lua-resty-ipmatcher",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

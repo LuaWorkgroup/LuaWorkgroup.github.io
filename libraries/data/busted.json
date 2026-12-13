@@ -1,22 +1,25 @@
 {
-   "name"        : "busted",
-   "description" : "Elegant Lua unit testing",
-   "link"        : "https://github.com/lunarmodules/busted",
-   "tags"        : ["unit testing","unit tests"],
+   "name"          : "busted",
+   "description"   : "Elegant Lua unit testing",
+   "link"          : "https://github.com/lunarmodules/busted",
+   "tags"          : ["unit testing", "unit tests", "testing"],
+   "luarocks_name" : "busted",
+   "lux_name"      : "busted",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : true,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : true,
-      "53" : true,
-      "54" : true,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

@@ -1,0 +1,25 @@
+{
+   "name"          : "lanes",
+   "description"   : "Library implementing a message passing model with one OS thread per Lua thread.",
+   "link"          : "https://github.com/LuaLanes/lanes",
+   "tags"          : ["concurrency and multithreading"],
+   "luarocks_name" : "lanes",
+   "lux_name"      : "lanes",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

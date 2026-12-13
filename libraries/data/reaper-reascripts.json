@@ -1,0 +1,25 @@
+{
+   "name"          : "REAPER-ReaScripts",
+   "description"   : "X-Raym's Free and Open Source Scripts for Cockos REAPER.",
+   "link"          : "https://github.com/X-Raym/REAPER-ReaScripts",
+   "tags"          : ["audio"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

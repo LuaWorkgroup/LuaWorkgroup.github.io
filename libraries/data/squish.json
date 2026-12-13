@@ -1,0 +1,25 @@
+{
+   "name"          : "squish",
+   "description"   : "Squish Lua libraries and apps into a single compact file. *(archived)*",
+   "link"          : "https://github.com/LuaDist/squish",
+   "tags"          : ["build systems"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

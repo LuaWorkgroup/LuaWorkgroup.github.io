@@ -1,0 +1,25 @@
+{
+   "name"          : "xlua",
+   "description"   : "A set of useful functions to extend Lua (string, table, ...).",
+   "link"          : "https://github.com/torch/xlua",
+   "tags"          : ["general purpose libraries"],
+   "luarocks_name" : "xlua",
+   "lux_name"      : "xlua",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

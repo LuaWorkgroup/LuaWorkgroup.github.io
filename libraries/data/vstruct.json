@@ -1,0 +1,25 @@
+{
+   "name"          : "vstruct",
+   "description"   : "A Lua library for packing and unpacking binary data, supporting arbitrary (byte-aligned) widths, named fields, and repetition.",
+   "link"          : "https://github.com/ToxicFrog/vstruct",
+   "tags"          : ["serialization and formats"],
+   "luarocks_name" : "vstruct",
+   "lux_name"      : "vstruct",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,22 +1,25 @@
 {
-   "name"        : "lunix",
-   "description" : "Bindings to common Unix system APIs, striving for thread-safety.",
-   "link"        : "http://25thandclement.com/~william/projects/lunix.html",
-   "tags"        : ["posix","file system","operating system"],
+   "name"          : "lunix",
+   "description"   : "Bindings to common Unix system APIs, striving for thread-safety.",
+   "link"          : "http://25thandclement.com/~william/projects/lunix.html",
+   "tags"          : ["posix", "file system", "operating system", "file system and os", "posix / filesystem / linux"],
+   "luarocks_name" : "lunix",
+   "lux_name"      : "lunix",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : true,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : true,
-      "53" : true,
-      "54" : true,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

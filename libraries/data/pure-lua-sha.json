@@ -1,0 +1,25 @@
+{
+   "name"          : "pure_lua_SHA",
+   "description"   : "SHA1, SHA2, SHA3, BLAKE2 and BLAKE3 functions written in pure Lua and optimized for speed",
+   "link"          : "https://github.com/Egor-Skriptunoff/pure_lua_SHA",
+   "tags"          : ["cryptography"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

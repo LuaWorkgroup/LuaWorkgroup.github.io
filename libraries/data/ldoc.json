@@ -1,22 +1,25 @@
 {
-   "name"        : "LDoc",
-   "description" : "LDoc is a LuaDoc-compatible documentation generator",
-   "link"        : "https://github.com/lunarmodules/LDoc",
-   "tags"        : ["documentation","generator"],
+   "name"          : "LDoc",
+   "description"   : "LDoc is a LuaDoc-compatible documentation generator",
+   "link"          : "https://github.com/lunarmodules/ldoc",
+   "tags"          : ["documentation", "generator", "text processing"],
+   "luarocks_name" : "ldoc",
+   "lux_name"      : "ldoc",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : true,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : true,
-      "53" : true,
-      "54" : true,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

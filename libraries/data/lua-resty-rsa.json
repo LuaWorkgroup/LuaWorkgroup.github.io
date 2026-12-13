@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-resty-rsa",
+   "description"   : "RSA encrypt/decrypt & sign/verify for OpenResty/LuaJIT",
+   "link"          : "https://github.com/spacewander/lua-resty-rsa",
+   "tags"          : ["cryptography"],
+   "luarocks_name" : "lua-resty-rsa",
+   "lux_name"      : "lua-resty-rsa",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-resty-moongoo",
+   "description"   : "MongoDB library for OpenResty",
+   "link"          : "https://github.com/isage/lua-resty-moongoo",
+   "tags"          : ["database clients and orms"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

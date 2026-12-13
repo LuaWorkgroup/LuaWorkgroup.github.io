@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-lru",
+   "description"   : "LRU cache in Lua",
+   "link"          : "https://github.com/starius/lua-lru",
+   "tags"          : ["caching and queues"],
+   "luarocks_name" : "lua-lru",
+   "lux_name"      : "lua-lru",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

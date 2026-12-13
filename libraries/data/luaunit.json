@@ -1,0 +1,25 @@
+{
+   "name"          : "luaunit",
+   "description"   : "LuaUnit is a popular unit-testing framework for Lua, with an interface typical of xUnit libraries (Python unittest, Junit, NUnit, ...). It supports several output formats (Text, TAP, JUnit, ...) to be used directly or work with Continuous Integration platforms (Jenkins, Maven, ...).",
+   "link"          : "https://github.com/bluebird75/luaunit",
+   "tags"          : ["testing"],
+   "luarocks_name" : "luaunit",
+   "lux_name"      : "luaunit",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

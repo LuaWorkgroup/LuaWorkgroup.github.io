@@ -1,0 +1,25 @@
+{
+   "name"          : "lpugl",
+   "description"   : "a minimal Lua-API for building GUIs using Cairo or OpenGL (X11, Window, macOS). (MIT license)",
+   "link"          : "https://github.com/osch/lua-lpugl",
+   "tags"          : ["gui toolkits and graphics", "other"],
+   "luarocks_name" : "lpugl",
+   "lux_name"      : "lpugl",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

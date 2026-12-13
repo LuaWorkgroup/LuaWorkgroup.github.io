@@ -1,22 +1,25 @@
 {
-   "name"        : "expadom",
-   "description" : "An XML DOM Level 2 Core implementation in Lua, based on the (Lua)Expat parser",
-   "link"        : "https://github.com/lunarmodules/expadom",
-   "tags"        : ["xml","dom"],
+   "name"          : "expadom",
+   "description"   : "An XML DOM Level 2 Core implementation in Lua, based on the (Lua)Expat parser",
+   "link"          : "https://github.com/lunarmodules/expadom",
+   "tags"          : ["xml", "dom"],
+   "luarocks_name" : "expadom",
+   "lux_name"      : "expadom",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : true,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : true,
-      "53" : true,
-      "54" : true,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

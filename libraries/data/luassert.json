@@ -1,22 +1,25 @@
 {
-   "name"        : "Luassert",
-   "description" : "Assertion library for Lua",
-   "link"        : "https://github.com/lunarmodules/luassert",
-   "tags"        : ["assert","assertion"],
+   "name"          : "Luassert",
+   "description"   : "Assertion library for Lua",
+   "link"          : "https://github.com/lunarmodules/luassert",
+   "tags"          : ["assert", "assertion", "testing"],
+   "luarocks_name" : "luassert",
+   "lux_name"      : "luassert",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : true,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : true,
-      "53" : true,
-      "54" : true,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-resty-qless",
+   "description"   : "Lua binding to Qless (Queue / Pipeline management) for OpenResty / Redis",
+   "link"          : "https://github.com/ledgetech/lua-resty-qless",
+   "tags"          : ["caching and queues"],
+   "luarocks_name" : "lua-resty-qless",
+   "lux_name"      : "lua-resty-qless",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

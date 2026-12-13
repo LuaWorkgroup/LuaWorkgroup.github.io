@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-imlib2",
+   "description"   : "A binding to the imlib2 image manipulation library.",
+   "link"          : "http://asbradbury.org/projects/lua-imlib2/",
+   "tags"          : ["gui toolkits and graphics", "image manipulation"],
+   "luarocks_name" : "lua-imlib2",
+   "lux_name"      : "lua-imlib2",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

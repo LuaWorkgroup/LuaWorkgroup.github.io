@@ -1,0 +1,25 @@
+{
+   "name"          : "hotfix",
+   "description"   : "Lua 5.2/5.3 hotfix. Hot update functions and keep old data.",
+   "link"          : "https://github.com/jinq0123/hotfix",
+   "tags"          : ["general purpose libraries"],
+   "luarocks_name" : "hotfix",
+   "lux_name"      : "hotfix",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

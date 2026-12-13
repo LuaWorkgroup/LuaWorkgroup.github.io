@@ -1,0 +1,25 @@
+{
+   "name"          : "lunamark",
+   "description"   : "Converts Markdown to other textual formats including HTML and LaTeX. Uses LPeg for fast parsing.",
+   "link"          : "https://github.com/jgm/lunamark",
+   "tags"          : ["parsing and serialization"],
+   "luarocks_name" : "lunamark",
+   "lux_name"      : "lunamark",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

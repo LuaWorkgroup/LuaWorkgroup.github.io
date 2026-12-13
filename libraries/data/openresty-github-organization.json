@@ -1,0 +1,25 @@
+{
+   "name"          : "OpenResty GitHub Organization",
+   "description"   : "Home of the repositories for ngx_lua, ngx_openresty, and many related modules.",
+   "link"          : "https://github.com/openresty",
+   "tags"          : ["openresty"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "Kepler Project",
+   "description"   : "A collection of web-oriented projects using a common set of standards and components.",
+   "link"          : "https://github.com/keplerproject",
+   "tags"          : ["web/networking platforms"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "WiresharkPlugin",
+   "description"   : "The H265 H264 PS PCM AMR SILK plugin for Wireshark Lua",
+   "link"          : "https://github.com/hongch911/WiresharkPlugin",
+   "tags"          : ["networking"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "LuaSNMP",
+   "description"   : "A library for Simple Network Management (SNMP) programming in Lua. Based on the net-snmp library.",
+   "link"          : "https://github.com/hleuwer/luasnmp",
+   "tags"          : ["networking"],
+   "luarocks_name" : "luasnmp",
+   "lux_name"      : "luasnmp",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

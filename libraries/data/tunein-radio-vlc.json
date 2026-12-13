@@ -1,0 +1,25 @@
+{
+   "name"          : "TuneIn-Radio-VLC",
+   "description"   : "TuneIn Radio LUA Script for VLC 2.x. and 3.x. Its compatible with VLC for Windows, Linux and Mac",
+   "link"          : "https://github.com/diegofn/TuneIn-Radio-VLC",
+   "tags"          : ["audio"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

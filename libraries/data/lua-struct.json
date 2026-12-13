@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-struct",
+   "description"   : "Implementation of binary packing/unpacking in pure lua",
+   "link"          : "https://github.com/iryont/lua-struct",
+   "tags"          : ["serialization and formats"],
+   "luarocks_name" : "lua-struct",
+   "lux_name"      : "lua-struct",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

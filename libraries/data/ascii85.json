@@ -1,0 +1,25 @@
+{
+   "name"          : "Ascii85",
+   "description"   : "A pure Lua implementation of Ascii85[6] Encoding",
+   "link"          : "https://github.com/SatheeshJM/Ascii85-Encoding-in-Pure-Lua",
+   "tags"          : ["text processing", "binary-to-text encoding"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

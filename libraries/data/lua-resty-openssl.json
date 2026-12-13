@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-resty-openssl",
+   "description"   : "FFI-based OpenSSL binding for OpenResty",
+   "link"          : "https://github.com/fffonion/lua-resty-openssl",
+   "tags"          : ["cryptography"],
+   "luarocks_name" : "lua-resty-openssl",
+   "lux_name"      : "lua-resty-openssl",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

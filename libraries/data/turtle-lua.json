@@ -1,0 +1,25 @@
+{
+   "name"          : "turtle.lua",
+   "description"   : "Turtle graphics library for LÖVE.",
+   "link"          : "https://github.com/arthurealike/turtle.lua",
+   "tags"          : ["graphics and rendering"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

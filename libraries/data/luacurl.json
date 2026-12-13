@@ -1,0 +1,25 @@
+{
+   "name"          : "LuaCURL",
+   "description"   : "a Lua interface to the [libcurl] file transfer library.",
+   "link"          : "http://luacurl.luaforge.net",
+   "tags"          : ["networking"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

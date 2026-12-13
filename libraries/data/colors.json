@@ -1,0 +1,25 @@
+{
+   "name"          : "Colors",
+   "description"   : "Color manipulation in HSV color space. [*L]",
+   "link"          : "http://sputnik.freewisdom.org/lib/colors/",
+   "tags"          : ["gui toolkits and graphics", "other"],
+   "luarocks_name" : "colors",
+   "lux_name"      : "colors",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

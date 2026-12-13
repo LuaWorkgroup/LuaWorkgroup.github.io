@@ -1,0 +1,25 @@
+{
+   "name"          : "nginx-google-oauth",
+   "description"   : "Lua module to add Google OAuth to nginx *(archived)*",
+   "link"          : "https://github.com/cloudflare/nginx-google-oauth",
+   "tags"          : ["authentication and authorization"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

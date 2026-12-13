@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-resty-string",
+   "description"   : "String utilities and common hash functions for ngx_lua and LuaJIT",
+   "link"          : "https://github.com/openresty/lua-resty-string",
+   "tags"          : ["text processing"],
+   "luarocks_name" : "lua-resty-string",
+   "lux_name"      : "lua-resty-string",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

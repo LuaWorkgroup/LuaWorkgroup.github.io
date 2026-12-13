@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-zmq",
+   "description"   : "Lua bindings to ZeroMQ.",
+   "link"          : "https://github.com/Neopallium/lua-zmq",
+   "tags"          : ["message brokers", "networking"],
+   "luarocks_name" : "lua-zmq",
+   "lux_name"      : "lua-zmq",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

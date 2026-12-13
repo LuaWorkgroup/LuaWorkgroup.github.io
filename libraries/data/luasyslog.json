@@ -1,22 +1,25 @@
 {
-   "name"        : "luasyslog",
-   "description" : "Addon for lualogging to log to the system log on unix systems",
-   "link"        : "https://github.com/lunarmodules/luasyslog",
-   "tags"        : ["syslog","log","logging","unix"],
+   "name"          : "luasyslog",
+   "description"   : "Addon for lualogging to log to the system log on unix systems",
+   "link"          : "https://github.com/lunarmodules/luasyslog",
+   "tags"          : ["syslog", "log", "logging", "unix"],
+   "luarocks_name" : "luasyslog",
+   "lux_name"      : "luasyslog",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : false,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : true,
-      "53" : true,
-      "54" : true,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

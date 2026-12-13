@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-resty-nettle",
+   "description"   : "LuaJIT FFI bindings for Nettle (a low-level cryptographic library)",
+   "link"          : "https://github.com/bungle/lua-resty-nettle",
+   "tags"          : ["cryptography"],
+   "luarocks_name" : "lua-resty-nettle",
+   "lux_name"      : "lua-resty-nettle",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "flux",
+   "description"   : "A fast, lightweight tweening library for Lua with easing functions and the ability to group tweens together.",
+   "link"          : "https://github.com/rxi/flux",
+   "tags"          : ["game development"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "30log",
+   "description"   : "Minimalist OOP library with basic classes, inheritance, and mixins in 30 lines.",
+   "link"          : "https://github.com/Yonaba/30log",
+   "tags"          : ["object-oriented programming", "general purpose libraries"],
+   "luarocks_name" : "30log",
+   "lux_name"      : "30log",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

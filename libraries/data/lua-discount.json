@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-discount",
+   "description"   : "an binding to Discount, a fast and conformant C implementation of the Markdown text markup language.",
+   "link"          : "http://asbradbury.org/projects/lua-discount/",
+   "tags"          : ["text processing", "markup languages"],
+   "luarocks_name" : "lua-discount",
+   "lux_name"      : "lua-discount",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

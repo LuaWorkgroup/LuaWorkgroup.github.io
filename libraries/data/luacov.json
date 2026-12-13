@@ -1,22 +1,25 @@
 {
-   "name"        : "LuaCov",
-   "description" : "LuaCov is a simple coverage analyzer for Lua code",
-   "link"        : "https://github.com/lunarmodules/luacov",
-   "tags"        : ["code coverage","analyzer"],
+   "name"          : "LuaCov",
+   "description"   : "LuaCov is a simple coverage analyzer for Lua code",
+   "link"          : "https://github.com/lunarmodules/luacov",
+   "tags"          : ["code coverage", "analyzer", "testing"],
+   "luarocks_name" : "luacov",
+   "lux_name"      : "luacov",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : true,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : true,
-      "53" : true,
-      "54" : true,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

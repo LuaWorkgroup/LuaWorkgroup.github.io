@@ -1,0 +1,25 @@
+{
+   "name"          : "vicious",
+   "description"   : "Vicious is a modular widget library for the \"awesome\" window manager.",
+   "link"          : "https://github.com/vicious-widgets/vicious",
+   "tags"          : ["gui toolkits"],
+   "luarocks_name" : "vicious",
+   "lux_name"      : "vicious",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

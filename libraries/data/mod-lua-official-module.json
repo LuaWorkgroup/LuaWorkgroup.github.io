@@ -1,0 +1,25 @@
+{
+   "name"          : "mod_lua (official module)",
+   "description"   : "An Apache 2.4/2.5 module for Lua-scripting web pages and server hooks. See also ModWombat.",
+   "link"          : "http://httpd.apache.org/docs/trunk/mod/mod_lua.html",
+   "tags"          : ["networking", "cgi / web server bindings"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "LuaOAuth",
+   "description"   : "A OAuth client library for Lua",
+   "link"          : "https://github.com/ignacio/LuaOAuth",
+   "tags"          : ["authentication and authorization"],
+   "luarocks_name" : "oauth",
+   "lux_name"      : "oauth",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

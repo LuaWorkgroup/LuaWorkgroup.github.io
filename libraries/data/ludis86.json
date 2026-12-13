@@ -1,0 +1,25 @@
+{
+   "name"          : "ludis86",
+   "description"   : "binary code disassembler [udis86] bindings.",
+   "link"          : "http://ludis86.schmoock.net",
+   "tags"          : ["binary structure / bitwise op"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

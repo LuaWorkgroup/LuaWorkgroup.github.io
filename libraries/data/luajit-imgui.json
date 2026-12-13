@@ -1,0 +1,25 @@
+{
+   "name"          : "LuaJIT-ImGui",
+   "description"   : "LuaJIT ffi binding for imgui, backends and extension widgets",
+   "link"          : "https://github.com/sonoro1234/LuaJIT-ImGui",
+   "tags"          : ["gui toolkits"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

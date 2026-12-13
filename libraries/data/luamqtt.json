@@ -1,0 +1,25 @@
+{
+   "name"          : "luamqtt",
+   "description"   : "luamqtt - Pure-lua MQTT v3.1.1 and v5.0 client",
+   "link"          : "https://github.com/xHasKx/luamqtt",
+   "tags"          : ["rpc and messaging"],
+   "luarocks_name" : "luamqtt",
+   "lux_name"      : "luamqtt",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

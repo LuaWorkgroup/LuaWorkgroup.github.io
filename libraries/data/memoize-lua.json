@@ -1,0 +1,25 @@
+{
+   "name"          : "memoize.lua",
+   "description"   : "memoized functions in lua",
+   "link"          : "https://github.com/kikito/memoize.lua",
+   "tags"          : ["general purpose libraries"],
+   "luarocks_name" : "memoize",
+   "lux_name"      : "memoize",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

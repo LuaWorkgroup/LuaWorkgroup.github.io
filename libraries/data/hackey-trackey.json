@@ -1,0 +1,25 @@
+{
+   "name"          : "Hackey-Trackey",
+   "description"   : "A LUA tracker plugin for REAPER 5.x and up. Designed to mimick the pattern editor in Jeskola Buzz.",
+   "link"          : "https://github.com/JoepVanlier/Hackey-Trackey",
+   "tags"          : ["audio"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "ProFi.lua",
+   "description"   : "a non-official git mirror for ProFi, a Lua profiler",
+   "link"          : "https://github.com/mindreframer/ProFi.lua",
+   "tags"          : ["debugging and profiling"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

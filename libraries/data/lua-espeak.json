@@ -1,0 +1,25 @@
+{
+   "name"          : "Lua-eSpeak",
+   "description"   : "a Lua binding to the [eSpeak] speech synthesis engine.",
+   "link"          : "http://lua-espeak.luaforge.net/",
+   "tags"          : ["audio"],
+   "luarocks_name" : "lua-espeak",
+   "lux_name"      : "lua-espeak",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "pgmoon",
+   "description"   : "Lua PostgreSQL driver for OpenResty, LuaSocket, and cqueues.",
+   "link"          : "https://github.com/leafo/pgmoon",
+   "tags"          : ["data stores"],
+   "luarocks_name" : "pgmoon",
+   "lux_name"      : "pgmoon",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

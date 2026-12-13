@@ -1,0 +1,25 @@
+{
+   "name"          : "cqueues",
+   "description"   : "Library for managing sockets, signals, and threads based on an event loop with coroutines.",
+   "link"          : "http://25thandclement.com/~william/projects/cqueues.html",
+   "tags"          : ["concurrency and multithreading", "networking"],
+   "luarocks_name" : "cqueues",
+   "lux_name"      : "cqueues",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

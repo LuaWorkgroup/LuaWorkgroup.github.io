@@ -1,0 +1,25 @@
+{
+   "name"          : "LuaFFT",
+   "description"   : "An easy to use Fast Fourier Transformation package in pure Lua.",
+   "link"          : "https://github.com/h4rm/luafft",
+   "tags"          : ["digital signal processing"],
+   "luarocks_name" : "luafft",
+   "lux_name"      : "luafft",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

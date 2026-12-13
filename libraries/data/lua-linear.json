@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-linear",
+   "description"   : "Comprehensive linear algebra and statistics support for the Lua programming language, including use of BLAS and LAPACK",
+   "link"          : "https://github.com/anaef/lua-linear",
+   "tags"          : ["math"],
+   "luarocks_name" : "lua-linear",
+   "lux_name"      : "lua-linear",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

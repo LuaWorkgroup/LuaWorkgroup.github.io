@@ -1,0 +1,25 @@
+{
+   "name"          : "luajwt",
+   "description"   : "JSON Web Tokens for Lua",
+   "link"          : "https://github.com/x25/luajwt",
+   "tags"          : ["authentication and authorization"],
+   "luarocks_name" : "luajwt",
+   "lux_name"      : "luajwt",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "fullmoon",
+   "description"   : "Fast and minimalistic Redbean-based Lua web framework in one file.",
+   "link"          : "https://github.com/pkulchenko/fullmoon",
+   "tags"          : ["web frameworks"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

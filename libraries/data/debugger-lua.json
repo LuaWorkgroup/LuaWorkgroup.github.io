@@ -1,0 +1,25 @@
+{
+   "name"          : "debugger.lua",
+   "description"   : "A dependency free, embeddable debugger for Lua in a single file (.lua or .h)",
+   "link"          : "https://github.com/slembcke/debugger.lua",
+   "tags"          : ["debugging and profiling"],
+   "luarocks_name" : "debugger",
+   "lux_name"      : "debugger",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

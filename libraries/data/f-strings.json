@@ -1,0 +1,25 @@
+{
+   "name"          : "f-strings",
+   "description"   : "String interpolation for Lua",
+   "link"          : "https://github.com/hishamhm/f-strings",
+   "tags"          : ["text processing"],
+   "luarocks_name" : "f-strings",
+   "lux_name"      : "f-strings",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

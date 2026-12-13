@@ -1,0 +1,25 @@
+{
+   "name"          : "Lust",
+   "description"   : "Lua String Templates",
+   "link"          : "https://github.com/weshoke/Lust",
+   "tags"          : ["text processing"],
+   "luarocks_name" : "lust",
+   "lux_name"      : "lust",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

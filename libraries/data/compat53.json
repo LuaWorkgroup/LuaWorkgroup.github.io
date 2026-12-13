@@ -1,0 +1,25 @@
+{
+   "name"          : "compat53",
+   "description"   : "Compatibility module providing Lua-5.3-style APIs for Lua 5.2 and 5.1.",
+   "link"          : "https://luarocks.org/modules/siffiejoe/compat53",
+   "tags"          : ["utility belts"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

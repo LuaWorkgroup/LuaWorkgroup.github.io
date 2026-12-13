@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-stdlib",
+   "description"   : "Middle-weight standard library extension; adds some useful data structures, utility functions, and basic functional stuff.",
+   "link"          : "https://github.com/lua-stdlib/lua-stdlib",
+   "tags"          : ["utility belts", "general purpose libraries", "miscellaneous"],
+   "luarocks_name" : "stdlib",
+   "lux_name"      : "stdlib",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

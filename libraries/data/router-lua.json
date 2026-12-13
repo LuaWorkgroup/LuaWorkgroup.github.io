@@ -1,0 +1,25 @@
+{
+   "name"          : "router.lua",
+   "description"   : "A barebones router for Lua. It matches urls and executes lua functions. *(archived)*",
+   "link"          : "https://github.com/APItools/router.lua",
+   "tags"          : ["web frameworks"],
+   "luarocks_name" : "router",
+   "lux_name"      : "router",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

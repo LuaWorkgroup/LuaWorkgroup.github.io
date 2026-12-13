@@ -1,0 +1,25 @@
+{
+   "name"          : "uuid",
+   "description"   : "A pure Lua uuid generator (modified from a Rackspace module)",
+   "link"          : "https://github.com/Tieske/uuid",
+   "tags"          : ["general purpose libraries"],
+   "luarocks_name" : "uuid",
+   "lux_name"      : "uuid",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "LuaMinify",
+   "description"   : "Minifier which also brings its own static analysis tools, lexer, and parser.",
+   "link"          : "https://github.com/stravant/LuaMinify",
+   "tags"          : ["analysis tools and asts", "build systems"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

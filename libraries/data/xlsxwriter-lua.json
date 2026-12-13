@@ -1,0 +1,25 @@
+{
+   "name"          : "xlsxwriter.lua",
+   "description"   : "A lua module for creating Excel XLSX files. *(archived)*",
+   "link"          : "https://github.com/jmcnamara/xlsxwriter.lua",
+   "tags"          : ["serialization and formats"],
+   "luarocks_name" : "xlsxwriter",
+   "lux_name"      : "xlsxwriter",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-resty-healthcheck",
+   "description"   : "Healthcheck library for OpenResty to validate upstream service status",
+   "link"          : "https://github.com/Kong/lua-resty-healthcheck",
+   "tags"          : ["monitoring and observability"],
+   "luarocks_name" : "lua-resty-healthcheck",
+   "lux_name"      : "lua-resty-healthcheck",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

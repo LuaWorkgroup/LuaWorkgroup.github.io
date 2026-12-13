@@ -1,0 +1,25 @@
+{
+   "name"          : "lurker",
+   "description"   : "Shortens the iteration cycle by auto-swapping changed Lua files in a running LÖVE project.",
+   "link"          : "https://github.com/rxi/lurker",
+   "tags"          : ["game development"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

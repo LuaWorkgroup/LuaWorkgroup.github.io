@@ -1,0 +1,25 @@
+{
+   "name"          : "Lua-POP3",
+   "description"   : "a POP3 client library for Lua.",
+   "link"          : "https://github.com/moteus/lua-pop3",
+   "tags"          : ["networking", "e-mail"],
+   "luarocks_name" : "pop3",
+   "lux_name"      : "pop3",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

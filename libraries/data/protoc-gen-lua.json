@@ -1,0 +1,25 @@
+{
+   "name"          : "protoc-gen-lua",
+   "description"   : "Google's Protocol Buffers project, ported to Lua",
+   "link"          : "https://github.com/sean-lin/protoc-gen-lua",
+   "tags"          : ["serialization and formats"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

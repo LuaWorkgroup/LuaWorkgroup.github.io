@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-requests",
+   "description"   : "Requests for Lua!",
+   "link"          : "https://github.com/JakobGreen/lua-requests",
+   "tags"          : ["http and networking clients"],
+   "luarocks_name" : "lua-requests",
+   "lux_name"      : "lua-requests",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-parser",
+   "description"   : "A Lua 5.3 parser written using LPegLabel, with improved error messages.",
+   "link"          : "https://github.com/andremm/lua-parser",
+   "tags"          : ["analysis tools and asts"],
+   "luarocks_name" : "lua-parser",
+   "lux_name"      : "lua-parser",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

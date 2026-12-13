@@ -1,0 +1,25 @@
+{
+   "name"          : "lume",
+   "description"   : "Utility belt library geared toward game development.",
+   "link"          : "https://github.com/rxi/lume",
+   "tags"          : ["game development", "general purpose libraries"],
+   "luarocks_name" : "lume",
+   "lux_name"      : "lume",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-sci",
+   "description"   : "SciLua: Scientific Computing with LuaJIT",
+   "link"          : "https://github.com/stepelu/lua-sci",
+   "tags"          : ["scientific computing"],
+   "luarocks_name" : "sci",
+   "lux_name"      : "sci",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

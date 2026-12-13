@@ -1,0 +1,25 @@
+{
+   "name"          : "punchdrunk.js",
+   "description"   : "Moonshine + LÖVE API reimplementation = run LÖVE games in the browser.",
+   "link"          : "https://github.com/TannerRogalsky/punchdrunk",
+   "tags"          : ["experimental, etc"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

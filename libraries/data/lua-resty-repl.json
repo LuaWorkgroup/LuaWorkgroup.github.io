@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-resty-repl",
+   "description"   : "Interactive console (REPL) for Openresty and luajit code",
+   "link"          : "https://github.com/saks/lua-resty-repl",
+   "tags"          : ["debugging and profiling"],
+   "luarocks_name" : "lua-resty-repl",
+   "lux_name"      : "lua-resty-repl",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

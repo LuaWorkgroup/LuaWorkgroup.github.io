@@ -1,0 +1,25 @@
+{
+   "name"          : "Tamale",
+   "description"   : "Structural, Erlang-style pattern-matching for Lua. Works over data structures, not just strings.",
+   "link"          : "https://github.com/silentbicycle/tamale",
+   "tags"          : ["miscellaneous", "general purpose libraries"],
+   "luarocks_name" : "tamale",
+   "lux_name"      : "tamale",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

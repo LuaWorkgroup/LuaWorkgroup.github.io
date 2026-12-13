@@ -1,0 +1,25 @@
+{
+   "name"          : "luatweetnacl",
+   "description"   : "Bindings to tweetnacl, modern high-security cryptographic library.",
+   "link"          : "https://github.com/philanc/luatweetnacl",
+   "tags"          : ["cryptography"],
+   "luarocks_name" : "luatweetnacl",
+   "lux_name"      : "luatweetnacl",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

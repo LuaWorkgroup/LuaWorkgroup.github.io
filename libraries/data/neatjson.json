@@ -1,0 +1,25 @@
+{
+   "name"          : "NeatJSON",
+   "description"   : "Pretty-print your JSON in Ruby, JS, or Lua with more power than JSON.stringify or JSON.pretty_generate",
+   "link"          : "https://github.com/Phrogz/NeatJSON",
+   "tags"          : ["serialization and formats"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

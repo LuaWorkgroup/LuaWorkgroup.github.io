@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-resty-lock",
+   "description"   : "Simple nonblocking lock API for ngx_lua based on shared memory dictionaries",
+   "link"          : "https://github.com/openresty/lua-resty-lock",
+   "tags"          : ["concurrency and parallelism"],
+   "luarocks_name" : "lua-resty-lock",
+   "lux_name"      : "lua-resty-lock",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,22 +1,25 @@
 {
-   "name"        : "LuaExpat",
-   "description" : "LuaExpat is a SAX XML parser based on the Expat library",
-   "link"        : "https://github.com/lunarmodules/luaexpat",
-   "tags"        : ["sax","xml"],
+   "name"          : "LuaExpat",
+   "description"   : "LuaExpat is a SAX XML parser based on the Expat library",
+   "link"          : "https://github.com/lunarmodules/luaexpat",
+   "tags"          : ["sax", "xml"],
+   "luarocks_name" : "luaexpat",
+   "lux_name"      : "luaexpat",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : true,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : true,
-      "53" : true,
-      "54" : true,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

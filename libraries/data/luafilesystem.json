@@ -1,22 +1,25 @@
 {
-   "name"        : "LuaFileSystem",
-   "description" : "Extends and complements Lua's built-in set of file system functions.",
-   "link"        : "https://github.com/lunarmodules/luafilesystem",
-   "tags"        : ["file system","operating system"],
+   "name"          : "LuaFileSystem",
+   "description"   : "Extends and complements Lua's built-in set of file system functions.",
+   "link"          : "https://github.com/lunarmodules/luafilesystem",
+   "tags"          : ["file system", "operating system"],
+   "luarocks_name" : "luafilesystem",
+   "lux_name"      : "luafilesystem",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : false,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : true,
-      "53" : true,
-      "54" : true,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

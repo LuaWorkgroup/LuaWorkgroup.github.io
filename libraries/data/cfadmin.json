@@ -1,0 +1,25 @@
+{
+   "name"          : "cfadmin",
+   "description"   : "A lua web network framework.",
+   "link"          : "https://github.com/cfadmin-cn/cfadmin",
+   "tags"          : ["web frameworks"],
+   "luarocks_name" : "cfadmin",
+   "lux_name"      : "cfadmin",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

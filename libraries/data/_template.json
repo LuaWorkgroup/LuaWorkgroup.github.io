@@ -1,8 +1,11 @@
 {
-   "name"        : "",
-   "description" : "",
-   "link"        : "",
-   "tags"        : [],
+   "name"          : "",
+   "description"   : "",
+   "link"          : "",
+   "tags"          : [],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
 
    "status" :
    {

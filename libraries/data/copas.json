@@ -1,22 +1,25 @@
 {
-   "name"        : "copas",
-   "description" : "Copas is a dispatcher based on coroutines that can be used by TCP/IP servers",
-   "link"        : "https://github.com/lunarmodules/copas",
-   "tags"        : ["dispatcher","tcp","udp","network"],
+   "name"          : "copas",
+   "description"   : "Copas is a dispatcher based on coroutines that can be used by TCP/IP servers",
+   "link"          : "https://github.com/lunarmodules/copas",
+   "tags"          : ["dispatcher", "tcp", "udp", "network"],
+   "luarocks_name" : "copas",
+   "lux_name"      : "copas",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : true,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : false,
-      "53" : false,
-      "54" : false,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

@@ -1,0 +1,25 @@
+{
+   "name"          : "webnet77",
+   "description"   : "a library for IP to country lookup. [*L]",
+   "link"          : "http://software77.net/geoip-software.htm",
+   "tags"          : ["networking"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

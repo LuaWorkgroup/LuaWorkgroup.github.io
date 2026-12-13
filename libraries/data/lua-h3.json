@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-h3",
+   "description"   : "Lua bindings for the H3 library, a hexagonal hierarchical geospatial indexing system",
+   "link"          : "https://github.com/anaef/lua-h3",
+   "tags"          : ["miscellaneous"],
+   "luarocks_name" : "lua-h3",
+   "lux_name"      : "lua-h3",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

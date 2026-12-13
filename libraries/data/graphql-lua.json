@@ -1,0 +1,25 @@
+{
+   "name"          : "graphql-lua",
+   "description"   : "Lua implementation of GraphQL.",
+   "link"          : "https://github.com/bjornbytes/graphql-lua",
+   "tags"          : ["experimental, etc"],
+   "luarocks_name" : "graphql",
+   "lux_name"      : "graphql",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,22 +1,25 @@
 {
-   "name"        : "luatz",
-   "description" : "Time, date, and timezone library.",
-   "link"        : "https://github.com/daurnimator/luatz",
-   "tags"        : ["time","date","timezone"],
+   "name"          : "luatz",
+   "description"   : "Time, date, and timezone library.",
+   "link"          : "https://github.com/daurnimator/luatz",
+   "tags"          : ["time", "date", "timezone", "time and date"],
+   "luarocks_name" : "luatz",
+   "lux_name"      : "luatz",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : true,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : true,
-      "53" : true,
-      "54" : false,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

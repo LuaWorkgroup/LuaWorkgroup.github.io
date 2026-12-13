@@ -1,0 +1,25 @@
+{
+   "name"          : "Turbolua",
+   "description"   : "Web server that allows websites to be written in Lua. Fast, uses Luajit.",
+   "link"          : "http://turbolua.com",
+   "tags"          : ["networking", "web servers"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

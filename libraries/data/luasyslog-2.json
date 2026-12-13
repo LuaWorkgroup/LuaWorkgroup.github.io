@@ -1,0 +1,25 @@
+{
+   "name"          : "luasyslog",
+   "description"   : "Log to syslog, based on LuaLogging.",
+   "link"          : "https://luarocks.org/modules/luarocks/luasyslog",
+   "tags"          : ["logging"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

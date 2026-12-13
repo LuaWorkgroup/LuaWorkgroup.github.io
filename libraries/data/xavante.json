@@ -1,0 +1,25 @@
+{
+   "name"          : "Xavante",
+   "description"   : "a Lua Web server (HTTP/1.1) that handles requests with Copas and uses CGILua as the native template engine.",
+   "link"          : "http://keplerproject.org/xavante/",
+   "tags"          : ["networking", "web servers"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

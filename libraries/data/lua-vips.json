@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-vips",
+   "description"   : "Lua binding for the libvips image processing library",
+   "link"          : "https://github.com/libvips/lua-vips",
+   "tags"          : ["image and video"],
+   "luarocks_name" : "lua-vips",
+   "lux_name"      : "lua-vips",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "lrexlib",
+   "description"   : "a POSIX and Perl (PCRE) regular expression library for Lua.",
+   "link"          : "http://luaforge.net/projects/lrexlib/",
+   "tags"          : ["text processing", "pattern matching / templates / preprocessing"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

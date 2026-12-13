@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-log",
+   "description"   : "Asynchronous logging library with pluggable writers for file system, network, ZeroMQ, and more.",
+   "link"          : "https://github.com/moteus/lua-log",
+   "tags"          : ["logging"],
+   "luarocks_name" : "lua-log",
+   "lux_name"      : "lua-log",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

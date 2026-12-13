@@ -1,0 +1,25 @@
+{
+   "name"          : "openresty-nginx-jwt",
+   "description"   : "JWT Bearer Token authorization with nginx, openresty, and lua-resty-jwt.",
+   "link"          : "https://github.com/ubergarm/openresty-nginx-jwt",
+   "tags"          : ["authentication and authorization"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

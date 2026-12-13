@@ -1,0 +1,25 @@
+{
+   "name"          : "Verse",
+   "description"   : "a Jabber/XMPP library for Lua.",
+   "link"          : "http://matthewwild.co.uk/projects/verse",
+   "tags"          : ["networking", "chat / im / voip"],
+   "luarocks_name" : "verse",
+   "lux_name"      : "verse",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

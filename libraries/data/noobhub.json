@@ -1,0 +1,25 @@
+{
+   "name"          : "NoobHub",
+   "description"   : "Network multiplayer for Corona, LÖVE, and more, following a simple pub-sub model.",
+   "link"          : "https://github.com/Overtorment/NoobHub",
+   "tags"          : ["game development", "networking"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "bump.lua",
+   "description"   : "Minimal rectangle-based collision detection which handles tunnelling and basic collision resolution.",
+   "link"          : "https://github.com/kikito/bump.lua",
+   "tags"          : ["game development"],
+   "luarocks_name" : "bump",
+   "lux_name"      : "bump",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "rime-wanxiang",
+   "description"   : "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
+   "link"          : "https://github.com/amzxyz/rime-wanxiang",
+   "tags"          : ["text processing"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

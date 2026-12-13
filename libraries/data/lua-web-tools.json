@@ -1,0 +1,25 @@
+{
+   "name"          : "Lua Web Tools",
+   "description"   : "template based web applications, Apache 2 module. No longer under active development.",
+   "link"          : "http://code.google.com/p/lua-web-tools/",
+   "tags"          : ["networking", "web frameworks"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

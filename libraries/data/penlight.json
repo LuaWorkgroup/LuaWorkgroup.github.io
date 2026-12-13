@@ -1,22 +1,25 @@
 {
-   "name"        : "Penlight",
-   "description" : "A set of pure Lua libraries focusing on input data handling, functional programming, and OS path management",
-   "link"        : "https://github.com/lunarmodules/Penlight",
-   "tags"        : [],
+   "name"          : "Penlight",
+   "description"   : "A set of pure Lua libraries focusing on input data handling, functional programming, and OS path management",
+   "link"          : "https://github.com/lunarmodules/Penlight",
+   "tags"          : ["general purpose libraries", "utility belts"],
+   "luarocks_name" : "penlight",
+   "lux_name"      : "penlight",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : true,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : true,
-      "53" : true,
-      "54" : true,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

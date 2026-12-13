@@ -1,0 +1,25 @@
+{
+   "name"          : "LuaHaml",
+   "description"   : ", an implementation of the [Haml] template language",
+   "link"          : "https://github.com/norman/lua-haml",
+   "tags"          : ["text processing", "markup languages"],
+   "luarocks_name" : "luahaml",
+   "lux_name"      : "luahaml",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

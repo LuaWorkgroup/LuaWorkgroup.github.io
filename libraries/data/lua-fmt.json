@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-fmt",
+   "description"   : "lua-fmt is pretty-printer for Lua code",
+   "link"          : "https://github.com/trixnz/lua-fmt",
+   "tags"          : ["linters and formatters"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

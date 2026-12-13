@@ -1,0 +1,25 @@
+{
+   "name"          : "semver.lua",
+   "description"   : "Semantic versioning for Lua",
+   "link"          : "https://github.com/kikito/semver.lua",
+   "tags"          : ["general purpose libraries"],
+   "luarocks_name" : "semver",
+   "lux_name"      : "semver",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

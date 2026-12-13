@@ -1,22 +1,25 @@
 {
-   "name"        : "MD5",
-   "description" : "MD5 offers basic cryptographic facilities for Lua 5.1",
-   "link"        : "https://github.com/lunarmodules/md5",
-   "tags"        : ["md5","checksum","cryptography"],
+   "name"          : "MD5",
+   "description"   : "MD5 offers basic cryptographic facilities for Lua 5.1",
+   "link"          : "https://github.com/lunarmodules/md5",
+   "tags"          : ["md5", "checksum", "cryptography"],
+   "luarocks_name" : "md5",
+   "lux_name"      : "md5",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : true,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : false,
-      "53" : false,
-      "54" : false,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

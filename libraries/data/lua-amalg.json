@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-amalg",
+   "description"   : "Amalgamation of Lua modules/scripts",
+   "link"          : "https://github.com/siffiejoe/lua-amalg",
+   "tags"          : ["build systems"],
+   "luarocks_name" : "amalg",
+   "lux_name"      : "amalg",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

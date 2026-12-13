@@ -1,0 +1,25 @@
+{
+   "name"          : "Lua-Cairo",
+   "description"   : "A [Cairo Graphics Library] binding for Lua. (There are similar works at http://luaforge.net/projects/luacairo/, http://imago.functionalfuture.com/ and https://luapower.com/cairo)",
+   "link"          : "http://www.dynaset.org/dogusanh",
+   "tags"          : ["gui toolkits and graphics", "image manipulation", "networking"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

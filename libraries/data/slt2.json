@@ -1,0 +1,25 @@
+{
+   "name"          : "slt2",
+   "description"   : "a simple Lua template processor *(archived)*",
+   "link"          : "https://github.com/henix/slt2",
+   "tags"          : ["text processing"],
+   "luarocks_name" : "slt2",
+   "lux_name"      : "slt2",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

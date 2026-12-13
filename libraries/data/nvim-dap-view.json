@@ -1,0 +1,25 @@
+{
+   "name"          : "nvim-dap-view",
+   "description"   : "Visualize debugging sessions in neovim",
+   "link"          : "https://github.com/igorlfs/nvim-dap-view",
+   "tags"          : ["debugging and profiling"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

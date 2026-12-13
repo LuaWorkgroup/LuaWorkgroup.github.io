@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-resty-auto-ssl",
+   "description"   : "On the fly (and free) SSL registration and renewal inside OpenResty/nginx with Let's Encrypt.",
+   "link"          : "https://github.com/auto-ssl/lua-resty-auto-ssl",
+   "tags"          : ["cryptography"],
+   "luarocks_name" : "lua-resty-auto-ssl",
+   "lux_name"      : "lua-resty-auto-ssl",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

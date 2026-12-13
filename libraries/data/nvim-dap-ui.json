@@ -1,0 +1,25 @@
+{
+   "name"          : "nvim-dap-ui",
+   "description"   : "A UI for nvim-dap",
+   "link"          : "https://github.com/rcarriga/nvim-dap-ui",
+   "tags"          : ["debugging and profiling"],
+   "luarocks_name" : "nvim-dap-ui",
+   "lux_name"      : "nvim-dap-ui",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

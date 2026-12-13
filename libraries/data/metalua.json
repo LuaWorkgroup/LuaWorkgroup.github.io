@@ -1,0 +1,25 @@
+{
+   "name"          : "Metalua",
+   "description"   : "Pure Lua parser and compiler, used for generating ASTs. A number of other tools make use of the Metalua parser in this way.",
+   "link"          : "https://github.com/fab13n/metalua",
+   "tags"          : ["analysis tools and asts"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

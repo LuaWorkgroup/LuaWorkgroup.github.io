@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-httpclient",
+   "description"   : "A unified http/s client library for lua *(archived)*",
+   "link"          : "https://github.com/lusis/lua-httpclient",
+   "tags"          : ["http and networking clients"],
+   "luarocks_name" : "httpclient",
+   "lux_name"      : "httpclient",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "nana",
+   "description"   : "Lua http api framework",
+   "link"          : "https://github.com/junwei000/nana",
+   "tags"          : ["web frameworks"],
+   "luarocks_name" : "nana",
+   "lux_name"      : "nana",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

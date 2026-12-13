@@ -1,0 +1,25 @@
+{
+   "name"          : "Lua HDF5",
+   "description"   : "Low and high-level Lua interface to the HDF5 library. Compare to h5py.",
+   "link"          : "https://github.com/jzrake/lua-hdf5",
+   "tags"          : ["networking"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

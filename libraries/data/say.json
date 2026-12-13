@@ -1,21 +1,24 @@
 {
-   "name"        : "Say",
-   "description" : "Lua string hashing library, useful for internationalization",
-   "link"        : "https://github.com/lunarmodules/say",
-   "tags"        : ["string","hashing"],
+   "name"          : "Say",
+   "description"   : "Lua string hashing library, useful for internationalization",
+   "link"          : "https://github.com/lunarmodules/say",
+   "tags"          : ["string", "hashing", "humanize"],
+   "luarocks_name" : "say",
+   "lux_name"      : "say",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : true,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : true,
-      "53" : true,
+      "51" : null,
+      "52" : null,
+      "53" : null,
       "54" : null,
       "55" : null
    }

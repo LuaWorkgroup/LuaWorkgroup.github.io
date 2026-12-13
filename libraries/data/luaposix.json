@@ -1,22 +1,25 @@
 {
-   "name"        : "luaposix",
-   "description" : "Bindings for POSIX APIs, including curses.",
-   "link"        : "https://github.com/luaposix/luaposix",
-   "tags"        : ["posix","file system","operating system"],
+   "name"          : "luaposix",
+   "description"   : "Bindings for POSIX APIs, including curses.",
+   "link"          : "https://github.com/luaposix/luaposix",
+   "tags"          : ["posix", "file system", "operating system", "file system and os", "posix / filesystem / linux"],
+   "luarocks_name" : "luaposix",
+   "lux_name"      : "luaposix",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : true,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : true,
-      "53" : true,
-      "54" : true,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

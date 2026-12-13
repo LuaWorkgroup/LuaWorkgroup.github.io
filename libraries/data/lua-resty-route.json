@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-resty-route",
+   "description"   : "URL Routing Library for OpenResty Supporting Pluggable Matching Engines",
+   "link"          : "https://github.com/bungle/lua-resty-route",
+   "tags"          : ["web frameworks"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

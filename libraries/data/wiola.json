@@ -1,0 +1,25 @@
+{
+   "name"          : "wiola",
+   "description"   : "WAMP implementation in Lua",
+   "link"          : "https://github.com/KSDaemon/wiola",
+   "tags"          : ["rpc and messaging"],
+   "luarocks_name" : "wiola",
+   "lux_name"      : "wiola",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

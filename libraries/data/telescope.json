@@ -1,0 +1,25 @@
+{
+   "name"          : "telescope",
+   "description"   : "Flexible and highly customizable testing library.",
+   "link"          : "https://github.com/norman/telescope",
+   "tags"          : ["testing"],
+   "luarocks_name" : "telescope",
+   "lux_name"      : "telescope",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

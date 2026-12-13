@@ -1,0 +1,25 @@
+{
+   "name"          : "Luapress",
+   "description"   : ":newspaper: Static site/blog generator written in Lua. *(archived)*",
+   "link"          : "https://github.com/Fizzadar/Luapress",
+   "tags"          : ["web frameworks"],
+   "luarocks_name" : "luapress",
+   "lux_name"      : "luapress",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

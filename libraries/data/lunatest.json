@@ -1,0 +1,25 @@
+{
+   "name"          : "lunatest",
+   "description"   : "xUnit-style + randomized unit testing framework for Lua (and C projects using Lua, etc.)",
+   "link"          : "https://github.com/silentbicycle/lunatest",
+   "tags"          : ["testing"],
+   "luarocks_name" : "lunatest",
+   "lux_name"      : "lunatest",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "lor",
+   "description"   : "a fast, minimalist web framework for lua based on OpenResty",
+   "link"          : "https://github.com/sumory/lor",
+   "tags"          : ["web frameworks"],
+   "luarocks_name" : "lor",
+   "lux_name"      : "lor",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

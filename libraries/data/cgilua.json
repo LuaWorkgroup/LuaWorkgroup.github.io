@@ -1,22 +1,25 @@
 {
-   "name"        : "CGILua",
-   "description" : "CGILua is a tool for creating dynamic HTML pages and manipulating input data from Web forms",
-   "link"        : "https://github.com/lunarmodules/cgilua",
-   "tags"        : ["hmtl","cgi"],
+   "name"          : "CGILua",
+   "description"   : "CGILua is a tool for creating dynamic HTML pages and manipulating input data from Web forms",
+   "link"          : "https://github.com/lunarmodules/cgilua",
+   "tags"          : ["hmtl", "cgi"],
+   "luarocks_name" : "cgilua",
+   "lux_name"      : "cgilua",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : true,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : true,
-      "53" : true,
-      "54" : true,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

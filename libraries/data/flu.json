@@ -1,0 +1,25 @@
+{
+   "name"          : "Flu",
+   "description"   : "a Lua binding for [FUSE].",
+   "link"          : "http://piratery.net/flu/",
+   "tags"          : ["posix / filesystem / linux"],
+   "luarocks_name" : "flu",
+   "lux_name"      : "flu",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

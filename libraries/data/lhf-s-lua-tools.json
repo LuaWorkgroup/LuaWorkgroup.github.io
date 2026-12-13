@@ -1,0 +1,25 @@
+{
+   "name"          : "lhf's Lua Tools",
+   "description"   : "Assorted libraries and tools, many math- or data-related.",
+   "link"          : "http://webserver2.tecgraf.puc-rio.br/~lhf/ftp/lua/",
+   "tags"          : ["math and scientific computing"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

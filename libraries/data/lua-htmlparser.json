@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-htmlparser",
+   "description"   : "An HTML parser for lua.",
+   "link"          : "https://github.com/msva/lua-htmlparser",
+   "tags"          : ["serialization and formats"],
+   "luarocks_name" : "htmlparser",
+   "lux_name"      : "htmlparser",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

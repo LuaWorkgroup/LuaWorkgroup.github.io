@@ -1,0 +1,25 @@
+{
+   "name"          : "Lua 5.3 Glossary",
+   "description"   : "A glossary of some essential Lua terms.",
+   "link"          : "https://rawgit.com/dlaurie/lua-notes/master/glossary.html",
+   "tags"          : ["glossaries"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

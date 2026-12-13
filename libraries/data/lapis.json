@@ -1,0 +1,25 @@
+{
+   "name"          : "Lapis",
+   "description"   : "Full-stack framework for Lua and OpenResty. Like the Django or Rails of Lua. Supports Moonscript.",
+   "link"          : "http://leafo.net/lapis/",
+   "tags"          : ["openresty"],
+   "luarocks_name" : "lapis",
+   "lux_name"      : "lapis",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "LuaJIT-SDL2",
+   "description"   : "ffi binding to SDL2 with audio and threads.",
+   "link"          : "https://github.com/sonoro1234/LuaJIT-SDL2",
+   "tags"          : ["gui toolkits and graphics", "sdl (simple directmedia layer)"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

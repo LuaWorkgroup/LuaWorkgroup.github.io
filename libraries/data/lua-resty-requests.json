@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-resty-requests",
+   "description"   : "Yet Another HTTP library for OpenResty - For human beings!",
+   "link"          : "https://github.com/tokers/lua-resty-requests",
+   "tags"          : ["http and networking clients"],
+   "luarocks_name" : "lua-resty-requests",
+   "lux_name"      : "lua-resty-requests",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

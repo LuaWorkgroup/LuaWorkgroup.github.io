@@ -1,0 +1,25 @@
+{
+   "name"          : "LuaSOAP",
+   "description"   : ". [*L]",
+   "link"          : "http://tomasguisasola.github.io/luasoap/",
+   "tags"          : ["networking", "xml / xml-rpc / soap"],
+   "luarocks_name" : "luasoap",
+   "lux_name"      : "luasoap",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

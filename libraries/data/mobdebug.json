@@ -1,0 +1,25 @@
+{
+   "name"          : "MobDebug",
+   "description"   : "Powerful remote debugger with breakpoints and stack inspection. Used by ZeroBraneStudio.",
+   "link"          : "https://github.com/pkulchenko/MobDebug",
+   "tags"          : ["debugging and profiling"],
+   "luarocks_name" : "mobdebug",
+   "lux_name"      : "mobdebug",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

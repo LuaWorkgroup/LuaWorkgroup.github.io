@@ -1,22 +1,25 @@
 {
-   "name"        : "LuaLogging",
-   "description" : "A simple API to use logging features in Lua",
-   "link"        : "https://github.com/lunarmodules/lualogging",
-   "tags"        : ["logging"],
+   "name"          : "LuaLogging",
+   "description"   : "A simple API to use logging features in Lua",
+   "link"          : "https://github.com/lunarmodules/lualogging",
+   "tags"          : ["logging"],
+   "luarocks_name" : "lualogging",
+   "lux_name"      : "lualogging",
+   "last_review"   : null,
 
    "status" :
    {
-      "active"     : true,
-      "help"       : false,
-      "maintainer" : false
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
    },
 
    "lua" :
    {
-      "51" : true,
-      "52" : true,
-      "53" : true,
-      "54" : true,
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
       "55" : null
    }
 }

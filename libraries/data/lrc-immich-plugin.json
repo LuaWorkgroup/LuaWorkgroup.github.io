@@ -1,0 +1,25 @@
+{
+   "name"          : "lrc-immich-plugin",
+   "description"   : "Lightroom Classic Plugin for Immich",
+   "link"          : "https://github.com/bmachek/lrc-immich-plugin",
+   "tags"          : ["image and video"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

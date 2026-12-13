@@ -1,0 +1,25 @@
+{
+   "name"          : "luapower/bitmap",
+   "description"   : "bitmap format conversion (+dithering, alpha-blending, effects) in Lua",
+   "link"          : "https://luapower.com/bitmap",
+   "tags"          : ["gui toolkits and graphics", "image manipulation"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

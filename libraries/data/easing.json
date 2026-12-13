@@ -1,0 +1,25 @@
+{
+   "name"          : "easing",
+   "description"   : "Easing functions implemented in lua (Functions from http://www.robertpenner.com/easing/ )",
+   "link"          : "https://github.com/EmmanuelOga/easing",
+   "tags"          : ["graphics and rendering"],
+   "luarocks_name" : null,
+   "lux_name"      : null,
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

@@ -1,0 +1,25 @@
+{
+   "name"          : "StackTracePlus",
+   "description"   : "Drop-in upgrade to Lua's stack traces which adds local context and improves readability.",
+   "link"          : "https://github.com/ignacio/StackTracePlus",
+   "tags"          : ["debugging and profiling"],
+   "luarocks_name" : "stacktraceplus",
+   "lux_name"      : "stacktraceplus",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

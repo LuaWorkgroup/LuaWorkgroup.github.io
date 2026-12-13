@@ -1,0 +1,25 @@
+{
+   "name"          : "Moses",
+   "description"   : "Functional programming utility belt, inspired by Underscore.js.",
+   "link"          : "https://github.com/Yonaba/Moses",
+   "tags"          : ["utility belts", "general purpose libraries"],
+   "luarocks_name" : "moses",
+   "lux_name"      : "moses",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}

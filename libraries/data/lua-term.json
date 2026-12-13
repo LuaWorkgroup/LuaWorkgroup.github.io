@@ -1,0 +1,25 @@
+{
+   "name"          : "lua-term",
+   "description"   : "Terminal operations and manipulations.",
+   "link"          : "https://github.com/hoelzro/lua-term",
+   "tags"          : ["command-line utilities"],
+   "luarocks_name" : "lua-term",
+   "lux_name"      : "lua-term",
+   "last_review"   : null,
+
+   "status" :
+   {
+      "active"     : null,
+      "help"       : null,
+      "maintainer" : null
+   },
+
+   "lua" :
+   {
+      "51" : null,
+      "52" : null,
+      "53" : null,
+      "54" : null,
+      "55" : null
+   }
+}
