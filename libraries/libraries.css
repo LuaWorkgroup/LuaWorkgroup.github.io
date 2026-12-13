@@ -203,6 +203,34 @@ a:hover
 }
 /* >>> */
 
+/* legend <<< */
+.legend
+{
+   clear: both;
+   text-align: right;
+   padding-top: 1.5em;
+   font-size: 0.9em;
+   color: #CAC2B4;
+}
+
+.legend .group
+{
+   display: inline-block;
+}
+
+.legend .entry
+{
+   margin-left: 1.2em;
+   white-space: nowrap;
+}
+
+.legend .separator
+{
+   margin-left: 1.2em;
+   color: #575757;
+}
+/* >>> */
+
 /* dropdown menu <<< */
 .dropdown
 {
@@ -312,6 +340,9 @@ a:hover
    }
 
    .filter { padding: 0 1em; }
+   .legend { padding-left: 1em; padding-right: 1em; }
+   .legend .group { display: block; }
+   .legend .separator { display: none; }
    .filter > input,
    .filter .dropdown {
       max-width:40vw;

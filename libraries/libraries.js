@@ -64,6 +64,21 @@ function fillTable() // <<<
    filterTable() // keep the search box filter after the table was rebuilt
 } // >>>
 
+function fillLegend() // <<<
+{
+   // the icons and their meaning, same as used in the table
+   var Groups = [[Active, Dead, HelpNeeded, NewMaintainer], [Supported, NotSupported, Unknown]]
+
+   document.getElementById("legend").innerHTML = Groups.map(function(Group)
+   {
+      return '<span class="group">' + Group.map(function(Icon)
+      {
+         let Meaning = Icon.match(/title="([^"]*)"/)[1]
+         return `<span class="entry">${Icon} ${Meaning}</span>`
+      }).join('') + '</span>'
+   }).join('<span class="separator">|</span>')
+} // >>>
+
 function loadData() // <<<
 {
    var nocache = "?_=" + new Date().getTime()
@@ -116,6 +131,7 @@ function filterTable() // <<<
  
 $(document).ready(function() // <<<
 { 
+   fillLegend()
    loadData()
 
    $('.dropdown').click(function()
