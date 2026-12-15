@@ -1,6 +1,6 @@
-# Lua Package Manager Comparison
-
 [← Back to start page](../index.md)
+
+# Lua Package Manager Comparison
 
 <style>
 .tip { position: relative; cursor: help; outline: none; }
