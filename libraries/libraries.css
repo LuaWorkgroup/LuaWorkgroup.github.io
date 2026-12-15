@@ -110,6 +110,11 @@ a:hover
 
 /* >>> */
 
+.backlink /* <<< */
+{
+   margin-bottom: 1em;
+} /* >>> */
+
 .filter /* <<< */
 {
    overflow: visible;
@@ -365,6 +370,7 @@ a:hover
       width:100%;
    }
 
+   .backlink { padding: 0 1em; }
    .filter { padding: 0 1em; }
    .legend { padding-left: 1em; padding-right: 1em; }
    .legend .group { display: block; }

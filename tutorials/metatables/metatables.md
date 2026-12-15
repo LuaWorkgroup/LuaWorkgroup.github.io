@@ -1,5 +1,7 @@
 # Lua Metatables
 
+[← Back to start page](../../index.md)
+
 Lua is a minimalistic but powerful scripting language, that only provides few smart mechanisms and doesn't enforce anything,
 which gives us a lot of freedom. One of these mechanisms is the *metatable*. I don't even know if other languages have
 such thing. Some people think that *metatables* are the Lua *classes*, but that is not really true. Yes, you can mimic OOP

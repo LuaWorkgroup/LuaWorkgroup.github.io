@@ -29,6 +29,3 @@ Here is a [Lua Language Server](https://github.com/sumneko/lua-language-server) 
 - [integration guide](https://lua.msys.ch/lua-integration-guide.html)
 - [metatables](tutorials/metatables/metatables.md)
 - [videos](https://www.youtube.com/playlist?list=PL0o3fqwR2CsWg_ockSMN6FActmMOJ70t_)
-
-## Documentation
-- [Lua manuals as Markdown files](https://github.com/axa-dev/lua-plaintext-docs)

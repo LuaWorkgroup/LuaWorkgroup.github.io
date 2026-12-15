@@ -1,5 +1,7 @@
 # Lua Package Manager Comparison
 
+[← Back to start page](../index.md)
+
 <style>
 .tip { position: relative; cursor: help; outline: none; }
 .tip::after {
@@ -19,12 +21,12 @@
 Feature                                                          | [LuaRocks](https://luarocks.org) | [LuaDist](http://luadist.org) | [uLua](http://ulua.io) | [Lux](https://lux.lumen-labs.org)
 -----------------------------------------------------------------|:--------------------------------:|:-----------------------------:|:---------------------:|:--------------------------------:
 Search packages                                                   | <span class="tip" tabindex="0" data-tip="luarocks search &lt;rock&gt;">✅</span>                                                   | ✅ | ✅ | <span class="tip" tabindex="0" data-tip="lx search &lt;pkg&gt;">✅</span>
-Print list of available packages                                  | <span class="tip" tabindex="0" data-tip="luarocks search --all">✅</span>                                                          | ✅ | ✅ | <span class="tip" tabindex="0" data-tip="No command to list the whole registry">❌</span>
+Print list of available packages                                  | <span class="tip" tabindex="0" data-tip="luarocks search --all">✅</span>                                                          | ✅ | ✅ | <span class="tip" tabindex="0" data-tip="lx search --no-prompt">✅</span>
 Print list of installed/selected packages                         | <span class="tip" tabindex="0" data-tip="luarocks list">✅</span>                                                                  | ✅ | ✅ | <span class="tip" tabindex="0" data-tip="lx list">✅</span>
 Print list of all installed packages including dependencies       | <span class="tip" tabindex="0" data-tip="luarocks list (dependencies included)">✅</span>                                          | ✅ | ✅ | <span class="tip" tabindex="0" data-tip="lx list (dependencies included)">✅</span>
 Print list of outdated packages                                   | <span class="tip" tabindex="0" data-tip="luarocks list --outdated">✅</span>                                                       | ❌ | ❌ | <span class="tip" tabindex="0" data-tip="lx outdated">✅</span>
 Print package info (author, homepage, description, date, version) | <span class="tip" tabindex="0" data-tip="luarocks show &lt;rock&gt;">✅</span>                                                     | ✅ | ✅ | <span class="tip" tabindex="0" data-tip="lx info &lt;pkg&gt;">✅</span>
-Print package dependencies                                        | <span class="tip" tabindex="0" data-tip="luarocks show &lt;rock&gt; (lists dependencies)">✅</span>                                | ✅ | ✅ | ✅
+Print package dependencies                                        | <span class="tip" tabindex="0" data-tip="luarocks show &lt;rock&gt; (lists dependencies)">✅</span>                                | ✅ | ✅ | <span class="tip" tabindex="0" data-tip="lx info &lt;pkg&gt; (lists dependencies)">✅</span>
 Install packages system wide                                      | <span class="tip" tabindex="0" data-tip="luarocks install &lt;rock&gt; (default system tree, usually needs root)">✅</span>        | ❌ | ❌ | ✅
 Install packages in user space                                    | <span class="tip" tabindex="0" data-tip="luarocks install --local &lt;rock&gt;">✅</span>                                          | ❌ | ❌ | <span class="tip" tabindex="0" data-tip="lx install &lt;pkg&gt; (user install tree)">✅</span>
 Install packages in project directory / specified folder          | <span class="tip" tabindex="0" data-tip="luarocks init, or luarocks install --tree DIR &lt;rock&gt;">✅</span>                     | ✅ | ❌ | <span class="tip" tabindex="0" data-tip="lx sync installs project dependencies into the project tree">✅</span>
